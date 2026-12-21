@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>단어 문장삽입 연습장</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Outfit:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--top:light-dark(#ff6a45,#7c2614);--on:light-dark(#2a0d05,#ffeae3);--bg:light-dark(#fff,#191112);--ink:light-dark(#24161a,#f7ebe8);--mute:light-dark(#6d5a5c,#bda9a6);--card:light-dark(#fff,#2a1c1c);--line:light-dark(#ead9d4,#4a3533);--blue:light-dark(#2340d9,#9db0ff);--onblue:light-dark(#fff,#101538);--ok:light-dark(#d9f3e3,#17432c);--no:light-dark(#ffdcdc,#5a1f25)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Noto Sans KR','Apple SD Gothic Neo',sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.band{padding:22px max(4vw,16px)}.in{max-width:860px;margin:auto}
+.en{font-family:Outfit,'Noto Sans KR',sans-serif;font-weight:600}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#top{background:var(--top);color:var(--on);padding-bottom:36px}
+h1{font-size:clamp(24px,5vw,34px);line-height:1.1;margin:0}
+.hd{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
+#mast{font-weight:500}
+#modes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin:18px 0 12px}
+#modes button{border:0;border-radius:10px;background:none;font-weight:700;padding:6px 2px}
+#modes button[aria-pressed=true]{background:var(--on);color:var(--top)}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.opts select,.opts button{border:1.5px solid var(--on);background:transparent;border-radius:10px;height:44px;padding:0 10px}
+.opts option{background:var(--card);color:var(--ink)}
+#stage{position:relative;background:var(--card);color:var(--ink);border-radius:18px;padding:46px clamp(16px,4vw,36px) 24px;min-height:400px;display:flex;flex-direction:column;box-shadow:7px 7px 0 light-dark(#d94722,#4e150a)}
+#stage::before{content:"";position:absolute;left:50%;top:-16px;width:34px;height:46px;margin-left:-17px;border:5px solid light-dark(#8f9099,#a5a0a8);border-radius:50%;clip-path:inset(0 0 12px 0)}
+#stage::after{content:"";position:absolute;left:50%;top:13px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--top);z-index:0}
+.bar{height:6px;border-radius:3px;background:var(--line);margin:4px 0 6px}.bar i{display:block;height:100%;border-radius:3px;background:var(--blue)}
+.meta{display:flex;justify-content:space-between;align-items:center;color:var(--mute);font-size:14px}
+.meta button,.ic{border:0;background:none;min-width:44px;font-weight:500}
+.q{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px 0;width:100%;border:0;background:none;gap:8px}
+.big{font-size:clamp(28px,7vw,46px);line-height:1.2}.ko.big{font-weight:700;font-size:clamp(24px,5.5vw,36px)}
+.sen{font-size:clamp(18px,3.4vw,22px);line-height:1.6;text-align:left;font-family:Outfit,sans-serif;font-weight:500}
+.sen b{color:var(--blue)}.sen u{text-decoration:none;display:inline-block;width:5em;border-bottom:3px solid var(--blue)}
+.hint{color:var(--mute);font-size:14px}
+.two,.ch{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+.b{border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:12px;font-weight:500;min-height:54px}
+.b small{display:block;color:var(--mute);font-size:13px;font-weight:400}
+.pri{background:var(--blue);color:var(--onblue);border-color:var(--blue);font-weight:700}
+.ok{background:var(--ok);border-color:transparent}.no{background:var(--no);border-color:transparent}
+.b:disabled{cursor:default;color:inherit}
+.fb{border-radius:12px;padding:12px 14px;margin:12px 0}.next{width:100%;margin-top:12px}
+#ans{width:100%;height:56px;border:2px solid var(--blue);border-radius:12px;background:var(--card);padding:0 14px;font-size:20px;text-align:center}
+#pairs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px;flex:1}
+#pairs .b{min-height:74px;padding:6px;font-size:15px}#pairs .sel{background:var(--blue);color:var(--onblue)}#pairs .gone{visibility:hidden}
+@media(max-width:480px){.ch{grid-template-columns:1fr}#modes button{font-size:14px}.b{min-height:48px;padding:9px}}
+</style>
+<section id="top" class="band"><div class="in">
+<div class="hd"><h1>단어 문장삽입 연습장</h1><span id="mast"></span></div>
+<div id="modes" role="group" aria-label="연습 방법"></div>
+<div class="opts">
+<select id="set" aria-label="범위"><option value="0">전체 범위</option><option value="1">1~10번</option><option value="2">11~20번</option><option value="3">21~30번</option><option value="w">틀린 단어</option><option value="s">별표 단어</option></select>
+<select id="size" aria-label="한 번에 풀 개수"><option value="10">10개씩</option><option value="20">20개씩</option><option value="999">한 번에 전부</option></select>
+<button id="dir"></button><button id="re">다시 섞기</button></div>
+<div id="stage" aria-live="polite"></div>
+</div></section>
+<style>
+#lst h2{font-size:24px;margin:0}
+#find{width:min(100%,280px);height:44px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);padding:0 12px}
+#words{list-style:none;margin:14px 0 0;padding:0;columns:2;column-gap:36px}
+#words li{break-inside:avoid;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 44px 44px;align-items:center;border-bottom:1px solid var(--line)}
+#words li span{padding:6px 6px 6px 0}.ic{padding:0;color:var(--mute)}.ic[aria-pressed=true]{color:light-dark(#d43c12,#ff8b68)}
+.ic svg{width:21px;height:21px;display:block;margin:auto}
+#words .m .en{color:var(--blue)}
+@media(max-width:680px){#words{columns:1}}
+.foot{color:var(--mute);font-size:14px;margin-top:22px}
+</style>
+<section id="lst" class="band"><div class="in">
+<div class="hd"><h2>전체 단어 <span id="cnt"></span></h2><input id="find" type="search" placeholder="영어나 뜻으로 찾기" aria-label="단어 찾기"></div>
+<ul id="words"></ul>
+<p class="foot">파란 단어는 다 외운 단어예요. 두 번 연속 맞히면 바뀌고, 기록은 지금 쓰는 기기의 브라우저에만 저장돼요. <button id="clr" class="ic" style="text-decoration:underline;padding:0 6px">기록 지우기</button></p>
+</div></section>
+<script>
+{
+const W=[
+{"e": "clarify", "k": "명확히 하다", "g": 1},
+{"e": "joint", "k": "관절 / 공동의", "g": 1},
+{"e": "relieve", "k": "완화하다, 덜어 주다", "g": 1},
+{"e": "hypothesis", "k": "가설", "g": 1},
+{"e": "associate", "k": "연관 짓다", "g": 1},
+{"e": "millennium", "k": "천 년", "g": 1},
+{"e": "tickle", "k": "간지럽히다", "g": 1},
+{"e": "manufacturer", "k": "제조업체", "g": 1},
+{"e": "accelerate", "k": "가속하다", "g": 1},
+{"e": "vocalization", "k": "발성", "g": 1},
+{"e": "subjective", "k": "주관적인", "g": 1},
+{"e": "symptom", "k": "증상", "g": 1},
+{"e": "lunar", "k": "달의", "g": 1},
+{"e": "entrant", "k": "참가자, 신입", "g": 1},
+{"e": "observable", "k": "관찰할 수 있는", "g": 1},
+{"e": "certainty", "k": "확실성", "g": 1},
+{"e": "crucial", "k": "매우 중요한", "g": 1},
+{"e": "announcement", "k": "발표, 공고", "g": 1},
+{"e": "religious", "k": "종교의", "g": 1},
+{"e": "variant", "k": "변종", "g": 1},
+{"e": "sensible", "k": "분별 있는, 합리적인", "g": 1},
+{"e": "dementia", "k": "치매", "g": 1},
+{"e": "inevitable", "k": "피할 수 없는", "g": 1},
+{"e": "relation", "k": "관계", "g": 1},
+{"e": "remarkable", "k": "놀라운, 주목할 만한", "g": 1},
+{"e": "caution", "k": "주의, 조심", "g": 1},
+{"e": "carbohydrate", "k": "탄수화물", "g": 1},
+{"e": "agent", "k": "대리인 / 작용제", "g": 1},
+{"e": "geography", "k": "지리(학)", "g": 1},
+{"e": "shelf", "k": "선반, 진열대", "g": 1},
+{"e": "molecule", "k": "분자", "g": 1},
+{"e": "intent", "k": "의도", "g": 1},
+{"e": "weapon", "k": "무기", "g": 1},
+{"e": "nerve", "k": "신경 / 용기", "g": 1},
+{"e": "ritual", "k": "의식, 의례", "g": 1},
+{"e": "alert", "k": "경계하는 / 경보", "g": 1},
+{"e": "carbon footprint", "k": "탄소 발자국", "g": 1},
+{"e": "typify", "k": "전형적으로 보여 주다", "g": 2},
+{"e": "sleep-disrupting", "k": "수면을 방해하는", "g": 2},
+{"e": "disprove", "k": "틀렸음을 입증하다", "g": 2},
+{"e": "extra-familial", "k": "가족 외의", "g": 2},
+{"e": "empathize with", "k": "~에 공감하다", "g": 2},
+{"e": "upright", "k": "똑바른, 곧은", "g": 2},
+{"e": "initiate", "k": "시작하다", "g": 2},
+{"e": "discriminatory", "k": "차별적인", "g": 2},
+{"e": "are incapable of", "k": "~을 할 수 없다", "g": 2},
+{"e": "foundational", "k": "기초가 되는", "g": 2},
+{"e": "breeding season", "k": "번식기", "g": 2},
+{"e": "liver", "k": "간", "g": 2},
+{"e": "brood", "k": "한배의 새끼 / 곱씹다", "g": 2},
+{"e": "territory", "k": "영토, 영역", "g": 2},
+{"e": "concern", "k": "걱정거리", "g": 2},
+{"e": "genetics", "k": "유전학", "g": 2},
+{"e": "prescription", "k": "처방(전)", "g": 2},
+{"e": "commercial", "k": "상업의 / 광고 방송", "g": 2},
+{"e": "trillion", "k": "1조", "g": 2},
+{"e": "entertainment", "k": "오락", "g": 2},
+{"e": "supply", "k": "공급", "g": 2},
+{"e": "autonomy", "k": "자율성", "g": 2},
+{"e": "empathy", "k": "공감", "g": 2},
+{"e": "bloodstream", "k": "혈류", "g": 2},
+{"e": "mentality", "k": "사고방식", "g": 2},
+{"e": "adolescence", "k": "청소년기", "g": 2},
+{"e": "shame", "k": "수치심", "g": 2},
+{"e": "quota", "k": "할당량", "g": 2},
+{"e": "insensitivity", "k": "무감각, 둔감함", "g": 2},
+{"e": "peer", "k": "또래", "g": 2},
+{"e": "at one's peak", "k": "전성기에", "g": 2},
+{"e": "re-affirm", "k": "재확인하다", "g": 2},
+{"e": "all year round", "k": "일 년 내내", "g": 2},
+{"e": "justify", "k": "정당화하다", "g": 2},
+{"e": "conversely", "k": "반대로", "g": 2},
+{"e": "consume", "k": "섭취하다, 소비하다", "g": 2},
+{"e": "sharply", "k": "급격히", "g": 2},
+{"e": "observe", "k": "관찰하다 / 준수하다", "g": 2},
+{"e": "the majority of", "k": "~의 대다수", "g": 2},
+{"e": "enact", "k": "(법을) 제정하다", "g": 2},
+{"e": "compassion", "k": "연민, 동정심", "g": 2},
+{"e": "consent", "k": "동의", "g": 2},
+{"e": "contraction", "k": "위축, 수축", "g": 2},
+{"e": "permission", "k": "허가", "g": 2},
+{"e": "critic", "k": "비평가", "g": 2},
+{"e": "challenge", "k": "어려움, 과제", "g": 2},
+{"e": "unfavorable", "k": "불리한, 좋지 않은", "g": 3},
+{"e": "verbal", "k": "언어의, 구두의", "g": 3},
+{"e": "deserved", "k": "마땅한, 응당한", "g": 3},
+{"e": "closed-loop", "k": "폐쇄 순환형의", "g": 3},
+{"e": "inclusive", "k": "포용적인", "g": 3},
+{"e": "auditory", "k": "청각의", "g": 3},
+{"e": "linguistic", "k": "언어의", "g": 3},
+{"e": "vertical", "k": "수직의", "g": 3},
+{"e": "second-hand", "k": "간접의 / 중고의", "g": 3},
+{"e": "divine", "k": "신성한", "g": 3},
+{"e": "translator", "k": "번역가", "g": 3},
+{"e": "marvelously", "k": "놀랍도록 훌륭하게", "g": 3},
+{"e": "dropout", "k": "중퇴자", "g": 3},
+{"e": "progressively", "k": "점진적으로", "g": 3},
+{"e": "anecdote", "k": "일화", "g": 3},
+{"e": "vigorously", "k": "활발하게, 힘차게", "g": 3},
+{"e": "laws of motion", "k": "운동 법칙", "g": 3},
+{"e": "statistically", "k": "통계적으로", "g": 3},
+{"e": "rebellions", "k": "반란들", "g": 3},
+{"e": "deceptively", "k": "보기와 달리, 현혹되게", "g": 3},
+{"e": "gossip", "k": "소문, 험담", "g": 3},
+{"e": "methodical", "k": "체계적인, 꼼꼼한", "g": 3},
+{"e": "payoff", "k": "보상, 성과", "g": 3},
+{"e": "misguided", "k": "잘못 판단한", "g": 3},
+{"e": "phenomenon", "k": "현상", "g": 3},
+{"e": "peculiar", "k": "특이한", "g": 3},
+{"e": "calculus", "k": "미적분학", "g": 3},
+{"e": "irrational", "k": "비이성적인", "g": 3},
+{"e": "win over", "k": "설득해 내 편으로 만들다", "g": 3},
+{"e": "technological", "k": "기술의", "g": 3},
+{"e": "set about", "k": "~에 착수하다", "g": 3},
+{"e": "subordinate", "k": "부하 / 종속된", "g": 3},
+{"e": "reassure", "k": "안심시키다", "g": 3},
+{"e": "instinct", "k": "본능", "g": 3},
+{"e": "arise from", "k": "~에서 발생하다", "g": 3},
+{"e": "fertilizer", "k": "비료", "g": 3},
+{"e": "deprive", "k": "빼앗다", "g": 3},
+{"e": "pesticide", "k": "살충제, 농약", "g": 3},
+{"e": "sphere", "k": "영역, 분야", "g": 3},
+{"e": "cortex", "k": "(대뇌) 피질", "g": 3},
+{"e": "odds", "k": "가능성, 확률", "g": 3}],S=[
+{"q": "Many cultures tend to ___ the color white with purity and new beginnings.", "a": "associate", "o": ["clarify", "relieve", "associate", "tickle", "accelerate"], "t": "많은 문화권에서는 흰색을 순수함, 새로운 시작과 연관 짓는 경향이 있다.", "g": 1},
+{"q": "Clean water is ___ for public health; without it, diseases spread rapidly through a community.", "a": "crucial", "o": ["subjective", "lunar", "observable", "crucial", "religious"], "t": "깨끗한 물은 공중 보건에 매우 중요하다. 그것이 없으면 질병이 지역사회에 빠르게 퍼진다.", "g": 1},
+{"q": "Given the rising sea levels, some flooding of coastal areas is now ___, no matter how quickly emissions are reduced.", "a": "inevitable", "o": ["subjective", "sensible", "inevitable", "lunar", "religious"], "t": "해수면 상승을 고려하면, 배출량을 아무리 빨리 줄여도 일부 해안 지역의 침수는 이제 피할 수 없다.", "g": 1},
+{"q": "The new bridge was completed in just eight months, a ___ achievement given its size and the harsh weather.", "a": "remarkable", "o": ["religious", "remarkable", "lunar", "sensible", "subjective"], "t": "새 다리는 단 8개월 만에 완공되었는데, 규모와 혹독한 날씨를 고려하면 놀라운 성과다.", "g": 1},
+{"q": "Humor can be a powerful ___ in negotiations, easing tension and making the other side more willing to compromise.", "a": "weapon", "o": ["carbohydrate", "geography", "molecule", "weapon", "ritual"], "t": "유머는 협상에서 강력한 무기가 될 수 있으며, 긴장을 풀고 상대가 더 기꺼이 타협하게 만든다.", "g": 1},
+{"q": "Before running the experiment, the researchers formed a ___ that higher temperatures would speed up the reaction.", "a": "hypothesis", "o": ["carbon footprint", "joint", "hypothesis", "millennium", "manufacturer"], "t": "실험 전에 연구자들은 온도가 높을수록 반응이 빨라질 것이라는 가설을 세웠다.", "g": 1},
+{"q": "A high fever is often the first ___ of the infection, appearing even before the patient feels tired.", "a": "symptom", "o": ["manufacturer", "vocalization", "millennium", "symptom", "entrant"], "t": "고열은 흔히 그 감염의 첫 증상이며, 환자가 피로를 느끼기도 전에 나타난다.", "g": 1},
+{"q": "Scientists are tracking a new ___ of the virus that spreads more easily than the original form.", "a": "variant", "o": ["certainty", "announcement", "variant", "carbon footprint", "joint"], "t": "과학자들은 원래 형태보다 더 쉽게 퍼지는 새로운 바이러스 변종을 추적하고 있다.", "g": 1},
+{"q": "The doctor advised ___ when taking the medicine with alcohol, as the combination can cause dizziness.", "a": "caution", "o": ["dementia", "entrant", "millennium", "relation", "caution"], "t": "의사는 그 약을 술과 함께 먹으면 어지러움이 생길 수 있으니 주의하라고 조언했다.", "g": 1},
+{"q": "Products that are not perishable can stay on the store ___ for months without going bad.", "a": "shelf", "o": ["agent", "shelf", "intent", "nerve", "alert"], "t": "잘 상하지 않는 제품은 상하지 않고 몇 달 동안 매장 진열대에 둘 수 있다.", "g": 1},
+{"q": "Some patients with severe memory loss ___ recalling events from the previous day.", "a": "are incapable of", "o": ["typify", "disprove", "empathize with", "initiate", "are incapable of"], "t": "심각한 기억 상실이 있는 일부 환자는 전날의 일을 떠올리지 못한다.", "g": 2},
+{"q": "Rising housing prices have become a major ___ for young families who hope to buy their first home.", "a": "concern", "o": ["breeding season", "brood", "concern", "prescription", "trillion"], "t": "오르는 집값은 첫 집을 사려는 젊은 가족에게 큰 걱정거리가 되었다.", "g": 2},
+{"q": "When demand rises but the ___ of oil stays the same, prices usually go up.", "a": "supply", "o": ["supply", "empathy", "mentality", "shame", "insensitivity"], "t": "수요는 늘지만 석유 공급이 그대로이면 가격은 보통 오른다.", "g": 2},
+{"q": "In the survey, ___ respondents, about 70 percent, said they prefer working from home.", "a": "the majority of", "o": ["at one's peak", "all year round", "conversely", "sharply", "the majority of"], "t": "설문에서 응답자의 대다수인 약 70퍼센트가 재택근무를 선호한다고 답했다.", "g": 2},
+{"q": "The economic ___ led to job losses as many companies cut production and closed factories.", "a": "contraction", "o": ["compassion", "empathy", "contraction", "brood", "critic"], "t": "경기 위축으로 많은 기업이 생산을 줄이고 공장을 닫으면서 일자리가 사라졌다.", "g": 2},
+{"q": "Basic reading and writing are ___ skills that support learning in almost every other area.", "a": "foundational", "o": ["sleep-disrupting", "extra-familial", "upright", "discriminatory", "foundational"], "t": "기본적인 읽기와 쓰기는 거의 모든 다른 분야의 학습을 뒷받침하는 기초 능력이다.", "g": 2},
+{"q": "Advances in ___ have allowed doctors to identify inherited diseases before symptoms appear.", "a": "genetics", "o": ["liver", "territory", "genetics", "commercial", "entertainment"], "t": "유전학의 발전으로 의사들은 증상이 나타나기 전에 유전병을 알아낼 수 있게 되었다.", "g": 2},
+{"q": "The government set an import ___, limiting the amount of foreign rice that could enter the country each year.", "a": "quota", "o": ["autonomy", "bloodstream", "adolescence", "quota", "peer"], "t": "정부는 수입 할당량을 정해 매년 국내로 들어올 수 있는 외국 쌀의 양을 제한했다.", "g": 2},
+{"q": "People who ___ large amounts of caffeine late in the day often have trouble falling asleep.", "a": "consume", "o": ["re-affirm", "justify", "consume", "observe", "enact"], "t": "늦은 시간에 카페인을 많이 섭취하는 사람은 잠들기 어려운 경우가 많다.", "g": 2},
+{"q": "Finding affordable housing remains a serious ___ for many workers in large cities.", "a": "challenge", "o": ["consent", "liver", "permission", "challenge", "territory"], "t": "적당한 가격의 집을 구하는 것은 대도시의 많은 근로자에게 여전히 심각한 어려움이다.", "g": 2},
+{"q": "The farmers lost most of their crops because of ___ weather conditions, including a long drought.", "a": "unfavorable", "o": ["unfavorable", "deserved", "inclusive", "linguistic", "second-hand"], "t": "농부들은 긴 가뭄을 비롯한 좋지 않은 날씨 탓에 작물 대부분을 잃었다.", "g": 3},
+{"q": "Newton's three ___ explain how objects move when forces act on them.", "a": "laws of motion", "o": ["translators", "dropouts", "anecdotes", "laws of motion", "rebellions"], "t": "뉴턴의 세 가지 운동 법칙은 힘이 작용할 때 물체가 어떻게 움직이는지 설명한다.", "g": 3},
+{"q": "The northern lights are a natural ___ caused by particles from the sun hitting the Earth's atmosphere.", "a": "phenomenon", "o": ["gossip", "payoff", "translator", "phenomenon", "calculus"], "t": "오로라는 태양에서 온 입자가 지구 대기에 부딪혀 생기는 자연 현상이다.", "g": 3},
+{"q": "Many conflicts in the workplace ___ poor communication rather than real differences in goals.", "a": "arise from", "o": ["win over", "set about", "reassure", "arise from", "deprive"], "t": "직장 내 많은 갈등은 실제 목표 차이보다는 부족한 의사소통에서 발생한다.", "g": 3},
+{"q": "Her influence extended beyond politics into the cultural ___, shaping the art and music of the period.", "a": "sphere", "o": ["sphere", "odds", "dropout", "calculus", "anecdote"], "t": "그녀의 영향력은 정치를 넘어 문화 영역까지 미쳐 그 시대의 미술과 음악을 형성했다.", "g": 3},
+{"q": "In a ___ system, waste materials are collected and recycled back into production instead of being thrown away.", "a": "closed-loop", "o": ["verbal", "closed-loop", "auditory", "vertical", "divine"], "t": "폐쇄 순환형 시스템에서는 폐기물을 버리지 않고 모아 다시 생산에 재활용한다.", "g": 3},
+{"q": "The difference between the two groups was too small to be ___ significant, so the researchers could not draw firm conclusions.", "a": "statistically", "o": ["marvelously", "progressively", "vigorously", "statistically", "deceptively"], "t": "두 집단의 차이는 통계적으로 유의미하기에는 너무 작아서 연구자들은 확실한 결론을 내릴 수 없었다.", "g": 3},
+{"q": "A ___ investigator checks every piece of evidence in order and never skips a step.", "a": "methodical", "o": ["methodical", "divine", "misguided", "peculiar", "irrational"], "t": "체계적인 조사관은 모든 증거를 순서대로 확인하며 어떤 단계도 건너뛰지 않는다.", "g": 3},
+{"q": "Rapid ___ change, such as the spread of smartphones, has transformed the way people communicate.", "a": "technological", "o": ["divine", "vertical", "technological", "irrational", "auditory"], "t": "스마트폰의 확산 같은 급속한 기술 변화는 사람들의 소통 방식을 바꾸어 놓았다.", "g": 3},
+{"q": "Even without any training, a newborn baby has a natural ___ to grasp anything placed in its hand.", "a": "instinct", "o": ["subordinate", "instinct", "fertilizer", "pesticide", "cortex"], "t": "신생아는 아무런 훈련 없이도 손에 놓인 것을 쥐려는 타고난 본능이 있다.", "g": 3}];
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const mix=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const by=Object.fromEntries(W.map(w=>[w.e,w]));
+const look=e=>by[e]||by[e.replace(/s$/,'')]||by[e.replace(/^the /,'')];
+const KEY='vocab-insert-30';let P={l:{},w:{},s:{}};
+try{P=Object.assign(P,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(P))}catch{}};
+const MODES=[['card','카드'],['quiz','객관식'],['spell','스펠링'],['sent','빈칸 문장'],['pair','짝맞추기']];
+let st={mode:'card',set:'0',size:'10',ko:false},q=[],i=0,total=0,first={},miss=[],flip=false,done=null,opts=[],typed='',clrArm=false;
+for(const k of['mode','set','size','ko'])if(P.st&&P.st[k]!=null)st[k]=P.st[k];
+/* 뜻이 겹치는 단어는 같은 문제의 보기로 나오지 않게 한다 */
+const near=[['permission','consent'],['empathy','compassion','empathize with'],['observable','observe'],['concern','caution'],['hypothesis','certainty'],['sharply','vigorously'],['peer','entrant']];
+const tok=w=>w.k.split(/[,/]/).map(s=>s.replace(/[~\s]/g,''));
+const clash=(a,b)=>tok(a).some(t=>tok(b).includes(t))||near.some(g=>g.includes(a.e)&&g.includes(b.e));
+const star='<svg viewBox="0 0 24 24" fill="F" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l2.8 5.8 6.2.9-4.500 4.400 1.100 6.300L12 17.400 6.400 20.400l1.100-6.300L3 9.700l6.200-.9z"/></svg>';
+const snd='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h4l5 4V6L8 10zM16.500 9a4 4 0 010 6M19 6.500a8 8 0 010 11"/></svg>';
+const canSay='speechSynthesis'in self;
+const say=t=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.9;speechSynthesis.speak(u)}catch{}};
+const sBtn=t=>canSay?`<button class="ic" data-say="${esc(t)}" aria-label="발음 듣기">${snd}</button>`:'';
+const fBtn=e=>`<button class="ic" data-star="${esc(e)}" aria-pressed="${!!P.s[e]}" aria-label="${esc(e)} 별표">${star.replace('F',P.s[e]?'currentColor':'none')}</button>`;
+const inSet=w=>st.set==='0'||(st.set==='w'?P.w[w.e]:st.set==='s'?P.s[w.e]:w.g==st.set);
+const known=e=>(P.l[e]||0)>1;
+function mark(e,good){P.l[e]=good?Math.min(3,(P.l[e]||0)+1):0;if(!good)P.w[e]=1;else if(known(e))delete P.w[e];save();list()}
+function start(only){
+  let pool=only||(st.mode==='sent'?S.filter(s=>inSet({e:s.a,g:s.g})):W.filter(inSet));
+  /* 아직 못 외운 것부터, 순서는 매번 섞어서 */
+  pool=mix(pool);if(!only)pool.sort((a,b)=>known(a.e||a.a)-known(b.e||b.a));
+  q=mix(pool.slice(0,+st.size));total=q.length;i=0;first={};miss=[];
+  if(st.mode==='pair')return pairs(only||pool);
+  item()}
+function item(){flip=false;done=null;typed='';const c=q[i];
+  if(c&&st.mode==='quiz'){const o=[];for(const w of [...mix(W.filter(w=>w.g===c.g)),...mix(W)]){if(o.length>2)break;if(w!==c&&!clash(w,c)&&!o.some(x=>x===w||clash(x,w)))o.push(w)}opts=mix([c,...o]).map(w=>w.e)}
+  if(c&&st.mode==='sent')opts=mix(c.o);
+  draw()}
+function head(){const left=new Set(q.slice(i).map(x=>x.e||x.q)).size,ok=total-left;
+  return `<div class="bar"><i style="width:${ok/total*100}%"></i></div><div class="meta"><span>${ok} / ${total} 완료</span><button id="undo" ${i?'':'hidden'}>이전</button></div>`}
+function draw(){
+  const c=q[i],m=st.mode,G=$('stage');
+  if(!total){G.innerHTML=`<div class="q"><p class="ko big">${st.set==='w'?'틀린 단어가 없어요':st.set==='s'?'별표한 단어가 없어요':'문제가 없어요'}</p><p>${m==='sent'?'이 범위의 단어가 정답인 문장이 아직 없어요.':st.set==='s'?'아래 목록에서 별을 누르면 여기에 모여요.':'문제를 틀리면 여기에 자동으로 모여요.'}</p></div><button class="b pri" data-all>전체 범위로 연습하기</button>`;return}
+  if(!c)return end();
+  let h=head();
+  if(m==='card'){const front=st.ko!==flip?`<span class="ko big">${c.k}</span>`:`<span class="en big">${c.e}</span>`;
+    h+=`<button class="q" id="flip" aria-label="카드 뒤집기">${front}<span class="hint">${flip?'다시 누르면 앞면':'눌러서 뒤집기'}</span></button><div class="meta" style="justify-content:center">${sBtn(c.e)}${fBtn(c.e)}</div><div class="two"><button class="b" data-k="0">헷갈려요</button><button class="b pri" data-k="1">알아요</button></div>`}
+  if(m==='quiz'){h+=`<div class="q"><span class="${st.ko?'ko':'en'} big">${st.ko?c.k:c.e}</span><span class="meta">${st.ko&&done===null?'':sBtn(c.e)}${fBtn(c.e)}</span></div><div class="ch">${opts.map(e=>pick(e,c.e,st.ko?`<span class="en">${e}</span>`:by[e].k,done!==null?(st.ko?by[e].k:e):'')).join('')}</div>${nxt()}`}
+  if(m==='sent'){const a=done===null?'<u></u>':`<b>${c.a}</b>`;
+    h+=`<div class="q"><p class="sen">${c.q.replace('___',a)}</p>${done!==null?`<p style="margin:0;text-align:left;width:100%">${c.t}</p>`:''}</div><div class="ch">${opts.map(e=>pick(e,c.a,`<span class="en">${e}</span>`,done!==null&&look(e)?look(e).k:'')).join('')}</div>${done!==null?`<div class="meta" style="justify-content:center">${sBtn(c.q.replace('___',c.a))}</div>`:''}${nxt()}`}
+  if(m==='spell'){const hint=c.e.split(' ').map(w=>w.replace(/[a-z]/g,(x,n)=>n?' _':x)).join('&emsp;');
+    h+=`<form class="q" id="f"><span class="ko big">${c.k}</span><span class="en hint" style="font-size:18px">${done===null?hint:''}</span>${done===null?`<input id="ans" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="영어 단어 쓰기" value="${esc(typed)}">`:`<div class="fb ${done?'ok':'no'}">${done?'맞았어요':`내가 쓴 답: ${esc(typed)||'없음'}`}<br><span class="en" style="font-size:28px">${c.e}</span></div>${sBtn(c.e)}`}</form>`;
+    h+=done===null?'<div class="two"><button class="b" id="idk">모르겠어요</button><button class="b pri" id="chk">확인</button></div>':nxt()}
+  G.innerHTML=h;
+  (G.querySelector('.next')||$('ans')&&hot&&$('ans')||{focus(){}}).focus({preventScroll:true})}
+const pick=(e,a,txt,sub)=>`<button class="b ${done===null?'':e===a?'ok':e===done?'no':''}" data-p="${esc(e)}" ${done===null?'':'disabled'}>${txt}${sub?`<small>${sub}</small>`:''}</button>`;
+const nxt=()=>done===null?'':'<button class="b pri next">다음</button>';
+let hot=false;
+function judge(good){const c=q[i],id=c.e||c.a,key=c.e||c.q;mark(id,good);if(!(key in first))first[key]=good;
+  if(!good){if(!miss.includes(c))miss.push(c);q.splice(Math.min(q.length,i+4),0,c)}}
+function choose(e){if(done!==null)return;const c=q[i];done=e;judge(e===(c.e||c.a));draw()}
+const norm=s=>s.toLowerCase().replace(/[’‘]/g,"'").replace(/[-\s]+/g,' ').trim();
+function check(skip){if(done!==null)return;const v=$('ans').value;if(!skip&&!v.trim())return $('ans').focus();typed=skip?'':v;done=!skip&&norm(v)===norm(q[i].e);judge(done);draw()}
+function next(){i++;item()}
+function end(){const ok=Object.values(first).filter(Boolean).length;
+  $('stage').innerHTML=`<div class="q"><span class="en" style="font-size:72px;line-height:1;color:var(--blue)">${ok} / ${total}</span><p style="margin:0">한 번에 맞힌 개수예요.</p>${miss.length?`<p style="margin:8px 0 0"><strong>다시 볼 단어</strong><br>${miss.map(c=>`<span class="en">${c.e||c.a}</span> ${(by[c.e||c.a]||look(c.a)).k}`).join('<br>')}</p>`:''}</div><div class="${miss.length?'two':''}">${miss.length?'<button class="b" id="again">틀린 것만 다시</button>':''}<button class="b pri" id="more" style="width:100%">다음 묶음 풀기</button></div>`}
+let sel=null,t0=0,left=0,bad=0,pw=[];
+function pairs(pool){const p=[];for(const w of [...pool,...mix(W)]){if(p.length>5)break;if(!p.some(x=>x===w||clash(x,w)))p.push(w)}
+  if(!pool.length){total=0;return draw()}
+  sel=null;left=6;bad=0;pw=p;t0=0;
+  $('stage').innerHTML=`<div class="meta"><span id="pm">영어와 뜻을 하나씩 눌러 짝을 맞추세요</span></div><div id="pairs">${mix(p.flatMap(w=>[[w.e,w.e,'en'],[w.e,w.k,'']])).map(([id,t,c])=>`<button class="b ${c}" data-m="${esc(id)}" data-c="${c}">${t}</button>`).join('')}</div>`}
+function match(b){t0=t0||Date.now();document.querySelectorAll('#pairs .no').forEach(x=>x.classList.remove('no'));
+  if(sel===b){b.classList.remove('sel');sel=null;return}
+  if(!sel||sel.dataset.c===b.dataset.c){sel&&sel.classList.remove('sel');sel=b;b.classList.add('sel');return}
+  const a=sel;sel=null;a.classList.remove('sel');
+  if(a.dataset.m===b.dataset.m){a.classList.add('gone');b.classList.add('gone');mark(b.dataset.m,true);left--;$('pm').textContent=`${left}쌍 남았어요`;
+    if(!left)$('stage').innerHTML=`<div class="q"><span class="en" style="font-size:72px;line-height:1;color:var(--blue)">${((Date.now()-t0)/1000).toFixed(1)}초</span><p>${bad?`${bad}번 틀렸어요.`:'한 번도 안 틀렸어요.'}</p></div><button class="b pri" id="more">새 단어로 한 판 더</button>`}
+  else{bad++;a.classList.add('no');b.classList.add('no');mark(a.dataset.m,false);mark(b.dataset.m,false)}}
+const AZ=[...W].sort((a,b)=>a.e.localeCompare(b.e));
+function list(){const f=$('find').value.trim().toLowerCase(),r=AZ.filter(w=>(w.e+' '+w.k).toLowerCase().includes(f));
+  $('words').innerHTML=r.map(w=>`<li class="${known(w.e)?'m':''}"><span class="en">${w.e}</span><span>${w.k}</span>${sBtn(w.e)||'<i></i>'}${fBtn(w.e)}</li>`).join('')||'<li>찾는 단어가 없어요</li>';
+  $('cnt').textContent=r.length+'개';$('mast').textContent=`${W.filter(w=>known(w.e)).length} / ${W.length} 외움`;
+  document.querySelector('[value=w]').textContent=`틀린 단어 (${Object.keys(P.w).length})`;document.querySelector('[value=s]').textContent=`별표 단어 (${Object.keys(P.s).length})`}
+function ui(){$('modes').innerHTML=MODES.map(([k,t])=>`<button data-mode="${k}" aria-pressed="${k===st.mode}">${t}</button>`).join('');
+  $('set').value=st.set;$('size').value=st.size;$('size').hidden=st.mode==='pair';$('dir').hidden=!['card','quiz'].includes(st.mode);$('dir').textContent=st.ko?'뜻 보고 영어':'영어 보고 뜻';P.st=st;save()}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;hot=true;const d=b.dataset;
+  if(d.say)return say(d.say);
+  if(d.star){P.s[d.star]?delete P.s[d.star]:P.s[d.star]=1;save();list();document.querySelectorAll('#stage [data-star]').forEach(x=>x.outerHTML=fBtn(x.dataset.star));return}
+  if(d.mode){st.mode=d.mode;ui();return start()}
+  if('all'in d){st.set='0';ui();return start()}
+  if(d.k){judge(d.k==='1');return next()}
+  if(d.p)return choose(d.p);if(d.m)return match(b);
+  if(b.classList.contains('next'))return next();
+  if(b.id==='clr'){if(!clrArm){clrArm=true;b.textContent='정말 지울까요? 한 번 더 누르기';return}clrArm=false;b.textContent='기록 지우기';P={l:{},w:{},s:{},st};save();list();return start()}
+  ({flip(){flip=!flip;draw();$('flip').focus({preventScroll:true})},dir(){st.ko=!st.ko;ui();start()},re(){start()},more(){start()},again(){start(miss.slice())},idk(){check(true)},chk(){check()},undo(){i--;item()}}[b.id]||(()=>{}))()});
+document.addEventListener('submit',e=>{e.preventDefault();check()});
+$('set').onchange=e=>{st.set=e.target.value;ui();start()};$('size').onchange=e=>{st.size=e.target.value;ui();start()};$('find').oninput=list;
+document.addEventListener('keydown',e=>{if(/INPUT|SELECT/.test(e.target.tagName)||e.metaKey||e.ctrlKey||e.altKey)return;
+  if(/^[1-5]$/.test(e.key)){const b=document.querySelectorAll('#stage [data-p]')[e.key-1];b&&!b.disabled&&b.click()}
+  if(st.mode==='card'&&$('flip')){if(e.key==='ArrowRight')document.querySelector('[data-k="1"]').click();if(e.key==='ArrowLeft')document.querySelector('[data-k="0"]').click();if(e.key===' '&&e.target.tagName!=='BUTTON'){e.preventDefault();$('flip').click()}}});
+const boot=d=>{d=d||{};if(d.find)$('find').value=d.find;ui();list();
+  if(d.q&&d.mode===st.mode&&st.mode!=='pair'&&d.total){({q,i,total,first,miss,opts,done,typed}=d);draw()}else start()};
+boot();
+}
+</script></body></html>
