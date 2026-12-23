@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Irene’s Class | MT1 Study Hub</title>
+<meta name="claude:search" content="Monthly Test 1 영어 시험 대비 학습 사이트입니다. 별표 어휘·문법 문제 20개와 수동태·가정법 추가 문제 20개를 풀고 바로 해설을 보며, 단어 64개를 플래시카드, 뜻 퀴즈, 스펠링, 빈칸, 짝 맞추기, 모의시험, 맞춤 복습으로 외웁니다. 청록색 바탕에 새와 부엉이 그림이 있는 한국어 학습 앱입니다.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1f22);--ink:light-dark(#10292c,#e9f4f3);--sub:light-dark(#4a6265,#a5bfbf);--line:light-dark(#cfdcdc,#2b4a4e);--soft:light-dark(#edf5f4,#12302f);
+--main:light-dark(#0d5c63,#4fc0c2);--field:#0d5c63;--hi:light-dark(#ffe45c,#6b5c0a);--star:light-dark(#b8145f,#ff7db3);--ok:light-dark(#157a35,#5fd486);--okb:light-dark(#e2f6e7,#123c22);--no:light-dark(#c0261f,#ff8f86);--nob:light-dark(#fdeae8,#46201d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans KR","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+h1,h2,h3,p,ul{margin:0}h1,h2,h3{line-height:1.25;font-weight:700}h2{font-size:26px}h3{font-size:18px}
+button,input{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--star);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--field);color:#fff;position:sticky;top:0;z-index:5}
+header div{max-width:1080px;margin:auto;padding:4px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+header a{color:#fff;text-decoration:none;font-weight:700;min-height:44px;display:flex;align-items:center}
+#who{font-size:14px;font-weight:400}
+main{max-width:1080px;margin:auto;padding:0 16px 80px}main.q{max-width:760px}
+.top{padding:24px 0 14px;display:grid;gap:4px}.top p,.sub{color:var(--sub);font-size:15px}
+.btn{background:var(--main);color:var(--bg);border:0;border-radius:10px;padding:10px 18px;font-weight:600}
+.btn.b{background:none;color:var(--main);border:2px solid var(--main)}.btn:disabled{opacity:.4;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.row.end{justify-content:space-between;margin-top:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}.chips button{background:none;border:1.5px solid var(--line);border-radius:22px;padding:6px 16px}.chips [aria-pressed=true]{background:var(--main);border-color:var(--main);color:var(--bg);font-weight:600}
+.hero{background:var(--field);margin:0 calc(50% - 50vw);overflow:hidden;color:#fff}
+.hero svg{display:block;width:100%;height:clamp(170px,26vw,300px)}
+.hero>div{max-width:1080px;margin:auto;padding:20px 16px 24px;display:grid;gap:14px}
+.hero h1{font-size:clamp(28px,5.4vw,46px);line-height:1.1;text-wrap:balance}
+.hero .btn{background:#ffe45c;color:#10292c;font-size:17px;padding:12px 22px}
+.hero form{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:15px}.hero input{background:#fff;color:#10292c;border:0;border-radius:8px;padding:8px 12px;width:150px;font-size:16px;height:44px}.hero form button{background:none;color:#fff;border:1.5px solid #fff;border-radius:8px;padding:0 14px}
+.bar{height:10px;border-radius:5px;background:var(--line);overflow:hidden;display:flex}.bar i{background:var(--main)}.bar i.l{background:var(--star);opacity:.55}
+.hero .bar{background:#ffffff40}.hero .bar i{background:#ffe45c}
+.menu{padding-top:34px}.menu h2{margin-bottom:10px}
+.menu ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:10px}
+.menu a{display:grid;height:100%;align-content:start;gap:2px;padding:14px 16px;border-radius:12px;background:var(--soft);color:var(--ink);text-decoration:none}
+.menu a:hover{background:var(--hi)}.menu b{font-size:18px}.menu span{color:var(--sub);font-size:14.5px}.menu a:hover span{color:var(--ink)}
+.menu.r ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}.menu.r a{background:var(--field);color:#fff;padding:20px}.menu.r a span{color:#d5ecea}.menu.r b{font-size:22px}
+.star{color:var(--star)}.menu.r .star{color:#ffe45c}
+</style>
+<header><div><a href="#home">Irene’s Class | MT1 Study Hub</a><a href="#home" id="who">메인으로</a></div></header>
+<main id="app"><p class="top">불러오는 중이에요…</p></main>
+<style>
+.stat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;text-align:center;margin:12px 0}.stat div{background:var(--soft);border-radius:10px;padding:8px 2px;font-size:13.5px;color:var(--sub)}.stat b{display:block;font-size:21px;line-height:1.3;color:var(--ink)}
+.dots{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;margin:12px 0}.dots button{border:1.5px solid var(--line);background:none;border-radius:8px;padding:0;font-size:15px}.dots .ok{background:var(--okb);border-color:var(--ok);color:var(--ok)}.dots .no{background:var(--nob);border-color:var(--no);color:var(--no)}.dots .on{outline:3px solid var(--main);outline-offset:1px;font-weight:700}
+.qq{font-size:clamp(19px,3.4vw,23px);line-height:1.55;font-weight:600;margin:14px 0 18px;overflow-wrap:anywhere}.qq u{text-underline-offset:5px;text-decoration-thickness:2px}.big{font-size:clamp(30px,8vw,44px);line-height:1.2}.gap{display:inline-block;border-bottom:3px solid var(--main);min-width:86px;text-align:center;line-height:1.3;color:var(--main);letter-spacing:1px}
+.opts{display:grid;gap:10px}.opts button{display:flex;gap:12px;align-items:baseline;text-align:left;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:13px 16px;font-size:17px;min-height:56px}.opts button:not(:disabled):hover,.opts .sel{border-color:var(--main);background:var(--soft)}.opts button:disabled{cursor:default;color:inherit}.opts .ok{background:var(--okb);border-color:var(--ok)}.opts .no{background:var(--nob);border-color:var(--no)}.opts span:first-child:not(:only-of-type){flex:none}.opts em{margin-left:auto;font-style:normal;font-weight:700;white-space:nowrap}.ok em{color:var(--ok)}.no em{color:var(--no)}.opts u{text-underline-offset:4px}
+.fb{margin-top:22px;border-top:2px solid var(--line);padding-top:18px;display:grid;gap:18px}.fb h3{color:var(--main);margin-bottom:5px}.verdict{font-size:20px;font-weight:700;border-radius:12px;padding:12px 16px;line-height:1.45}.verdict small{display:block;font-size:15px;font-weight:400;color:var(--ink)}.verdict.ok{background:var(--okb);color:var(--ok)}.verdict.no{background:var(--nob);color:var(--no)}
+.fb b{color:var(--main)}.fb s{color:var(--no)}.fb ul{padding-left:20px}.fb li{margin:5px 0}.fb td.c b{color:var(--ok)}
+.rule{background:var(--hi);border-radius:12px;padding:14px 16px}.rule h3,.rule b{color:var(--ink)!important}
+table{border-collapse:collapse;width:100%;font-size:15.5px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--sub);font-weight:600;font-size:14px}tr.a{background:var(--okb)}tr.a td:first-child{color:var(--ok);font-weight:700}
+.inp{display:flex;gap:8px;margin-top:6px}.inp input{flex:1;background:var(--bg);border:2px solid var(--main);border-radius:12px;padding:10px 14px;font-size:20px;height:56px}
+.diff{font-size:24px;font-weight:600;letter-spacing:1px;overflow-wrap:anywhere;line-height:1.5}.diff i{font-style:normal;background:var(--nob);color:var(--no);text-decoration:line-through}.diff mark{background:var(--okb);color:var(--ok);text-decoration:underline}
+.tag{display:inline-block;background:var(--soft);border-radius:6px;padding:1px 9px;font-size:14px;color:var(--sub)}
+.card{display:block;width:100%;min-height:330px;border:0;border-radius:18px;background:var(--field);color:#fff;padding:24px;text-align:center;margin:14px 0}.card.f{background:var(--soft);color:var(--ink)}.card>span{display:grid;gap:12px;justify-items:center}.card .big{font-weight:700;overflow-wrap:anywhere}.card .ex{font-size:18px;line-height:1.5;text-align:left;width:100%}.card .ex b{color:var(--star)}.card small{font-size:14.5px;opacity:.85}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.three button{border:2px solid;border-radius:12px;padding:10px 4px;background:none;font-weight:600;line-height:1.3}.three .k{color:var(--ok)}.three .h{color:var(--main)}.three .x{color:var(--no)}
+.match{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.match>div{display:grid;gap:10px;grid-auto-rows:minmax(66px,auto)}.match button{border:2px solid var(--line);border-radius:12px;background:var(--soft);padding:8px;font-weight:600;font-size:16px;line-height:1.3;overflow-wrap:anywhere}.match .sel{background:var(--main);color:var(--bg);border-color:var(--main)}.match .bad{background:var(--nob);border-color:var(--no)}.match .gone{visibility:hidden}
+.wl{list-style:none;padding:0;margin:10px 0}.wl li{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.wl b{font-size:17px}.wl p{font-size:14.5px;color:var(--sub);line-height:1.4}.snd{width:44px;height:44px;border:0;border-radius:50%;background:var(--soft);display:grid;place-items:center;color:var(--main);padding:0}.card+.row .snd{width:52px}
+.st{font-size:13.5px;font-weight:600;white-space:nowrap}.st.d{color:var(--ok)}.st.g{color:var(--star)}.st.n{color:var(--sub)}
+details{border-bottom:1px solid var(--line);padding:6px 0}summary{cursor:pointer;padding:9px 0;font-weight:600}summary .ok{color:var(--ok)}summary .no{color:var(--no)}
+section.s{margin-top:32px}section.s h2{font-size:22px;margin-bottom:10px}.score{font-size:clamp(54px,14vw,84px);font-weight:700;line-height:1;color:var(--main)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:12px;padding:12px 18px;font-weight:600;width:max-content;max-width:92vw;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}#toast.on{opacity:1}
+.empty{background:var(--soft);border-radius:14px;padding:22px;margin:14px 0;display:grid;gap:10px;justify-items:start}
+@media(max-width:480px){.card{min-height:300px;padding:18px}.wl li{gap:8px}}
+</style>
+<div id="toast" role="status"></div>
+<script>
+// MT1 단어 64개. W(단어, 품사, 뜻, 주차, 구분(k 핵심 / d 파생어 / s 유의어), 짝이 되는 핵심 단어, 교재 표현, 표현 뜻, 예문들)
+// 예문: [영어 문장({정답}), 해석, 문맥 단서, 정답인 이유, 오답 선택지 3개, 형태 변화 설명(필요할 때만)]
+const WORDS = [];
+const W = (w, pos, ko, wk, kind, of, ph, phKo, ex) => WORDS.push({ w, pos, ko, wk, kind, of, ph, phKo, ex });
+
+/* ---------- Week 1 · Early Birds vs. Night Owls ---------- */
+W("habit","n","습관",1,"k","","have different sleep habits","다른 수면 습관들을 가지다",[
+ ["Biting your nails is a bad {habit}.","손톱을 물어뜯는 것은 나쁜 습관이다.","Biting your nails","손톱 물어뜯기는 자기도 모르게 자주 하는 행동이므로 '습관'이 알맞아요.","committee|career|saying"],
+ ["She brushes her teeth after every meal. It is one of her good {habits}.","그녀는 매 식사 후에 이를 닦는다. 그것은 그녀의 좋은 습관 중 하나이다.","after every meal","식사 때마다 반복하는 행동이므로 '습관'이에요.","risks|committees|cartoons","one of + 복수명사이므로 habit에 -s를 붙여 habits로 써요."]]);
+W("productive","adj","생산적인, 결실 있는",1,"k","","be very productive","매우 생산적이다",[
+ ["I finished all my homework and cleaned my room. It was a {productive} day.","나는 숙제를 다 끝내고 방도 청소했다. 생산적인 하루였다.","finished all my homework and cleaned","많은 일을 해낸 하루이므로 '생산적인'이 알맞아요.","risky|amazed|astonished"],
+ ["The meeting was very {productive} because we solved three problems.","우리가 세 가지 문제를 해결했기 때문에 그 회의는 매우 생산적이었다.","solved three problems","회의에서 실제 결과를 얻었으므로 '결실 있는'이라는 뜻이 필요해요.","amazed|astonished|abnormal"]]);
+W("concentrate","v","집중하다",1,"k","","concentrate well","잘 집중하다",[
+ ["Please turn down the music. I can't {concentrate} on my book.","음악 소리를 줄여 줘. 책에 집중할 수가 없어.","turn down the music / on","시끄러워서 책에 '집중하지' 못하는 상황이고, concentrate on이 짝으로 쓰여요.","nod|promote|stay up"],
+ ["The room was so noisy that the students couldn't {concentrate} on the exam.","교실이 너무 시끄러워서 학생들은 시험에 집중할 수 없었다.","so noisy","소음 때문에 시험에 '집중하지' 못한 거예요.","tutor|approach|promote"]]);
+W("normal","adj","보통의, 정규의",1,"k","","normal school hours","정규 수업 시간",[
+ ["Don't worry. It is {normal} to feel nervous before a big test.","걱정하지 마. 큰 시험 전에 긴장하는 것은 정상이야.","Don't worry","누구나 느끼는 감정이니 걱정 말라는 말이므로 '보통의, 정상적인'이 알맞아요.","abnormal|diligent|risky"],
+ ["After the holiday, the store went back to its {normal} hours, 9 a.m. to 6 p.m.","휴일이 지난 후 그 가게는 정규 영업시간인 오전 9시~오후 6시로 돌아갔다.","went back to","평소 시간으로 '돌아갔다'고 했으므로 '정규의'가 맞아요.","abnormal|amazed|diligent"]]);
+W("rise","v","(잠자리에서) 일어나다",1,"k","","rise at 5 a.m.","새벽 5시에 일어나다",[
+ ["Farmers usually {rise} before the sun comes up.","농부들은 보통 해가 뜨기 전에 일어난다.","before the sun comes up","해 뜨기 전에 하는 일이므로 '(잠자리에서) 일어나다'예요.","promote|commit|acquire"],
+ ["My grandfather goes to bed at 9 p.m. and {rises} at 5 a.m.","우리 할아버지는 밤 9시에 잠자리에 들고 새벽 5시에 일어나신다.","goes to bed at 9 p.m. and","'잠자리에 들다'와 짝을 이루는 '일어나다'가 필요해요.","acquires|promotes|suggests","주어 My grandfather가 3인칭 단수이고 현재의 습관이므로 rise에 -s를 붙여요. (과거형은 rose)"]]);
+W("stay up","표현","안 자다, 깨어 있다",1,"k","","stay up late at night","밤에 늦게까지 깨어 있다",[
+ ["Don't {stay up} late tonight. You have to get up early tomorrow.","오늘 밤 늦게까지 깨어 있지 마. 내일 일찍 일어나야 하잖아.","late tonight / get up early tomorrow","내일 일찍 일어나야 하니 늦게까지 '깨어 있지' 말라는 뜻이에요.","approach|defend|acquire"],
+ ["He was so tired because he {stayed up} until 3 a.m. watching movies.","그는 영화를 보느라 새벽 3시까지 깨어 있어서 매우 피곤했다.","until 3 a.m.","새벽 3시까지 영화를 봤다면 그때까지 '안 잔' 거예요.","nodded|committed|promoted","과거(was)의 일이므로 stay를 과거형 stayed로 써요."]]);
+W("gain","v","얻다",1,"k","","gain energy","에너지를 얻다",[
+ ["Eat a healthy breakfast to {gain} energy for the day.","하루를 위한 에너지를 얻으려면 건강한 아침을 먹어라.","energy","아침을 먹으면 에너지를 '얻어요'. gain energy는 교재 표현이에요.","confront|nod|suggest"],
+ ["Volunteers can {gain} useful experience at the hospital.","자원봉사자들은 병원에서 유용한 경험을 얻을 수 있다.","useful experience","봉사하면서 경험을 '얻는' 것이므로 gain experience가 자연스러워요.","defend|approach|nod"]]);
+W("progress","v","전진하다; (시간이) 지나가다",1,"k","","progress","전진하다",[
+ ["As the game {progressed}, our team became stronger.","경기가 진행될수록 우리 팀은 더 강해졌다.","As the game ~, became stronger","시간이 흐르며 경기가 '진행되었다'는 의미예요.","nodded|suggested|taught","became과 같은 과거 시제이므로 progressed로 써요."],
+ ["As the night {progressed}, it got colder and colder.","밤이 깊어 갈수록 점점 더 추워졌다.","As the night ~, colder and colder","밤 시간이 '지나갔다'는 뜻이므로 progress가 맞아요.","concentrated|defended|suggested","got과 같은 과거 시제이므로 progressed로 써요."]]);
+W("suitable","adj","적합한, 알맞은",1,"k","","be suitable for jobs","직업들에 적합하다",[
+ ["This movie is too scary. It is not {suitable} for young children.","이 영화는 너무 무섭다. 어린아이들에게 적합하지 않다.","too scary / for young children","너무 무서워서 아이들에게 '적합하지' 않은 거예요. be suitable for로 외워요.","diligent|amazed|alert"],
+ ["These light shoes are {suitable} for running.","이 가벼운 신발은 달리기에 적합하다.","light shoes / for running","가벼운 신발은 달리기에 '알맞은' 신발이에요.","hardworking|astonished|attentive"]]);
+W("flexible","adj","유연한, 융통성 있는",1,"k","","jobs with flexible schedules","유연한 일정의 직업들",[
+ ["My mom's work hours are {flexible}, so she can start at 8, 9, or 10.","엄마의 근무 시간은 유연해서 8시, 9시, 10시에 시작할 수 있다.","can start at 8, 9, or 10","시작 시간을 바꿀 수 있으므로 '융통성 있는'이 알맞아요.","astonished|alert|diligent"],
+ ["Gymnasts can bend easily because their bodies are {flexible}.","체조 선수들은 몸이 유연해서 쉽게 구부릴 수 있다.","bend easily","쉽게 구부린다는 것은 몸이 '유연하다'는 뜻이에요.","ordinary|attentive|risky"]]);
+W("rarely","adv","좀처럼 ~않는",1,"k","","rarely go to bed","좀처럼 잠자리에 들지 않다",[
+ ["Jim hates fish, so he {rarely} eats it. He had it only once last year.","Jim은 생선을 싫어해서 좀처럼 먹지 않는다. 작년에 딱 한 번 먹었다.","only once last year","1년에 한 번이면 '좀처럼 먹지 않는' 것이에요. 일반동사 앞에 오는 자리는 부사 자리예요.","diligent|normal|proper"],
+ ["It {rarely} snows here. People are surprised when they see snow.","이곳에는 눈이 좀처럼 오지 않는다. 사람들은 눈을 보면 놀란다.","are surprised when they see snow","눈을 보고 놀란다면 눈이 '거의 오지 않는' 곳이에요. 동사 snows를 꾸미는 부사가 필요해요.","ordinary|flexible|normal"]]);
+W("benefit","n","혜택, 이점",1,"k","","have its benefits","나름의 이점들이 있다",[
+ ["Better health is one {benefit} of regular exercise.","더 나은 건강은 규칙적인 운동의 이점 중 하나이다.","Better health / exercise","건강이 좋아지는 것은 운동이 주는 '이점'이에요.","committee|risk|saying"],
+ ["Reading every day has many {benefits}, such as learning new words.","매일 책을 읽는 것은 새 단어를 배우는 것과 같은 많은 이점이 있다.","such as learning new words","새 단어를 배우는 것은 좋은 점, 즉 '이점'의 예시예요.","risks|bullies|careers","many 뒤에는 복수명사가 오므로 benefits로 써요."]]);
+
+W("concentration","n","집중",1,"d","concentrate","concentration","집중",[
+ ["Chess requires deep {concentration}. You must think quietly for a long time.","체스는 깊은 집중을 필요로 한다. 오랫동안 조용히 생각해야 한다.","think quietly for a long time","조용히 오래 생각하려면 '집중(력)'이 필요해요.","promotion|defense|flexibility"],
+ ["The loud noise broke my {concentration}, and I forgot what I was reading.","큰 소음이 내 집중을 깨뜨려서 무엇을 읽고 있었는지 잊어버렸다.","loud noise / forgot what I was reading","소음 때문에 읽던 내용을 잊었으니 '집중'이 깨진 거예요.","promotion|career|committee"]]);
+W("abnormal","adj","비정상적인",1,"d","normal","abnormal","비정상적인",[
+ ["Snow in July is {abnormal} in Korea.","한국에서 7월에 눈이 오는 것은 비정상적이다.","Snow in July","7월의 눈은 평소와 다른 일이므로 '비정상적인'이에요.","ordinary|normal|diligent"],
+ ["The doctor was worried because the baby's heartbeat was {abnormal}.","아기의 심장 박동이 비정상적이어서 의사는 걱정했다.","was worried","의사가 걱정했다면 정상이 아닌 상태예요.","normal|hardworking|ordinary"]]);
+W("progressive","adj","점진적인, 진행하는",1,"d","progress","progressive","점진적인",[
+ ["The change was {progressive}. It happened little by little over ten years.","그 변화는 점진적이었다. 10년에 걸쳐 조금씩 일어났다.","little by little over ten years","'조금씩'이라고 했으므로 '점진적인'이 맞아요.","amazed|diligent|astonished"],
+ ["It is a {progressive} disease, so it slowly gets worse over time.","그것은 진행성 질병이라 시간이 지나면서 서서히 나빠진다.","slowly gets worse over time","시간이 갈수록 계속되는 병이므로 '진행하는'이에요.","beneficial|attentive|hardworking"]]);
+W("flexibility","n","유연성, 융통성",1,"d","flexible","flexibility","유연성",[
+ ["Yoga improves your {flexibility}, so you can bend and stretch easily.","요가는 유연성을 향상시켜서 쉽게 구부리고 뻗을 수 있게 한다.","bend and stretch easily","쉽게 구부리고 뻗는 능력이 '유연성'이에요.","promotion|committee|career"],
+ ["Online classes give students {flexibility}. They can study at any time.","온라인 수업은 학생들에게 융통성을 준다. 아무 때나 공부할 수 있다.","at any time","시간을 마음대로 정할 수 있는 것이 '융통성'이에요.","defense|risk|diligence"]]);
+W("beneficial","adj","유익한, 이로운",1,"d","benefit","beneficial","유익한",[
+ ["Eating vegetables is {beneficial} to your health.","채소를 먹는 것은 건강에 유익하다.","to your health","채소는 건강에 '이로워요'. be beneficial to로 외워요.","risky|amazed|abnormal"],
+ ["Smoking is harmful, but walking every day is {beneficial}.","흡연은 해롭지만 매일 걷는 것은 유익하다.","harmful, but","but으로 harmful(해로운)과 반대되는 말이 필요해요.","risky|astonished|abnormal"]]);
+W("focus","v","집중하다",1,"s","concentrate","focus","집중하다",[
+ ["Turn off your phone and {focus} on your homework.","휴대전화를 끄고 숙제에 집중해라.","Turn off your phone / on","휴대전화를 끄는 이유는 숙제에 '집중하기' 위해서예요. focus on이 짝이에요.","nod|stay up|promote"],
+ ["The photographer told us to stop talking and {focus} on the camera.","사진사는 우리에게 그만 이야기하고 카메라에 집중하라고 했다.","stop talking and ~ on the camera","말을 멈추고 카메라에 '집중하라'는 뜻이에요.","rise|promote|commit"]]);
+W("ordinary","adj","보통의, 평범한",1,"s","normal","ordinary","보통의",[
+ ["Nothing special happened. It was just a(n) {ordinary} day.","특별한 일은 없었다. 그저 평범한 하루였다.","Nothing special happened","특별한 일이 없었으니 '평범한' 날이에요.","fabulous|marvelous|abnormal"],
+ ["He looks like a(n) {ordinary} student, but he is actually a famous singer.","그는 평범한 학생처럼 보이지만 사실 유명한 가수이다.","but he is actually a famous singer","but 뒤의 '유명한 가수'와 반대되는 '평범한'이 필요해요.","fabulous|abnormal|marvelous"]]);
+W("acquire","v","얻다; 습득하다",1,"s","gain","acquire","얻다",[
+ ["Children {acquire} their first language naturally by listening to their parents.","아이들은 부모의 말을 들으며 모국어를 자연스럽게 습득한다.","first language naturally","언어는 배워서 '습득하는' 것이므로 acquire가 맞아요.","defend|approach|confront"],
+ ["You need a lot of practice to {acquire} a new skill.","새로운 기술을 습득하려면 많은 연습이 필요하다.","practice / a new skill","연습으로 기술을 '습득한다'는 의미예요.","confront|nod|rise"]]);
+W("proper","adj","적절한, 알맞은",1,"s","suitable","proper","적절한",[
+ ["You need {proper} shoes for hiking. Sandals are not safe.","등산에는 알맞은 신발이 필요하다. 샌들은 안전하지 않다.","for hiking / Sandals are not safe","샌들은 안 되고 등산에 '알맞은' 신발이 필요하다는 뜻이에요.","diligent|astonished|risky"],
+ ["Please put the books back in their {proper} places on the shelf.","책들을 책장의 제자리에 다시 놓아 주세요.","put ~ back","원래 있어야 할 '알맞은' 자리에 돌려놓으라는 뜻이에요.","amazed|diligent|attentive"]]);
+
+/* ---------- Week 2 · The Better Bird ---------- */
+W("saying","n","속담, 격언",2,"k","","a famous saying","유명한 속담",[
+ ["\"Practice makes perfect\" is a well-known {saying}.","'연습이 완벽을 만든다'는 잘 알려진 속담이다.","\"Practice makes perfect\"","따옴표 속 문장은 널리 알려진 '속담'이에요.","career|risk|committee"],
+ ["As the old {saying} goes, \"The early bird catches the worm.\"","옛 속담에 있듯이, '일찍 일어나는 새가 벌레를 잡는다.'","As the old ~ goes","As the saying goes는 '속담에 있듯이'라는 표현이에요.","factor|promotion|cartoon"]]);
+W("advantage","n","이점, 장점",2,"k","","the advantage of people","사람들의 장점",[
+ ["Long arms are a big {advantage} for swimmers. They can swim faster.","긴 팔은 수영 선수들에게 큰 이점이다. 더 빨리 수영할 수 있다.","can swim faster","더 빨리 수영하게 해 주므로 '유리한 점'이에요.","risk|saying|bully"],
+ ["One {advantage} of living near school is that you can walk there.","학교 근처에 사는 것의 한 가지 장점은 걸어갈 수 있다는 것이다.","you can walk there","걸어서 갈 수 있다는 것은 좋은 점, 즉 '장점'이에요.","risk|career|committee"]]);
+W("alert","adj","기민한, 민첩한",2,"k","","very alert and diligent","매우 민첩하고 부지런한",[
+ ["The guard must stay {alert} all night to catch thieves.","경비원은 도둑을 잡기 위해 밤새 정신을 바짝 차리고 있어야 한다.","stay ~ all night to catch thieves","도둑을 잡으려면 재빨리 반응할 수 있게 '기민한' 상태여야 해요. stay alert로 외워요.","amazed|ordinary|risky"],
+ ["The {alert} driver saw the child and stopped the car right away.","그 기민한 운전자는 아이를 보고 즉시 차를 멈췄다.","stopped the car right away","바로 알아차리고 멈췄으므로 '기민한' 운전자예요.","proper|suitable|beneficial"]]);
+W("diligent","adj","근면한, 부지런한",2,"k","","very alert and diligent","매우 민첩하고 부지런한",[
+ ["Mina is a {diligent} student. She never skips her homework.","미나는 부지런한 학생이다. 숙제를 절대 거르지 않는다.","never skips her homework","숙제를 빠뜨리지 않으니 '근면한' 학생이에요.","risky|abnormal|suitable"],
+ ["My brother is not lazy at all. He is very {diligent}.","내 남동생은 전혀 게으르지 않다. 그는 매우 부지런하다.","not lazy at all","lazy(게으른)의 반대말인 '부지런한'이 필요해요.","ordinary|astonished|progressive"]]);
+W("factor","n","요인, 요소",2,"k","","these factors","이러한 요인들",[
+ ["Weather is an important {factor} in farming. It decides how well plants grow.","날씨는 농사에서 중요한 요인이다. 식물이 얼마나 잘 자라는지를 결정한다.","It decides how well plants grow","결과에 영향을 주는 것이므로 '요인'이에요.","saying|committee|cartoon"],
+ ["Lack of sleep and stress are two {factors} that cause headaches.","수면 부족과 스트레스는 두통을 일으키는 두 가지 요인이다.","that cause headaches","두통을 '일으키는' 것이므로 '요인'이에요.","careers|committees|sayings","two 뒤이므로 복수형 factors로 써요."]]);
+W("promote","v","승진시키다, 진급시키다",2,"k","","get promoted","승진하다",[
+ ["The company will {promote} her to manager next month.","회사는 다음 달에 그녀를 매니저로 승진시킬 것이다.","to manager","매니저라는 더 높은 자리로 '승진시키는' 것이에요.","rise|nod|stay up"],
+ ["Mr. Park was {promoted} from team member to team leader.","박 씨는 팀원에서 팀장으로 승진했다.","from team member to team leader","더 높은 자리로 옮겼으므로 '승진된' 것이에요.","taught|suggested|tutored","be동사 뒤 수동태(be + p.p.)이므로 과거분사 promoted를 써요. '승진시키다 → 승진되다'예요."]]);
+W("potential","n","잠재력",2,"k","","have a greater potential","더 큰 잠재력을 가지다",[
+ ["She is only ten, but she has the {potential} to be a great pianist someday.","그녀는 겨우 열 살이지만 언젠가 훌륭한 피아니스트가 될 잠재력을 가지고 있다.","only ten / someday","아직은 아니지만 미래에 될 수 있는 능력이 '잠재력'이에요.","risk|committee|saying"],
+ ["The coach saw great {potential} in the young player and trained him.","감독은 그 어린 선수에게서 큰 잠재력을 보고 그를 훈련시켰다.","young player and trained him","앞으로 잘할 '잠재력'을 보았기 때문에 훈련시킨 거예요.","promotion|saying|defense"]]);
+W("career","n","(일생의) 직업, 커리어",2,"k","","have successful careers","성공적인 직업들을 가지다",[
+ ["She began her {career} as a nurse and worked at the hospital for 30 years.","그녀는 간호사로 직업 생활을 시작해서 병원에서 30년간 일했다.","as a nurse / worked for 30 years","30년 동안 한 일이므로 '(일생의) 직업'이에요.","habit|saying|risk"],
+ ["He retired after a long {career} in teaching.","그는 교직에서 오랜 경력을 마치고 은퇴했다.","retired / in teaching","은퇴할 때까지 이어진 '직업, 경력'을 말해요.","saying|cartoon|factor"]]);
+W("bold","adj","대담한, 용감한",2,"k","","bolder and more innovative","더 대담하고 더 혁신적인",[
+ ["The {bold} climber was not afraid of the high mountain.","그 대담한 등반가는 높은 산을 두려워하지 않았다.","was not afraid","두려워하지 않으므로 '대담한'이에요.","amazed|suitable|proper"],
+ ["It was {bold} of you to speak in front of 500 people without fear.","두려움 없이 500명 앞에서 말하다니 너는 정말 대담했어.","without fear","두려움 없이 해냈으므로 '대담한, 용감한' 행동이에요.","astonished|ordinary|normal"]]);
+W("risk","n","위험",2,"k","","take more risks","더 많은 위험들을 감수하다",[
+ ["Smoking increases the {risk} of cancer.","흡연은 암의 위험을 높인다.","Smoking / of cancer","암처럼 나쁜 일이 생길 가능성이므로 '위험'이에요.","advantage|promotion|benefit"],
+ ["Wear a seat belt to lower the {risk} of getting hurt.","다칠 위험을 낮추기 위해 안전벨트를 매라.","getting hurt","다칠 가능성, 즉 '위험'을 낮추는 거예요.","benefit|diligence|advantage"]]);
+W("come up with","표현","(아이디어 등을) 떠올리다, 내놓다",2,"k","","come up with creative ideas","창의적인 아이디어들을 내놓다",[
+ ["We need to {come up with} a good name for our new club.","우리는 새 동아리의 좋은 이름을 떠올려야 한다.","a good name","새 이름을 '생각해 내는' 것이므로 come up with예요.","stand up to|defend|approach"],
+ ["Tom thought for hours and finally {came up with} a great idea.","Tom은 몇 시간 동안 생각하다가 마침내 좋은 아이디어를 떠올렸다.","thought for hours / a great idea","오래 생각한 끝에 아이디어를 '떠올렸다'는 뜻이에요.","stood up to|defended|promoted","과거(thought)의 일이므로 come을 과거형 came으로 써요."]]);
+W("characteristic","n","특징, 특질",2,"k","","these characteristics","이러한 특징들",[
+ ["A long neck is the main {characteristic} of a giraffe.","긴 목은 기린의 주된 특징이다.","A long neck / of a giraffe","기린만의 두드러진 점이므로 '특징'이에요.","promotion|committee|career"],
+ ["Twins often share many {characteristics}, such as eye color and height.","쌍둥이는 흔히 눈 색깔과 키 같은 많은 특징을 공유한다.","such as eye color and height","눈 색깔과 키는 사람의 '특징'이에요.","committees|sayings|risks","many 뒤이므로 복수형 characteristics로 써요."]]);
+
+W("advantageous","adj","이로운, 유리한",2,"d","advantage","advantageous","이로운",[
+ ["Being tall is {advantageous} in basketball because you can reach the basket easily.","키가 큰 것은 골대에 쉽게 닿을 수 있어서 농구에서 유리하다.","can reach the basket easily","농구에서 도움이 되는 점이므로 '유리한'이에요.","risky|amazed|diligent"],
+ ["Speaking two languages is {advantageous} when you look for a job.","두 가지 언어를 말하는 것은 직업을 구할 때 유리하다.","when you look for a job","취업에 도움이 되므로 '유리한'이 맞아요.","abnormal|astonished|attentive"]]);
+W("diligence","n","근면",2,"d","diligent","diligence","근면",[
+ ["Her {diligence} paid off. She studied every day and got an A.","그녀의 근면함은 결실을 맺었다. 매일 공부해서 A를 받았다.","studied every day","매일 공부하는 태도가 '근면'이에요.","committee|cartoon|risk"],
+ ["The boss praised his {diligence} because he always worked hard.","그가 항상 열심히 일했기 때문에 사장은 그의 근면함을 칭찬했다.","always worked hard","항상 열심히 일하는 것이 '근면'이에요.","flexibility|risk|defense"]]);
+W("promotion","n","승진, 진급",2,"d","promote","promotion","승진",[
+ ["Dad got a {promotion}. He is now the head of his team.","아빠가 승진하셨다. 이제 팀의 책임자이시다.","now the head of his team","더 높은 자리에 올랐으므로 '승진'이에요. get a promotion으로 외워요.","saying|risk|bully"],
+ ["After her {promotion} to manager, she earns more money.","매니저로 승진한 후 그녀는 돈을 더 많이 번다.","to manager / earns more money","매니저가 되고 월급이 올랐으니 '승진'이에요.","saying|cartoon|defense"]]);
+W("risky","adj","위험한",2,"d","risk","risky","위험한",[
+ ["Swimming alone in the deep sea is {risky}. You could get hurt.","깊은 바다에서 혼자 수영하는 것은 위험하다. 다칠 수 있다.","could get hurt","다칠 수 있으므로 '위험한'이에요.","beneficial|proper|advantageous"],
+ ["It is {risky} to cross the street while looking at your phone.","휴대전화를 보면서 길을 건너는 것은 위험하다.","cross the street while looking at your phone","사고가 날 수 있는 행동이므로 '위험한'이에요.","proper|beneficial|suitable"]]);
+W("attentive","adj","주의 깊은",2,"s","alert","attentive","주의 깊은",[
+ ["The students were {attentive} and listened carefully to every word.","학생들은 주의 깊었고 모든 말을 귀 기울여 들었다.","listened carefully to every word","귀 기울여 듣는 태도가 '주의 깊은'이에요.","risky|abnormal|suitable"],
+ ["An {attentive} waiter noticed that my glass was empty and filled it.","주의 깊은 종업원이 내 잔이 빈 것을 알아채고 채워 주었다.","noticed that my glass was empty","작은 것도 알아챘으므로 '주의 깊은' 종업원이에요.","amazed|abnormal|astonished"]]);
+W("hardworking","adj","근면한, 열심히 일하는",2,"s","diligent","hardworking","근면한",[
+ ["The {hardworking} farmer works in the field from morning till night.","그 근면한 농부는 아침부터 밤까지 밭에서 일한다.","from morning till night","온종일 일하므로 '열심히 일하는'이에요.","amazed|risky|suitable"],
+ ["Ants are known as {hardworking} insects because they are always busy working.","개미는 항상 바쁘게 일하기 때문에 부지런한 곤충으로 알려져 있다.","always busy working","늘 일하느라 바쁘므로 '근면한'이에요.","abnormal|astonished|risky"]]);
+W("prospect","n","가망, 가능성",2,"s","potential","prospect","가망",[
+ ["Our team lost ten games in a row, so there is little {prospect} of winning the cup.","우리 팀은 열 경기를 연속으로 져서 우승할 가망이 거의 없다.","lost ten games / of winning","계속 졌으니 이길 '가망'이 거의 없는 거예요.","saying|committee|habit"],
+ ["The patient is getting better. There is a good {prospect} of a full recovery.","환자가 나아지고 있다. 완전히 회복할 가능성이 높다.","getting better / of a full recovery","나아지고 있으니 회복할 '가능성'이 큰 거예요.","risk|career|saying"]]);
+W("daring","adj","대담한",2,"s","bold","daring","대담한",[
+ ["The {daring} man walked on a rope between two tall buildings.","그 대담한 남자는 두 고층 건물 사이의 밧줄 위를 걸었다.","walked on a rope between two tall buildings","무서운 일을 해냈으므로 '대담한' 남자예요.","amazed|suitable|proper"],
+ ["Firefighters made a {daring} rescue and ran into the burning house.","소방관들은 불타는 집으로 뛰어들어 대담한 구조를 해냈다.","ran into the burning house","불 속으로 뛰어든 '대담한' 구조예요.","amazed|ordinary|normal"]]);
+W("suggest","v","제안하다",2,"s","come up with","suggest","제안하다",[
+ ["I {suggest} that we take a short break. What do you think?","잠깐 쉬는 것을 제안해. 어떻게 생각해?","What do you think?","의견을 내고 상대의 생각을 묻고 있으므로 '제안하다'예요.","acquire|tutor|approach"],
+ ["Nobody knew where to eat, so Jane {suggested} a pizza place.","아무도 어디서 먹을지 몰라서 Jane이 피자 가게를 제안했다.","Nobody knew where to eat","식사할 곳을 '제안한' 거예요.","taught|nodded|defended","과거(knew)의 일이므로 suggested로 써요."]]);
+W("attribute","n","자질, 속성",2,"s","characteristic","attribute","자질",[
+ ["Patience is an important {attribute} for a teacher.","인내심은 교사에게 중요한 자질이다.","Patience / for a teacher","인내심은 사람이 가진 '자질'이에요.","committee|saying|promotion"],
+ ["Honesty and kindness are {attributes} of a good friend.","정직함과 친절함은 좋은 친구의 자질이다.","Honesty and kindness","정직함과 친절함은 '자질'의 예시예요.","committees|careers|cartoons","주어가 두 가지(Honesty and kindness)이므로 복수형 attributes로 써요."]]);
+
+/* ---------- Week 3 · A Real Superhero in School ---------- */
+W("superhero","n","슈퍼히어로",3,"k","","superhero cartoons","슈퍼히어로 만화들",[
+ ["In the movie, the {superhero} can fly and saves people from danger.","영화에서 그 슈퍼히어로는 날 수 있고 사람들을 위험에서 구한다.","can fly and saves people","날면서 사람들을 구하는 인물은 '슈퍼히어로'예요.","committee|bully|saying"],
+ ["Jack wore a mask and a red cape and dressed up as a {superhero}.","Jack은 가면과 빨간 망토를 걸치고 슈퍼히어로로 분장했다.","a mask and a red cape","가면과 망토는 '슈퍼히어로'의 모습이에요.","factor|committee|habit"]]);
+W("cartoon","n","만화; 만화 영화",3,"k","","superhero cartoons","슈퍼히어로 만화들",[
+ ["The kids sat in front of the TV and watched a funny {cartoon}.","아이들은 TV 앞에 앉아 재미있는 만화 영화를 보았다.","sat in front of the TV and watched","TV로 보는 재미있는 것이므로 '만화 영화'예요.","committee|career|promotion"],
+ ["He draws {cartoons} about a talking cat and a funny mouse.","그는 말하는 고양이와 웃긴 생쥐에 관한 만화를 그린다.","draws ~ about a talking cat","말하는 고양이가 나오고 '그리는' 것이므로 '만화'예요.","careers|committees|risks","만화 여러 편을 그린다는 뜻이므로 복수형 cartoons로 써요."]]);
+W("fabulous","adj","아주 멋진, 굉장한",3,"k","","a fabulous superhero","아주 멋진 슈퍼히어로",[
+ ["The view from the top was {fabulous}. We took hundreds of pictures.","정상에서 본 경치는 굉장했다. 우리는 사진을 수백 장 찍었다.","took hundreds of pictures","사진을 수백 장 찍을 만큼 '아주 멋진' 경치예요.","diligent|amazed|hardworking"],
+ ["You look {fabulous} in that dress! Everyone will love it.","그 드레스를 입으니 정말 멋져! 모두가 좋아할 거야.","Everyone will love it","칭찬하는 말이므로 '아주 멋진'이에요.","abnormal|risky|progressive"]]);
+W("bully","n","(약자를) 괴롭히는 사람",3,"k","","stand up to the bully","괴롭히는 아이에게 맞서다",[
+ ["The {bully} pushed smaller kids and took their money.","그 괴롭히는 아이는 더 작은 아이들을 밀치고 돈을 빼앗았다.","pushed smaller kids and took their money","약한 아이들을 못살게 굴었으므로 '괴롭히는 사람'이에요.","superhero|committee|cartoon"],
+ ["Tell a teacher if a {bully} hurts you or calls you names.","괴롭히는 아이가 너를 다치게 하거나 놀리면 선생님께 말씀드려라.","hurts you or calls you names","때리고 놀리는 사람이므로 bully예요.","superhero|committee|saying"]]);
+W("leave someone alone","표현","~를 내버려 두다",3,"k","","leave him alone","그를 가만 내버려 두다",[
+ ["Stop bothering me! Please {leave me alone}.","그만 귀찮게 해! 제발 나를 내버려 둬.","Stop bothering me!","귀찮게 하지 말라고 했으므로 '나를 내버려 두다'가 이어져요.","stand up to me|approach me|tutor me","someone 자리에 실제 대상 me를 넣어 leave me alone으로 써요."],
+ ["The baby is sleeping, so {leave him alone} and play outside.","아기가 자고 있으니 그를 내버려 두고 밖에서 놀아라.","The baby is sleeping","자는 아기는 건드리지 말고 '내버려 둬야' 해요.","confront him|approach him|teach him","someone 자리에 the baby를 가리키는 him을 넣어요."]]);
+W("stand up to","표현","~에 맞서다",3,"k","","stand up to the bully","괴롭히는 아이에게 맞서다",[
+ ["She was brave enough to {stand up to} the mean boys and say \"Stop!\"","그녀는 못된 남자아이들에게 맞서 '그만해!'라고 말할 만큼 용감했다.","brave enough / say \"Stop!\"","용감하게 그만하라고 말했으므로 '~에 맞서다'예요.","come up with|acquire|promote"],
+ ["The small country {stood up to} its strong enemy and never gave up.","그 작은 나라는 강한 적에 맞섰고 절대 포기하지 않았다.","strong enemy / never gave up","적에게 굴복하지 않았으므로 '맞섰다'는 뜻이에요.","came up with|tutored|promoted","과거(gave up)의 일이므로 stand를 과거형 stood로 써요."]]);
+W("amazed","adj","깜짝 놀란",3,"k","","be amazed","깜짝 놀라다",[
+ ["We were {amazed} when the magician made the car disappear.","마술사가 차를 사라지게 했을 때 우리는 깜짝 놀랐다.","made the car disappear","차가 사라지는 걸 본 사람의 감정은 '깜짝 놀란'이에요.","diligent|proper|suitable"],
+ ["Mom was {amazed} that I cooked dinner all by myself.","엄마는 내가 혼자서 저녁을 요리한 것에 깜짝 놀라셨다.","that I cooked dinner all by myself","예상하지 못한 일에 대한 감정이므로 '깜짝 놀란'이에요.","flexible|suitable|risky"]]);
+W("defend","v","지키다, 방어하다",3,"k","","defend him","그를 지키다",[
+ ["The soldiers fought hard to {defend} their country from the enemy.","군인들은 적으로부터 나라를 지키기 위해 열심히 싸웠다.","fought / from the enemy","적으로부터 나라를 '지키는' 것이에요. defend A from B로 외워요.","tutor|promote|suggest"],
+ ["A mother bear will {defend} her babies when they are in danger.","엄마 곰은 새끼들이 위험에 처하면 그들을 지킬 것이다.","in danger","위험한 새끼들을 '지키는' 것이므로 defend예요.","suggest|promote|acquire"]]);
+W("committee","n","위원회",3,"k","","a welcoming committee","환영 위원회",[
+ ["The {committee} of seven teachers met to decide the school rules.","일곱 명의 교사로 이루어진 위원회가 학교 규칙을 정하기 위해 모였다.","of seven teachers met to decide","모여서 무언가를 결정하는 사람들의 모임이 '위원회'예요.","cartoon|habit|risk"],
+ ["Five students joined the festival {committee} to plan the event together.","다섯 명의 학생이 행사를 함께 계획하기 위해 축제 위원회에 가입했다.","joined / to plan the event together","함께 행사를 계획하는 모임이므로 '위원회'예요.","bully|saying|career"]]);
+W("approach","v","다가가다",3,"k","","approach them","그들에게 다가가다",[
+ ["Walk slowly when you {approach} the bird, or it will fly away.","새에게 다가갈 때는 천천히 걸어라. 그렇지 않으면 날아가 버릴 것이다.","Walk slowly / fly away","새 쪽으로 걸어가는 상황이므로 '다가가다'예요.","promote|suggest|commit"],
+ ["A stranger {approached} me and asked the way to the station.","낯선 사람이 나에게 다가와 역으로 가는 길을 물었다.","A stranger / asked the way","길을 물으려고 가까이 '다가온' 거예요.","acquired|promoted|suggested","과거(asked)의 일이므로 approached로 써요. approach 뒤에는 to를 쓰지 않아요."]]);
+W("nod","v","(고개를) 끄덕이다",3,"k","","nod with delight","기뻐서 고개를 끄덕이다",[
+ ["If you agree with me, just {nod} your head.","내 말에 동의하면 고개를 끄덕여 줘.","agree / your head","동의할 때 머리를 움직이는 동작은 '끄덕이다'예요.","acquire|confront|teach"],
+ ["\"Do you want ice cream?\" The boy smiled and {nodded}.","'아이스크림 먹을래?' 소년은 웃으며 고개를 끄덕였다.","Do you want / smiled and","좋다는 뜻의 몸짓이므로 '끄덕였다'예요.","confronted|promoted|acquired","과거의 일이고, '단모음+단자음'으로 끝나므로 d를 한 번 더 쓰고 -ed를 붙여 nodded로 써요."]]);
+W("tutor","v","개인 교습을 하다",3,"k","","tutor them every week","매주 그들에게 개인 교습을 하다",[
+ ["Jenny is good at math, so she will {tutor} her friend after school every week.","Jenny는 수학을 잘해서 매주 방과 후에 친구에게 개인 교습을 해 줄 것이다.","good at math / her friend after school","한 친구를 따로 가르치는 것이므로 '개인 교습을 하다'예요.","promote|confront|acquire"],
+ ["He {tutored} two students in English to help them raise their grades.","그는 두 학생이 성적을 올리도록 돕기 위해 영어 개인 교습을 했다.","two students in English / raise their grades","학생을 따로 가르친 것이므로 tutored예요.","approached|acquired|confronted","과거의 일이므로 tutored로 써요."]]);
+
+W("defense","n","방어, 수비",3,"d","defend","defense","방어",[
+ ["The soccer team has a strong {defense}, so other teams can't score easily.","그 축구팀은 수비가 강해서 다른 팀들이 쉽게 득점하지 못한다.","can't score easily","상대가 득점하지 못하게 막는 것이 '수비'예요.","promotion|saying|cartoon"],
+ ["The castle walls were built as a {defense} against enemies.","성벽은 적에 대한 방어 수단으로 지어졌다.","walls / against enemies","적을 막기 위한 벽이므로 '방어'예요. against와 자주 써요.","career|promotion|tutorial"]]);
+W("commit","v","위임하다, 맡기다",3,"d","committee","commit","위임하다",[
+ ["The parents decided to {commit} their child to the care of his grandmother.","부모는 아이를 할머니의 보살핌에 맡기기로 결정했다.","to the care of","누군가의 보살핌에 '맡기다'는 commit A to the care of B예요.","nod|suggest|rise"],
+ ["The king will {commit} the important work to his most trusted man.","왕은 그 중요한 일을 가장 신뢰하는 신하에게 맡길 것이다.","the important work to his most trusted man","믿는 사람에게 일을 '맡기는' 것이에요. commit A to B로 외워요.","nod|rise|confront"]]);
+W("approachable","adj","접근할 수 있는, 가까이하기 쉬운",3,"d","approach","approachable","접근할 수 있는",[
+ ["Our teacher is friendly and {approachable}, so we can ask her anything.","우리 선생님은 친절하고 다가가기 쉬워서 무엇이든 여쭤볼 수 있다.","friendly / can ask her anything","편하게 물어볼 수 있으므로 '가까이하기 쉬운'이에요.","risky|abnormal|amazed"],
+ ["The island is {approachable} only by boat. There is no bridge.","그 섬은 배로만 접근할 수 있다. 다리가 없다.","only by boat / no bridge","배로만 갈 수 있다는 말이므로 '접근할 수 있는'이에요.","diligent|astonished|attentive"]]);
+W("tutorial","n","개별 지도 시간; 지침서",3,"d","tutor","tutorial","개별 지도 시간",[
+ ["I watched an online {tutorial} and learned how to bake bread.","나는 온라인 강좌를 보고 빵 굽는 법을 배웠다.","learned how to bake","방법을 배운 것이므로 따라 할 수 있는 '지침서, 강좌'예요.","committee|risk|promotion"],
+ ["This {tutorial} shows you how to use the computer program step by step.","이 지침서는 컴퓨터 프로그램 사용법을 단계별로 보여 준다.","how to use ~ step by step","사용법을 단계별로 알려 주므로 '지침서'예요.","bully|career|habit"]]);
+W("marvelous","adj","아주 멋진",3,"s","fabulous","marvelous","아주 멋진",[
+ ["The food was {marvelous}! I want to eat here again.","음식이 정말 훌륭했다! 여기서 또 먹고 싶다.","I want to eat here again","또 먹고 싶을 만큼 '아주 멋진' 음식이에요.","abnormal|risky|diligent"],
+ ["Everyone stood up and clapped after her {marvelous} performance.","그녀의 아주 멋진 공연이 끝나자 모두 일어나 박수를 쳤다.","stood up and clapped","기립 박수를 받았으므로 '아주 멋진' 공연이에요.","amazed|abnormal|astonished"]]);
+W("confront","v","맞서다",3,"s","stand up to","confront","맞서다",[
+ ["Don't run away from your fears. You should {confront} them.","두려움에서 도망치지 마라. 그것에 맞서야 한다.","Don't run away","도망치지 말라고 했으므로 반대로 '맞서다'가 필요해요.","acquire|tutor|promote"],
+ ["The police officer {confronted} the thief and told him to put down the knife.","경찰관은 도둑에게 맞서 칼을 내려놓으라고 말했다.","the thief / put down the knife","위험한 도둑과 '맞선' 상황이에요.","tutored|promoted|acquired","과거(told)의 일이므로 confronted로 써요."]]);
+W("astonished","adj","깜짝 놀란",3,"s","amazed","astonished","깜짝 놀란",[
+ ["He was {astonished} to see a lion walking down the street.","그는 사자가 길을 걸어가는 것을 보고 깜짝 놀랐다.","a lion walking down the street","길에서 사자를 본 사람의 감정이므로 '깜짝 놀란'이에요.","suitable|proper|flexible"],
+ ["I was {astonished} by the news that my little brother won first prize.","나는 남동생이 1등상을 탔다는 소식에 깜짝 놀랐다.","by the news","뜻밖의 소식에 대한 감정이므로 '깜짝 놀란'이에요.","diligent|suitable|flexible"]]);
+W("support","v","지지하다, 옹호하다",3,"s","defend","support","지지하다",[
+ ["I agree with your plan, so I will {support} you in the meeting.","나는 네 계획에 동의하니 회의에서 너를 지지할게.","agree with your plan","동의하므로 편을 들어 '지지하는' 거예요.","confront|nod|acquire"],
+ ["Most students {supported} the idea of longer lunch time and voted yes.","대부분의 학생은 점심시간을 늘리자는 의견을 지지해 찬성에 투표했다.","voted yes","찬성표를 던졌으므로 '지지했다'예요.","confronted|tutored|nodded","과거(voted)의 일이므로 supported로 써요."]]);
+W("teach","v","가르치다",3,"s","tutor","teach","가르치다",[
+ ["Ms. Kim will {teach} science to the second graders this year.","김 선생님은 올해 2학년에게 과학을 가르치실 것이다.","science to the second graders","학생들에게 과목을 '가르치는' 것이므로 teach예요.","acquire|approach|confront"],
+ ["My uncle {taught} me how to swim last summer.","삼촌이 지난여름에 나에게 수영하는 법을 가르쳐 주셨다.","me how to swim","방법을 '가르쳐 준' 거예요. teach A how to B로 외워요.","acquired|approached|defended","last summer라는 과거의 일이므로 불규칙 과거형 taught를 써요."]]);
+
+</script>
+<script>
+// 별표(★) 문제 20개. 문장, 번호, 선택지는 원본 Review Sheet 그대로입니다. ans는 정답 위치(0=A).
+const BLANK = "Choose the correct answer for the blank.", SAME = "Choose the answer that has the same meaning as the underlined word(s).",
+  BEST = "Choose the answer that best completes the sentence.", BAD = "Choose the answer that is written incorrectly.";
+
+const VQ = [
+{id:"v1",src:"U1 L1",no:3,inst:BLANK,q:"Options A and B have their own ____, so it's hard to choose one.",opts:["habits","concentration","flexibility","benefits"],ans:3,key:"benefit",
+ ko:"선택지 A와 B는 각자의 <b>이점들</b>이 있어서 하나를 고르기가 어렵다.",
+ why:"뒤에 <b>so it's hard to choose one</b>(그래서 하나를 고르기 어렵다)이 나와요. 둘 다 좋은 점이 있어야 고르기 어려우므로 '이점들'이라는 뜻의 <b>benefits</b>가 정답이에요. 교재 표현 <b>have its benefits</b>(나름의 이점들이 있다)와 같은 구조예요.",
+ tb:[["명사 (복수형)","습관들","'습관'은 사람이나 동물이 반복하는 행동이에요. 선택지(option)는 습관을 가질 수 없어요."],["명사","집중","'집중'은 사람이 하는 것이고, 고르기 어려운 이유가 되지 못해요."],["명사","유연성, 융통성","'유연성'이 있다고 해서 하나를 고르기 어려워지는 것은 아니에요."],["명사 (복수형)","혜택들, 이점들",""]],
+ rel:[["유의어","advantage 이점, 장점 / merit 장점"],["반의어","drawback 단점 / disadvantage 불리한 점"],["파생어","beneficial 유익한, 이로운"],["표현","have its own benefits 나름의 이점이 있다"]]},
+{id:"v2",src:"U1 L1",no:6,inst:BLANK,q:"Hearing loss is ____ as people age. Therefore, old people may find it hard to listen to others.",opts:["beneficial","progressive","productive","abnormal"],ans:1,key:"progressive",
+ ko:"청력 손실은 사람들이 나이가 들면서 <b>점진적으로 진행된다</b>. 그러므로 노인들은 다른 사람의 말을 듣는 것이 어려울 수도 있다.",
+ why:"<b>as people age</b>(사람들이 나이가 들면서)는 시간이 흐르며 조금씩 변한다는 단서예요. 청력이 서서히 나빠지는 것이므로 '점진적인, 진행하는'의 <b>progressive</b>가 정답이에요.",
+ tb:[["형용사","유익한, 이로운","청력을 잃는 것은 이로운 일이 아니에요. 뒤 문장도 '듣기 어렵다'는 부정적인 내용이에요."],["형용사","점진적인, 진행하는",""],["형용사","생산적인, 결실 있는","'생산적인'은 좋은 결과를 낼 때 쓰므로 청력 손실과 어울리지 않아요."],["형용사","비정상적인","나이가 들며 청력이 약해지는 것은 흔한 일이에요. Therefore 뒤에서도 노인들에게 일어나는 일로 설명하고 있어요."]],
+ rel:[["유의어","gradual 점진적인"],["반의어","sudden 갑작스러운"],["관련어","progress 전진하다; (시간이) 지나가다"],["표현","hearing loss 청력 손실 / as people age 나이가 들면서"]]},
+{id:"v3",src:"U1 L1",no:7,inst:SAME,q:"Freddy couldn't <u>concentrate</u> on his test, so he failed it.",opts:["acquire","progress","focus","rise"],ans:2,key:"focus",
+ ko:"Freddy는 시험에 <b>집중할</b> 수 없어서 시험에 떨어졌다.",
+ why:"<b>concentrate</b>는 '집중하다'라는 뜻이므로 같은 뜻의 <b>focus</b>가 정답이에요. 두 단어 모두 뒤에 전치사 <b>on</b>을 써요: concentrate on = focus on(~에 집중하다).",
+ tb:[["동사","얻다; 습득하다","acquire는 gain(얻다)의 유의어예요. '시험을 얻지 못했다'는 뜻이 되어 원래 의미와 달라요."],["동사","전진하다; (시간이) 지나가다","progress는 앞으로 나아가거나 시간이 흐르는 것을 말해요. '집중'과는 뜻이 달라요."],["동사","집중하다",""],["동사","(잠자리에서) 일어나다; 오르다","rise는 일어나거나 위로 올라가는 것을 말해요. '집중'과는 관계가 없어요."]],
+ rel:[["유의어","focus 집중하다 / pay attention to ~에 주의를 기울이다"],["반의어","be distracted 정신이 산만해지다"],["파생어","concentration 집중"],["표현","concentrate on = focus on ~에 집중하다"]]},
+{id:"v4",src:"U1 L2",no:2,inst:BLANK,q:"Try to stay ____ while driving at night.",opts:["risky","alert","bold","amazed"],ans:1,key:"alert",
+ ko:"밤에 운전하는 동안에는 <b>정신을 바짝 차린</b> 상태를 유지하려고 노력해라.",
+ why:"밤 운전은 어둡고 졸릴 수 있어서 재빨리 알아차리고 반응해야 해요. 그래서 '기민한, 정신을 바짝 차린'의 <b>alert</b>가 정답이에요. <b>stay + 형용사</b>는 '~한 상태를 유지하다'이고, <b>stay alert</b>는 한 덩어리로 외워 두면 좋아요.",
+ tb:[["형용사","위험한","'위험한 상태로 있으려고 노력해라'는 말이 되어 안전 운전 조언과 반대예요."],["형용사","기민한, 민첩한; 정신을 바짝 차린",""],["형용사","대담한, 용감한","밤 운전에는 겁 없는 태도가 아니라 조심하는 태도가 필요해요."],["형용사","깜짝 놀란","'깜짝 놀란 상태로 있어라'는 운전할 때 할 조언이 아니에요."]],
+ rel:[["유의어","attentive 주의 깊은 / watchful 경계하는"],["반의어","sleepy 졸린 / careless 부주의한"],["표현","stay alert 정신을 바짝 차리고 있다"],["표현","while driving 운전하는 동안"]]},
+{id:"v5",src:"U1 L2",no:5,inst:BLANK,q:"After weeks of doing extra work, Leslie finally got a ____ at her job.",opts:["diligence","promotion","career","characteristic"],ans:1,key:"promotion",
+ ko:"몇 주 동안 추가 업무를 한 후에 Leslie는 마침내 직장에서 <b>승진</b>을 했다.",
+ why:"추가 업무를 열심히 한 끝에(<b>finally</b>) 직장에서(<b>at her job</b>) 얻은 좋은 결과이므로 '승진'의 <b>promotion</b>이 정답이에요. <b>get a promotion</b>은 '승진하다'라는 표현이에요.",
+ tb:[["명사","근면","근면함은 열심히 일하는 태도예요. 일한 결과로 직장에서 받는 것이 아니고, 셀 수 없는 명사라 a와도 어울리지 않아요."],["명사","승진, 진급",""],["명사","(일생의) 직업, 커리어","Leslie는 이미 직장(her job)에 다니고 있어요. '직장에서 직업을 얻었다'는 말은 어색해요."],["명사","특징, 특질","특징은 원래 지니고 있는 성질이라 일을 해서 받는 것이 아니에요."]],
+ rel:[["유의어","advancement 승진, 발전"],["반의어","demotion 강등, 좌천"],["관련어","promote 승진시키다, 진급시키다"],["표현","get a promotion = get promoted 승진하다"]]},
+{id:"v6",src:"U1 L2",no:6,inst:BLANK,q:"Don't ride a bicycle without a helmet. It can be ____.",opts:["advantageous","risky","alert","diligent"],ans:1,key:"risky",
+ ko:"헬멧 없이 자전거를 타지 마라. 그것은 <b>위험할</b> 수 있다.",
+ why:"앞 문장에서 <b>Don't</b>(~하지 마라)로 말리고 있어요. 하지 말아야 하는 이유가 와야 하므로 '위험한'의 <b>risky</b>가 정답이에요. It은 '헬멧 없이 자전거를 타는 것'을 가리켜요.",
+ tb:[["형용사","이로운, 유리한","이로운 일이라면 하지 말라고 할 이유가 없어요. 앞 문장과 반대되는 뜻이에요."],["형용사","위험한",""],["형용사","기민한, 민첩한","사람의 상태를 나타내는 말이에요. '헬멧 없이 타는 것'이라는 행동(It)을 설명할 수 없어요."],["형용사","근면한, 부지런한","사람의 성격을 나타내는 말이라 행동(It)을 설명할 수 없어요."]],
+ rel:[["유의어","dangerous 위험한"],["반의어","safe 안전한"],["관련어","risk 위험"],["표현","take a risk 위험을 감수하다"]]},
+{id:"v7",src:"U2 L1",no:1,inst:BLANK,q:"Police officers are trained to ____ themselves against attacks.",opts:["approach","defend","nod","tutor"],ans:1,key:"defend",
+ ko:"경찰관들은 공격에 맞서 자기 자신을 <b>방어하도록</b> 훈련받는다.",
+ why:"<b>against attacks</b>(공격에 맞서)가 결정적인 단서예요. 공격을 받으면 자신을 지켜야 하므로 '지키다, 방어하다'의 <b>defend</b>가 정답이에요. <b>defend oneself against ~</b>는 '~에 맞서 자신을 방어하다'예요.",
+ tb:[["동사","다가가다","'자기 자신에게 다가가다'는 말이 되지 않고, 공격을 막는다는 내용과도 맞지 않아요."],["동사","지키다, 방어하다",""],["동사","(고개를) 끄덕이다","nod 뒤에는 보통 one's head가 와요. '자신을 끄덕이다'는 말이 되지 않아요."],["동사","개인 교습을 하다","'공격에 맞서 자신을 과외하다'는 뜻이 되어 어색해요."]],
+ rel:[["유의어","protect 보호하다 / support 지지하다, 옹호하다"],["반의어","attack 공격하다"],["파생어","defense 방어, 수비"],["표현","defend A against/from B B로부터 A를 지키다"]]},
+{id:"v8",src:"U2 L1",no:4,inst:BLANK,q:"Our body's natural ____ system protects itself from disease.",opts:["tutorial","defense","cartoon","superhero"],ans:1,key:"defense",
+ ko:"우리 몸의 자연적인 <b>방어</b> 체계는 질병으로부터 스스로를 보호한다.",
+ why:"<b>protects itself from disease</b>(질병으로부터 스스로를 보호한다)라고 했으므로 '방어'의 <b>defense</b>가 정답이에요. <b>defense system</b>(방어 체계)처럼 명사가 다른 명사를 꾸밀 수 있어요.",
+ tb:[["명사","개별 지도 시간; 지침서","가르치는 것과 관련된 말이라 질병을 막는 몸의 기능과 관계가 없어요."],["명사","방어, 수비",""],["명사","만화; 만화 영화","우리 몸에 '만화 체계'는 없어요."],["명사","슈퍼히어로","사람을 지켜 주는 이미지 때문에 헷갈릴 수 있지만, 이야기 속 인물이지 몸의 실제 기능이 아니에요."]],
+ rel:[["유의어","protection 보호"],["반의어","attack 공격 / offense 공격"],["관련어","defend 지키다, 방어하다"],["표현","defense system 방어 체계 / protect A from B B로부터 A를 보호하다"]]},
+{id:"v9",src:"U2 L1",no:6,inst:BLANK,q:"This website offers math ____. Students can learn how to solve math problems at home.",opts:["bullies","cartoons","tutorials","risks"],ans:2,key:"tutorial",
+ ko:"이 웹사이트는 수학 <b>강좌(지도 자료)</b>를 제공한다. 학생들은 집에서 수학 문제 푸는 법을 배울 수 있다.",
+ why:"뒤 문장의 <b>learn how to solve math problems</b>(수학 문제 푸는 법을 배우다)가 단서예요. 배우는 데 도움을 주는 것이므로 '개별 지도 시간, 지침서(강좌)'의 <b>tutorials</b>가 정답이에요.",
+ tb:[["명사 (복수형)","(약자를) 괴롭히는 사람들","웹사이트가 '수학 괴롭히는 사람들'을 제공한다는 것은 말이 되지 않아요."],["명사 (복수형)","만화들; 만화 영화들","만화는 보고 즐기는 것이에요. 문제 푸는 법을 배운다는 뒤 문장과 바로 이어지지 않아요."],["명사 (복수형)","개별 지도 시간들; 지침서들",""],["명사 (복수형)","위험들","웹사이트가 '수학 위험'을 제공한다는 것은 어색하고, 배움과도 관계가 없어요."]],
+ rel:[["유의어","lesson 수업 / guide 안내서"],["관련어","tutor 개인 교습을 하다"],["표현","online tutorial 온라인 강좌"],["표현","learn how to + 동사원형 ~하는 법을 배우다"]]},
+{id:"v10",src:"U2 L1",no:7,inst:SAME,q:"My aunt liked our birthday gift a lot. She said it was <u>fabulous</u>.",opts:["astonished","alert","diligent","marvelous"],ans:3,key:"marvelous",
+ ko:"우리 이모(고모)는 우리의 생일 선물을 매우 좋아하셨다. 그녀는 그것이 <b>아주 멋지다</b>고 말씀하셨다.",
+ why:"<b>fabulous</b>는 '아주 멋진, 굉장한'이므로 같은 뜻의 <b>marvelous</b>가 정답이에요. 앞 문장의 <b>liked ~ a lot</b>(매우 좋아했다)도 칭찬이라는 단서예요.",
+ tb:[["형용사","깜짝 놀란","사람이 느끼는 감정을 나타내요. it(선물)은 감정을 느낄 수 없어요. amazed의 유의어예요."],["형용사","기민한, 민첩한","사람이나 동물의 상태를 나타내므로 선물을 설명할 수 없어요."],["형용사","근면한, 부지런한","사람의 성격을 나타내므로 선물을 설명할 수 없어요."],["형용사","아주 멋진",""]],
+ rel:[["유의어","marvelous / wonderful / amazing 아주 멋진"],["반의어","terrible 끔찍한 / awful 형편없는"],["주의","amazed·astonished는 '놀란'(사람의 감정), marvelous·fabulous는 '멋진'(대상의 성질)"],["표현","a fabulous superhero 아주 멋진 슈퍼히어로"]]}
+];
+
+const GQ = [
+{id:"g1",src:"Ch1 U1-1",no:1,inst:BEST,q:"The Mona Lisa ____ by Leonardo da Vinci.",opts:["paints","painted","has painted","was painted"],ans:3,concept:"수동태의 기본 (be + p.p.)",
+ ko:"「모나리자」는 레오나르도 다빈치에 의해 <b>그려졌다</b>.",
+ idea:"<b>능동태</b>는 주어가 행동을 <b>하는</b> 문장이고, <b>수동태</b>는 주어가 행동을 <b>받는(당하는)</b> 문장이에요. 수동태는 <b>be동사 + 과거분사(p.p.)</b>로 만들고, 행동한 사람은 <b>by + 행위자</b>로 나타내요.",
+ why:"「모나리자」는 그림이라서 스스로 그릴 수 없고 <b>그려지는 대상</b>이에요. 문장 끝의 <b>by Leonardo da Vinci</b>도 수동태의 단서예요. 그림은 과거에 그려졌고 주어가 단수이므로 <b>was painted</b>가 맞아요.",
+ no2:["<b>능동태 현재형</b>이라 '모나리자가 그린다'는 뜻이 돼요. 그림은 그리는 주체가 될 수 없어요.","<b>능동태 과거형</b>이라 '모나리자가 그렸다'는 뜻이 돼요. 수동태에 꼭 필요한 <b>be동사가 빠졌어요.</b>","has + p.p.는 <b>현재완료 능동태</b>예요. '모나리자가 그려 왔다'는 뜻이 되므로 주어와 동사의 관계가 틀려요.",""],
+ fix:["The Mona Lisa <s>paints</s> → <b>was painted</b> by Leonardo da Vinci.","The Mona Lisa <s>painted</s> → <b>was painted</b> by Leonardo da Vinci.","The Mona Lisa <s>has painted</s> → <b>was painted</b> by Leonardo da Vinci.",""],
+ rule:["수동태 = <b>be동사 + p.p. (+ by 행위자)</b>","과거의 일이면 <b>was / were + p.p.</b>","주어가 행동을 <b>하면 능동</b>, <b>받으면 수동</b>"],
+ ex:[["This book <b>was written by</b> J.K. Rowling.","이 책은 J.K. 롤링에 의해 쓰였다."],["The window <b>was broken by</b> Tom.","그 창문은 Tom에 의해 깨졌다."]]},
+{id:"g2",src:"Ch1 U1-1",no:2,inst:BEST,q:"Bicycles ____ as a means of transportation.",opts:["use","are used","are use","is used"],ans:1,concept:"수동태의 기본 (be + p.p.)",
+ ko:"자전거는 교통수단으로 <b>사용된다</b>.",
+ idea:"수동태의 <b>be동사는 주어의 수와 시제</b>에 맞춰요. 행위자가 누구인지 중요하지 않거나 일반 사람들이면 <b>by ~를 생략</b>해요. 이 문장에서도 by people이 생략됐어요.",
+ why:"자전거는 스스로 무엇을 사용하지 못하고 사람들에게 <b>사용되는 대상</b>이므로 수동태가 필요해요. 주어 <b>Bicycles가 복수</b>이고 일반적인 사실(현재)이므로 <b>are used</b>가 맞아요.",
+ no2:["<b>능동태</b>라서 '자전거가 사용한다'는 뜻이 돼요. 무엇을 사용하는지 <b>목적어도 없어서</b> 문장이 완성되지 않아요.","","be동사 뒤에 <b>동사원형 use</b>가 왔어요. 수동태에서는 be동사 뒤에 반드시 <b>과거분사(used)</b>가 와야 해요.","수동태 모양은 맞지만 <b>수 일치</b>가 틀렸어요. Bicycles는 복수이므로 is가 아니라 <b>are</b>를 써야 해요."],
+ fix:["Bicycles <s>use</s> → <b>are used</b> as a means of transportation.","","Bicycles are <s>use</s> → <b>used</b> as a means of transportation.","Bicycles <s>is</s> → <b>are</b> used as a means of transportation."],
+ rule:["현재 수동태 = <b>am / is / are + p.p.</b>","<b>복수 주어 + are</b> p.p. / <b>단수 주어 + is</b> p.p.","행위자가 일반인이거나 분명하면 <b>by ~ 생략</b>","표현: <b>be used as</b> ~로 사용되다"],
+ ex:[["Smartphones <b>are used</b> every day.","스마트폰은 매일 사용된다."],["This room <b>is used as</b> a library.","이 방은 도서관으로 사용된다."]]},
+{id:"g3",src:"Ch1 U1-1",no:4,inst:BEST,q:"Our flight ____ because of heavy rain.",opts:["was delayed","delays","delayed","was delay"],ans:0,concept:"수동태의 기본 (be + p.p.)",
+ ko:"우리 비행편은 폭우 때문에 <b>지연되었다</b>.",
+ idea:"<b>delay</b>는 '~을 지연시키다'라는 뜻의 동사예요. 그래서 비행편이 '지연되다'라고 말하려면 <b>수동태 be delayed</b>를 써야 해요.",
+ why:"비행편은 무엇을 지연시키는 것이 아니라 폭우 때문에 <b>지연되는 대상</b>이에요. 이미 일어난 일이고 주어 Our flight가 단수이므로 과거 수동태 <b>was delayed</b>가 맞아요.",
+ no2:["","<b>능동태 현재형</b>이라 '비행편이 (무엇을) 지연시킨다'는 뜻이 돼요. 목적어도 없고 의미도 맞지 않아요.","<b>능동태 과거형</b>이라 '비행편이 (무엇을) 지연시켰다'는 뜻이 돼요. 우리말로는 '지연됐다'처럼 보여도 <b>be동사가 없으면 수동태가 아니에요.</b>","be동사 뒤에 <b>동사원형 delay</b>가 왔어요. 수동태는 be동사 + <b>과거분사(delayed)</b>여야 해요."],
+ fix:["","Our flight <s>delays</s> → <b>was delayed</b> because of heavy rain.","Our flight <s>delayed</s> → <b>was delayed</b> because of heavy rain.","Our flight was <s>delay</s> → <b>delayed</b> because of heavy rain."],
+ rule:["과거 수동태 = <b>was / were + p.p.</b>","<b>delay</b> 지연시키다 → <b>be delayed</b> 지연되다","<b>because of + 명사</b> / <b>because + 주어 + 동사</b>"],
+ ex:[["The game <b>was canceled</b> because of the snow.","경기는 눈 때문에 취소되었다."],["Two trains <b>were delayed</b> this morning.","오늘 아침 기차 두 대가 지연되었다."]]},
+{id:"g4",src:"Ch1 U1-2",no:1,inst:BEST,q:"Our school festival will ____ in October.",opts:["hold","be held","be hold","held"],ans:1,concept:"조동사가 있는 수동태",
+ ko:"우리 학교 축제는 10월에 <b>개최될</b> 것이다.",
+ idea:"<b>조동사(will, can, should 등)</b> 뒤에는 항상 <b>동사원형</b>이 와요. 그래서 수동태(be + p.p.)와 만나면 be동사의 원형을 써서 <b>조동사 + be + p.p.</b>가 돼요.",
+ why:"축제는 스스로 무엇을 여는 것이 아니라 사람들에 의해 <b>개최되는 대상</b>이므로 수동태예요. will 뒤이므로 동사원형 <b>be</b>, 그 뒤에 hold의 과거분사 <b>held</b>가 와서 <b>be held</b>가 맞아요.",
+ no2:["will hold는 <b>능동태</b>예요. '축제가 (무엇을) 개최할 것이다'라는 뜻이 되고 목적어도 없어요.","","be 뒤에 <b>동사원형 hold</b>가 왔어요. 수동태이므로 <b>과거분사 held</b>가 와야 해요.","will 뒤에 <b>과거형/과거분사 held</b>가 바로 왔어요. 조동사 뒤에는 동사원형이 와야 하므로 <b>be</b>가 필요해요."],
+ fix:["Our school festival will <s>hold</s> → <b>be held</b> in October.","","Our school festival will be <s>hold</s> → <b>held</b> in October.","Our school festival will <s>held</s> → <b>be held</b> in October."],
+ rule:["조동사 수동태 = <b>조동사 + be + p.p.</b>","<b>hold – held – held</b> (개최하다)","표현: <b>be held</b> 개최되다, 열리다"],
+ ex:[["The meeting <b>will be held</b> on Friday.","회의는 금요일에 열릴 것이다."],["The Olympics <b>are held</b> every four years.","올림픽은 4년마다 개최된다."]]},
+{id:"g5",src:"Ch1 U1-2",no:3,inst:BEST,q:"Your teeth ____ at least twice a year.",opts:["should be checked","should check","should be check","should checked"],ans:0,concept:"조동사가 있는 수동태",
+ ko:"너의 치아는 적어도 1년에 두 번은 <b>검진을 받아야 한다</b>.",
+ idea:"<b>should</b>(~해야 한다)도 조동사예요. '~되어야 한다, ~받아야 한다'는 <b>should be + p.p.</b>로 나타내요.",
+ why:"치아는 검사를 하는 주체가 아니라 치과 의사에게 <b>검진을 받는 대상</b>이에요. 그래서 should 뒤에 동사원형 <b>be</b>와 과거분사 <b>checked</b>가 차례로 온 <b>should be checked</b>가 맞아요.",
+ no2:["","<b>능동태</b>라서 '너의 치아가 (무엇을) 검사해야 한다'는 뜻이 돼요. 치아는 검사하는 주체가 아니에요.","be 뒤에 <b>동사원형 check</b>가 왔어요. 수동태는 be + <b>과거분사(checked)</b>여야 해요.","조동사 should 뒤에는 <b>동사원형</b>이 와야 하는데 checked가 바로 왔어요. 사이에 <b>be</b>가 빠졌어요."],
+ fix:["","Your teeth <s>should check</s> → <b>should be checked</b> at least twice a year.","Your teeth should be <s>check</s> → <b>checked</b> at least twice a year.","Your teeth should <s>checked</s> → <b>be checked</b> at least twice a year."],
+ rule:["<b>should be + p.p.</b> ~되어야 한다","<b>can be + p.p.</b> ~될 수 있다 / <b>must be + p.p.</b> ~되어야만 한다","표현: <b>at least</b> 적어도 / <b>twice a year</b> 1년에 두 번"],
+ ex:[["Your homework <b>should be finished</b> by Monday.","네 숙제는 월요일까지 끝나야 한다."],["Stars <b>can be seen</b> at night.","별은 밤에 보일 수 있다."]]},
+{id:"g6",src:"Ch1 U2",no:1,inst:BEST,q:"We were ____ about our best friends in class.",opts:["told write","told wrote","told writing","told to write"],ans:3,concept:"5형식 문장의 수동태",
+ ko:"우리는 수업 시간에 가장 친한 친구에 대해 <b>쓰라는 말을 들었다</b>.",
+ idea:"<b>tell + 목적어 + to부정사</b>는 '(목적어)에게 ~하라고 말하다'라는 5형식 문장이에요. 수동태로 바꾸면 목적어가 주어로 가고, <b>목적격 보어인 to부정사는 그대로</b> 남아요.",
+ why:"원래 능동태 문장은 <b>The teacher told us to write</b> about our best friends in class. 정도로 볼 수 있어요. 목적어 us가 주어 We로 이동하고 to write는 그대로 남아서 <b>We were told to write</b>가 돼요.",
+ no2:["<b>to가 빠졌어요.</b> tell은 목적격 보어로 to부정사를 쓰는 동사이고, 수동태에서도 to를 그대로 써야 해요.","were told가 이미 문장의 동사인데 <b>과거형 동사 wrote</b>가 또 왔어요. 접속사 없이 동사 두 개를 이어 쓸 수 없어요.","tell은 목적격 보어로 <b>V-ing를 쓰지 않아요.</b> to부정사만 쓸 수 있어요.",""],
+ fix:["We were told <s>write</s> → <b>to write</b> about our best friends in class.","We were told <s>wrote</s> → <b>to write</b> about our best friends in class.","We were told <s>writing</s> → <b>to write</b> about our best friends in class.",""],
+ rule:["능동: <b>tell + 목적어 + to V</b>","수동: <b>be told + to V</b> (to V는 그대로)","같은 유형: <b>ask, allow, advise, expect, order + 목적어 + to V</b> → <b>be asked / allowed / advised / expected / ordered + to V</b>"],
+ ex:[["I <b>was told to wait</b> outside.","나는 밖에서 기다리라는 말을 들었다."],["We <b>were asked to be</b> quiet.","우리는 조용히 해 달라는 부탁을 받았다."]]},
+{id:"g7",src:"Ch1 U2",no:3,inst:BEST,q:"The invitation ____ all my classmates yesterday.",opts:["sent to","was sent","was sent to","sent for"],ans:2,concept:"4형식 문장의 수동태",
+ ko:"그 초대장은 어제 우리 반 친구들 모두에게 <b>보내졌다</b>.",
+ idea:"<b>4형식</b>은 '주어 + 동사 + <b>간접목적어(~에게)</b> + <b>직접목적어(~을)</b>'예요. <b>직접목적어가 주어인 수동태</b>에서는 간접목적어 앞에 <b>전치사(to / for / of)</b>를 써야 해요. send는 <b>to</b>를 써요.",
+ why:"능동태는 Someone sent <b>all my classmates</b>(간접목적어) <b>the invitation</b>(직접목적어) yesterday.예요. 직접목적어 the invitation이 주어가 되었으므로 수동태 <b>was sent</b>, 간접목적어 앞에 전치사 <b>to</b>를 써서 <b>was sent to</b>가 맞아요.",
+ no2:["be동사가 없는 <b>능동태</b>라서 '초대장이 보냈다'는 뜻이 돼요. 초대장은 보내지는 대상이므로 <b>was</b>가 필요해요.","수동태는 맞지만 간접목적어 all my classmates 앞에 <b>전치사 to가 빠졌어요.</b>","","be동사가 없어 <b>능동태</b>이고, 전치사도 틀렸어요. send는 for가 아니라 <b>to</b>와 함께 써요."],
+ fix:["The invitation <s>sent to</s> → <b>was sent to</b> all my classmates yesterday.","The invitation was sent <b>to</b> all my classmates yesterday.","","The invitation <s>sent for</s> → <b>was sent to</b> all my classmates yesterday."],
+ rule:["직접목적어 주어: <b>be + p.p. + 전치사 + 간접목적어</b>","<b>to</b>: give, send, show, tell, teach, lend, offer","<b>for</b>: buy, make, cook, get / <b>of</b>: ask"],
+ ex:[["A letter <b>was sent to</b> me by Amy.","편지 한 통이 Amy에 의해 나에게 보내졌다."],["This cake <b>was made for</b> my sister.","이 케이크는 내 여동생을 위해 만들어졌다."]]},
+{id:"g8",src:"Ch1 U2",no:6,inst:BEST,q:"My mother made us clean our room after dinner.<br>= We ____ our room after dinner by my mother.",opts:["were made to clean","made to clean","made cleaning","were made clean"],ans:0,concept:"5형식 문장의 수동태",
+ ko:"우리 엄마는 저녁 식사 후에 우리가 방을 청소하게 하셨다.<br>= 우리는 저녁 식사 후에 엄마에 의해 방을 <b>청소하게 되었다</b>.",
+ idea:"<b>사역동사 make</b>는 능동태에서 <b>make + 목적어 + 동사원형</b>으로 써요. 그런데 수동태로 바뀌면 숨어 있던 <b>to가 나타나서 be made + to V</b>가 돼요.",
+ why:"목적어 us가 주어 We로 나왔고 과거(made)이므로 <b>were made</b>예요. 능동태의 동사원형 clean은 수동태에서 <b>to clean</b>으로 바뀌므로 <b>were made to clean</b>이 맞아요.",
+ no2:["","be동사 <b>were가 빠져서</b> 수동태가 아니에요. 능동태가 되어 '우리가 만들었다'처럼 해석돼요.","<b>were가 빠졌고</b>, make는 목적격 보어로 V-ing를 쓰지 않아요. 수동태에서는 <b>to clean</b>이 필요해요.","수동태에서는 <b>동사원형을 그대로 쓸 수 없어요.</b> 능동태의 clean이 <b>to clean</b>으로 바뀌어야 해요. 자주 틀리는 부분이에요."],
+ fix:["","We <s>made to clean</s> → <b>were made to clean</b> our room after dinner by my mother.","We <s>made cleaning</s> → <b>were made to clean</b> our room after dinner by my mother.","We were made <s>clean</s> → <b>to clean</b> our room after dinner by my mother."],
+ rule:["능동: <b>make + 목적어 + 동사원형</b>","수동: <b>be made + to V</b>","지각동사도 비슷해요: see + 목적어 + 동사원형 → <b>be seen to V</b> (V-ing는 그대로 V-ing)"],
+ ex:[["He <b>was made to do</b> the dishes.","그는 설거지를 하게 되었다."],["The students <b>were made to read</b> the book.","학생들은 그 책을 읽게 되었다."]]},
+{id:"g9",src:"Ch1 U3",no:7,inst:BAD,q:"",opts:["My father is satisfied <u>with</u> his new car.","This book is composed <u>of</u> 10 chapters.","We are worried <u>about</u> climate change.","The researchers were surprised <u>in the results</u>."],ans:3,concept:"by 이외의 전치사를 쓰는 수동태",
+ ko:"A) 우리 아버지는 새 차에 만족하신다.<br>B) 이 책은 10개의 장으로 구성되어 있다.<br>C) 우리는 기후 변화에 대해 걱정한다.<br>D) 연구원들은 그 결과에 <b>놀랐다</b>. (at으로 고쳤을 때의 해석)",
+ idea:"수동태라고 해서 항상 by를 쓰는 것은 아니에요. 감정이나 상태를 나타내는 몇몇 표현은 <b>정해진 전치사</b>와 함께 쓰므로 <b>한 덩어리로 암기</b>해야 해요.",
+ why:"<b>틀린 문장</b>을 고르는 문제예요. '~에 놀라다'는 <b>be surprised at</b>이므로 in을 쓴 D가 틀렸어요. <b>in the results → at the results</b>로 고쳐야 해요.",
+ no2:["<b>올바른 문장</b>이에요. be satisfied <b>with</b>는 '~에 만족하다'라는 표현이에요.","<b>올바른 문장</b>이에요. be composed <b>of</b>는 '~로 구성되다'라는 표현이에요.","<b>올바른 문장</b>이에요. be worried <b>about</b>은 '~에 대해 걱정하다'라는 표현이에요.",""],
+ fix:["","","","The researchers were surprised <s>in</s> → <b>at</b> the results."],
+ rule:["<b>be surprised at</b> ~에 놀라다","<b>be satisfied with</b> ~에 만족하다 / <b>be composed of</b> ~로 구성되다","<b>be worried about</b> ~에 대해 걱정하다","<b>be covered with</b> ~로 덮여 있다 / <b>be filled with</b> ~로 가득 차 있다 / <b>be interested in</b> ~에 관심이 있다"],
+ ex:[["I <b>was surprised at</b> the news.","나는 그 소식에 놀랐다."],["The mountain <b>is covered with</b> snow.","그 산은 눈으로 덮여 있다."]]},
+{id:"g10",src:"Ch2 U1-1",no:5,inst:BEST,q:"As Paul doesn't have enough money, he can't buy the concert tickets.<br>= If Paul had enough money, he ____ the concert tickets.",opts:["can buy","could buy","couldn't buy","bought"],ans:1,concept:"가정법 과거",
+ ko:"Paul은 돈이 충분하지 않기 때문에 콘서트 티켓을 살 수 없다.<br>= 만약 Paul에게 돈이 충분히 있다면, 그는 콘서트 티켓을 <b>살 수 있을 텐데</b>.",
+ idea:"<b>가정법 과거</b>는 <b>현재 사실과 반대되는 일</b>을 상상할 때 써요. 이름은 '과거'이고 동사도 과거형이지만 <b>뜻은 현재</b>예요. 현재 사실이 <b>부정이면 가정법은 긍정</b>, 긍정이면 부정으로 바뀌어요.",
+ why:"If절에 과거형 <b>had</b>가 있으므로 가정법 과거예요. 주절은 <b>would / could / might + 동사원형</b>이어야 해요. 현재 사실이 can't buy(살 수 없다)이므로 반대인 긍정 <b>could buy</b>가 맞아요.",
+ no2:["<b>현재형 조동사 can</b>을 썼어요. 가정법 과거의 주절에는 <b>과거형 조동사(could)</b>가 필요해요.","","형태는 맞지만 <b>의미가 반대로 되지 않았어요.</b> 현재 사실이 '살 수 없다(부정)'이므로 가정법은 '살 수 있을 텐데(긍정)'가 되어야 해요.","주절에 <b>조동사가 없어요.</b> 가정법 과거의 주절은 단순 과거형이 아니라 <b>would/could/might + 동사원형</b>이에요."],
+ fix:["If Paul had enough money, he <s>can</s> → <b>could buy</b> the concert tickets.","","If Paul had enough money, he <s>couldn't buy</s> → <b>could buy</b> the concert tickets.","If Paul had enough money, he <s>bought</s> → <b>could buy</b> the concert tickets."],
+ rule:["<b>If + 주어 + 동사 과거형, 주어 + would / could / might + 동사원형</b>","If절의 be동사는 주어에 관계없이 <b>were</b>","현재 사실 <b>부정 ↔ 가정법 긍정</b>"],
+ ex:[["If I <b>had</b> a car, I <b>could drive</b> you home.","내게 차가 있다면 너를 집까지 태워다 줄 수 있을 텐데."],["If I <b>were</b> taller, I <b>would play</b> basketball.","내가 키가 더 크다면 농구를 할 텐데."]]}
+];
+
+</script>
+<script>
+// 추가 문법 문제 20개 (수동태 p, 가정법 c). 원본 시험지가 아니라 새로 만든 문제이므로 별표와 원본 번호가 없습니다.
+const PAST = ["<b>If + 주어 + 동사 과거형, 주어 + would / could / might + 동사원형</b>", "If절의 be동사는 주어에 관계없이 <b>were</b>", "현재 사실 <b>부정 ↔ 가정법 긍정</b>"],
+  PERF = ["<b>If + 주어 + had p.p., 주어 + would / could / might + have p.p.</b>", "<b>과거 사실의 반대</b>를 상상할 때 써요", "과거 사실 <b>부정 ↔ 가정법 긍정</b>"];
+const PASTI = "<b>가정법 과거</b>는 <b>현재 사실과 반대되는 일</b>이나 일어날 가능성이 거의 없는 일을 상상할 때 써요. 동사는 과거형이지만 <b>뜻은 현재</b>예요.",
+  PERFI = "<b>가정법 과거완료</b>는 <b>이미 지나간 과거 사실과 반대되는 일</b>을 상상할 때 써요. '그때 ~했더라면, …했을 텐데'라는 아쉬움이나 안도감을 나타내요.";
+GQ.push(
+{id:"p1",inst:BEST,q:"These cookies ____ by my grandmother every Christmas.",opts:["bake","are baked","is baked","baked"],ans:1,concept:"수동태의 기본 (be + p.p.)",
+ ko:"이 쿠키들은 매년 크리스마스에 우리 할머니에 의해 <b>구워진다</b>.",
+ idea:"주어가 행동을 받으면 수동태 <b>be동사 + p.p.</b>를 써요. be동사는 <b>주어의 수와 시제</b>에 맞춰요.",
+ why:"쿠키는 스스로 굽는 것이 아니라 <b>구워지는 대상</b>이고 뒤에 <b>by my grandmother</b>가 있어요. <b>every Christmas</b>는 반복되는 일이므로 현재 시제, 주어 These cookies는 복수이므로 <b>are baked</b>가 맞아요.",
+ no2:["<b>능동태</b>라서 '쿠키들이 굽는다'는 뜻이 돼요. 쿠키는 굽는 주체가 될 수 없어요.","","수동태 모양은 맞지만 <b>수 일치</b>가 틀렸어요. These cookies는 복수이므로 is가 아니라 <b>are</b>예요.","<b>be동사가 빠져서</b> '쿠키들이 구웠다'라는 능동태 과거가 돼요."],
+ fix:["These cookies <s>bake</s> → <b>are baked</b> by my grandmother every Christmas.","","These cookies <s>is</s> → <b>are</b> baked by my grandmother every Christmas.","These cookies <s>baked</s> → <b>are baked</b> by my grandmother every Christmas."],
+ rule:["현재 수동태 = <b>am / is / are + p.p.</b>","<b>every ~, usually, often</b>은 현재 시제의 단서","<b>by + 행위자</b>가 보이면 수동태를 먼저 의심하기"],
+ ex:[["The park <b>is cleaned</b> every morning.","그 공원은 매일 아침 청소된다."],["These songs <b>are loved by</b> many people.","이 노래들은 많은 사람들에게 사랑받는다."]]},
+{id:"p2",inst:BEST,q:"____ this picture ____ by your sister yesterday?",opts:["Did – taken","Was – took","Was – taken","Were – taken"],ans:2,concept:"수동태의 기본 (be + p.p.)",
+ ko:"이 사진은 어제 네 여동생(언니/누나)에 의해 <b>찍혔니</b>?",
+ idea:"수동태의 의문문은 <b>be동사를 주어 앞으로</b> 보내요: <b>Be동사 + 주어 + p.p. ~?</b>",
+ why:"평서문은 This picture <b>was taken</b> by your sister yesterday.예요. was를 주어 앞으로 보내고 과거분사 taken은 그대로 두면 <b>Was this picture taken ~?</b>이 돼요.",
+ no2:["<b>Did는 일반동사 능동태</b>의 의문문에 쓰고 뒤에 동사원형이 와요. 수동태 의문문은 be동사로 시작해야 해요.","took은 <b>과거형</b>이에요. 수동태에는 <b>과거분사 taken</b>이 필요해요.","","주어 this picture는 <b>단수</b>이므로 Were가 아니라 <b>Was</b>를 써야 해요."],
+ fix:["<s>Did</s> → <b>Was</b> this picture taken by your sister yesterday?","Was this picture <s>took</s> → <b>taken</b> by your sister yesterday?","","<s>Were</s> → <b>Was</b> this picture taken by your sister yesterday?"],
+ rule:["수동태 의문문 = <b>Be동사 + 주어 + p.p. ~?</b>","수동태 부정문 = <b>be동사 + not + p.p.</b>","<b>take – took – taken</b>"],
+ ex:[["<b>Was</b> the letter <b>written</b> in English?","그 편지는 영어로 쓰였니?"],["<b>Are</b> these cars <b>made</b> in Korea?","이 차들은 한국에서 만들어지니?"]]},
+{id:"p3",inst:BEST,q:"The storm damaged many cars last night.<br>= Many cars ____ by the storm last night.",opts:["damaged","was damaged","are damaged","were damaged"],ans:3,concept:"수동태의 기본 (be + p.p.)",
+ ko:"폭풍이 어젯밤에 많은 차를 손상시켰다.<br>= 많은 차가 어젯밤에 폭풍에 의해 <b>손상되었다</b>.",
+ idea:"능동태를 수동태로 바꾸는 순서는 ① <b>목적어를 주어로</b> ② 동사를 <b>be + p.p.</b>로 ③ 원래 주어를 <b>by + 행위자</b>로예요. <b>시제는 그대로</b> 유지해요.",
+ why:"목적어 many cars가 주어가 되었어요. 원래 동사 damaged가 과거이고 새 주어 <b>Many cars가 복수</b>이므로 <b>were damaged</b>가 맞아요.",
+ no2:["<b>be동사가 없는 능동태</b>라서 '많은 차가 손상시켰다'는 뜻이 돼요.","주어 Many cars는 <b>복수</b>이므로 was가 아니라 <b>were</b>를 써야 해요.","<b>시제</b>가 틀렸어요. last night은 과거이므로 are가 아니라 <b>were</b>예요.",""],
+ fix:["Many cars <s>damaged</s> → <b>were damaged</b> by the storm last night.","Many cars <s>was</s> → <b>were</b> damaged by the storm last night.","Many cars <s>are</s> → <b>were</b> damaged by the storm last night.",""],
+ rule:["<b>목적어 → 주어 / 동사 → be + p.p. / 주어 → by + 행위자</b>","능동태의 <b>시제</b>를 be동사에 그대로 옮기기","be동사의 수는 <b>새 주어</b>에 맞추기"],
+ ex:[["Tom broke the cup. → The cup <b>was broken</b> by Tom.","Tom이 컵을 깼다. → 컵이 Tom에 의해 깨졌다."],["She writes the emails. → The emails <b>are written</b> by her.","그녀가 이메일을 쓴다. → 이메일은 그녀에 의해 쓰인다."]]},
+{id:"p4",inst:BEST,q:"The report must ____ by tomorrow.",opts:["be submitted","submit","be submit","submitted"],ans:0,concept:"조동사가 있는 수동태",
+ ko:"그 보고서는 내일까지 <b>제출되어야 한다</b>.",
+ idea:"조동사 뒤에는 <b>동사원형</b>이 와야 하므로 수동태의 be동사는 원형 <b>be</b>가 돼요: <b>조동사 + be + p.p.</b>",
+ why:"보고서는 사람에 의해 <b>제출되는 대상</b>이므로 수동태예요. must 뒤에 <b>be</b>, 그 뒤에 과거분사 <b>submitted</b>가 와요. 여기서 by tomorrow의 <b>by는 '~까지'</b>라는 뜻이지 행위자가 아니에요.",
+ no2:["","<b>능동태</b>라서 '보고서가 (무엇을) 제출해야 한다'는 뜻이 돼요. 보고서는 제출하는 주체가 아니에요.","be 뒤에 <b>동사원형 submit</b>이 왔어요. 수동태에는 <b>과거분사 submitted</b>가 필요해요.","조동사 must 바로 뒤에는 <b>동사원형</b>이 와야 해요. <b>be</b>가 빠졌어요."],
+ fix:["","The report must <s>submit</s> → <b>be submitted</b> by tomorrow.","The report must be <s>submit</s> → <b>submitted</b> by tomorrow.","The report must <s>submitted</s> → <b>be submitted</b> by tomorrow."],
+ rule:["조동사 수동태 = <b>조동사 + be + p.p.</b>","<b>submit – submitted – submitted</b> (t를 한 번 더 써요)","<b>by + 시간</b> ~까지 / <b>by + 사람</b> ~에 의해"],
+ ex:[["The door <b>must be locked</b> at night.","그 문은 밤에 잠겨야 한다."],["The work <b>will be done</b> by Friday.","그 일은 금요일까지 완료될 것이다."]]},
+{id:"p5",inst:BEST,q:"People cannot see germs without a microscope.<br>= Germs ____ without a microscope.",opts:["cannot see","cannot be saw","cannot be seen","can be not seen"],ans:2,concept:"조동사가 있는 수동태",
+ ko:"사람들은 현미경 없이 세균을 볼 수 없다.<br>= 세균은 현미경 없이 <b>보일 수 없다</b>.",
+ idea:"조동사가 있는 수동태의 부정문은 <b>조동사 + not + be + p.p.</b>예요. not은 <b>조동사 바로 뒤</b>에 와요.",
+ why:"세균은 사람들에게 <b>보이는 대상</b>이므로 수동태예요. cannot 뒤에 동사원형 be, see의 과거분사 seen이 와서 <b>cannot be seen</b>이 돼요. 일반 사람들을 뜻하는 by people은 생략됐어요.",
+ no2:["<b>능동태</b>라서 '세균이 (무엇을) 볼 수 없다'는 뜻이 돼요. 원래 문장과 의미가 달라요.","saw는 see의 <b>과거형</b>이에요. 수동태에는 <b>과거분사 seen</b>이 필요해요.","","<b>not의 위치</b>가 틀렸어요. not은 be 뒤가 아니라 <b>조동사 can 바로 뒤</b>에 와야 해요."],
+ fix:["Germs cannot <s>see</s> → <b>be seen</b> without a microscope.","Germs cannot be <s>saw</s> → <b>seen</b> without a microscope.","","Germs <s>can be not seen</s> → <b>cannot be seen</b> without a microscope."],
+ rule:["부정: <b>조동사 + not + be + p.p.</b>","의문: <b>조동사 + 주어 + be + p.p. ~?</b>","<b>see – saw – seen</b>"],
+ ex:[["This water <b>cannot be used</b> for cooking.","이 물은 요리에 사용될 수 없다."],["<b>Can</b> the bike <b>be fixed</b> today?","그 자전거는 오늘 고쳐질 수 있나요?"]]},
+{id:"p6",inst:BEST,q:"My uncle gave me this watch.<br>= This watch ____ me by my uncle.",opts:["gave to","was given to","was given for","was giving to"],ans:1,concept:"4형식 문장의 수동태",
+ ko:"삼촌이 나에게 이 시계를 주셨다.<br>= 이 시계는 삼촌에 의해 나에게 <b>주어졌다</b>.",
+ idea:"4형식 문장에서 <b>직접목적어(~을)</b>가 주어가 되면 간접목적어(~에게) 앞에 <b>전치사 to / for / of</b>를 써요. 어떤 전치사인지는 <b>동사가 결정</b>해요.",
+ why:"직접목적어 this watch가 주어가 되었으므로 수동태 <b>was given</b>이 필요하고, <b>give는 전치사 to</b>를 쓰는 동사이므로 <b>was given to</b>가 맞아요.",
+ no2:["<b>능동태</b>라서 '이 시계가 주었다'는 뜻이 돼요. 시계는 주어지는 대상이에요.","","수동태는 맞지만 <b>전치사</b>가 틀렸어요. give는 for가 아니라 <b>to</b>를 써요.","was giving은 <b>과거진행 능동태</b>('주고 있었다')예요. 수동태에는 <b>과거분사 given</b>이 필요해요."],
+ fix:["This watch <s>gave</s> → <b>was given</b> to me by my uncle.","","This watch was given <s>for</s> → <b>to</b> me by my uncle.","This watch was <s>giving</s> → <b>given</b> to me by my uncle."],
+ rule:["<b>to</b>: give, send, show, tell, teach, lend, offer","간접목적어가 주어면 <b>전치사가 필요 없어요</b>: I was given this watch.","<b>give – gave – given</b>"],
+ ex:[["The prize <b>was given to</b> Sora.","그 상은 소라에게 주어졌다."],["Science <b>is taught to</b> us by Ms. Lee.","과학은 이 선생님에 의해 우리에게 가르쳐진다."]]},
+{id:"p7",inst:BEST,q:"My father made me a wooden chair.<br>= A wooden chair ____ me by my father.",opts:["was made to","was made of","made for","was made for"],ans:3,concept:"4형식 문장의 수동태",
+ ko:"아버지가 나에게 나무 의자를 만들어 주셨다.<br>= 나무 의자가 아버지에 의해 나를 위해 <b>만들어졌다</b>.",
+ idea:"<b>make, buy, cook, get</b>처럼 상대를 <b>위해</b> 해 주는 느낌의 동사는 직접목적어가 주어인 수동태에서 <b>for</b>를 써요.",
+ why:"의자는 만들어지는 대상이므로 <b>was made</b>, make는 간접목적어 앞에 <b>for</b>를 쓰는 동사이므로 <b>was made for</b>가 맞아요.",
+ no2:["<b>전치사</b>가 틀렸어요. to는 give, send 같은 동사와 쓰고 make는 <b>for</b>를 써요.","be made of는 <b>'~로 만들어지다'(재료)</b>예요. '의자가 나로 만들어졌다'는 이상한 뜻이 돼요.","<b>be동사 was가 빠져서</b> 능동태가 됐어요. 의자가 무엇을 만든 것이 아니에요.",""],
+ fix:["A wooden chair was made <s>to</s> → <b>for</b> me by my father.","A wooden chair was made <s>of</s> → <b>for</b> me by my father.","A wooden chair <s>made</s> → <b>was made</b> for me by my father.",""],
+ rule:["<b>for</b>: make, buy, cook, get","<b>be made for + 사람</b> ~를 위해 만들어지다","<b>be made of + 재료</b> ~로 만들어지다"],
+ ex:[["This dress <b>was bought for</b> my sister.","이 원피스는 내 여동생을 위해 구입되었다."],["The table <b>is made of</b> wood.","그 탁자는 나무로 만들어졌다."]]},
+{id:"p8",inst:BEST,q:"We saw a stranger enter the building.<br>= A stranger ____ the building by us.",opts:["was seen to enter","was seen enter","saw to enter","was seen entered"],ans:0,concept:"5형식 문장의 수동태",
+ ko:"우리는 낯선 사람이 그 건물에 들어가는 것을 보았다.<br>= 낯선 사람이 건물에 <b>들어가는 것이</b> 우리에게 <b>목격되었다</b>.",
+ idea:"<b>지각동사(see, hear, watch 등)</b>는 능동태에서 <b>목적어 + 동사원형</b>을 써요. 수동태가 되면 사역동사 make처럼 동사원형이 <b>to부정사</b>로 바뀌어요.",
+ why:"목적어 a stranger가 주어가 되어 <b>was seen</b>이 되고, 동사원형 enter는 수동태에서 <b>to enter</b>로 바뀌므로 <b>was seen to enter</b>가 맞아요.",
+ no2:["","수동태에서는 <b>동사원형을 그대로 쓸 수 없어요.</b> enter 앞에 <b>to</b>가 필요해요.","<b>능동태</b>라서 '낯선 사람이 보았다'는 뜻이 돼요. 낯선 사람은 목격된 대상이에요.","was seen 뒤에 <b>과거형 entered</b>가 바로 올 수 없어요. 목적격 보어였던 enter는 <b>to enter</b>가 되어야 해요."],
+ fix:["","A stranger was seen <s>enter</s> → <b>to enter</b> the building by us.","A stranger <s>saw</s> → <b>was seen</b> to enter the building by us.","A stranger was seen <s>entered</s> → <b>to enter</b> the building by us."],
+ rule:["능동: <b>see / hear + 목적어 + 동사원형</b>","수동: <b>be seen / be heard + to V</b>","능동태에서 V-ing였다면 <b>수동태에서도 V-ing 그대로</b>"],
+ ex:[["He <b>was heard to sing</b> in his room.","그가 방에서 노래하는 소리가 들렸다."],["A dog <b>was seen running</b> in the park.","개 한 마리가 공원에서 달리는 것이 목격되었다."]]},
+{id:"p9",inst:BAD,q:"",opts:["The box <u>is filled with</u> old toys.","The accident <u>was happened</u> last night.","This cake <u>was made for</u> my sister.","My teacher <u>is interested in</u> Korean history."],ans:1,concept:"수동태로 쓸 수 없는 동사",
+ ko:"A) 그 상자는 오래된 장난감으로 가득 차 있다.<br>B) 그 사고는 어젯밤에 <b>일어났다</b>. (happened로 고쳤을 때의 해석)<br>C) 이 케이크는 내 여동생을 위해 만들어졌다.<br>D) 우리 선생님은 한국 역사에 관심이 있으시다.",
+ idea:"수동태는 능동태의 <b>목적어를 주어로</b> 바꾼 문장이에요. 그래서 <b>목적어가 없는 자동사</b>(happen, appear, disappear, arrive 등)는 <b>수동태로 쓸 수 없어요.</b>",
+ why:"<b>틀린 문장</b>을 고르는 문제예요. <b>happen</b>은 '일어나다'라는 자동사라서 수동태가 될 수 없어요. was를 빼고 <b>happened</b>로 써야 해요.",
+ no2:["<b>올바른 문장</b>이에요. be filled <b>with</b>는 '~로 가득 차 있다'예요.","","<b>올바른 문장</b>이에요. make의 직접목적어가 주어인 수동태라서 <b>for</b>를 써요.","<b>올바른 문장</b>이에요. be interested <b>in</b>은 '~에 관심이 있다'예요."],
+ fix:["","The accident <s>was happened</s> → <b>happened</b> last night.","",""],
+ rule:["수동태 불가: <b>happen, appear, disappear, arrive, die</b>","소유·상태 동사도 불가: <b>have(가지다), resemble(닮다)</b>","<b>be filled with / be interested in</b>은 덩어리로 암기"],
+ ex:[["The magician <b>disappeared</b> suddenly.","마술사가 갑자기 사라졌다."],["What <b>happened</b> to your arm?","네 팔에 무슨 일이 일어났니?"]]},
+{id:"p10",inst:BEST,q:"My neighbor takes care of the dog.<br>= The dog ____ my neighbor.",opts:["is taken care by","takes care of by","is taken care of by","is taken of care by"],ans:2,concept:"구동사의 수동태",
+ ko:"내 이웃이 그 개를 돌본다.<br>= 그 개는 내 이웃에 의해 <b>돌보아진다</b>.",
+ idea:"<b>take care of, look after, laugh at</b>처럼 여러 단어가 모여 하나의 동사 역할을 하는 말은 수동태에서도 <b>한 덩어리로 움직여요.</b> 전치사를 빠뜨리면 안 돼요.",
+ why:"take care of(~을 돌보다)를 한 덩어리로 보고 take만 <b>is taken</b>으로 바꾸면 <b>is taken care of</b>가 돼요. 그 뒤에 행위자 <b>by</b> my neighbor가 이어져서 <b>of by</b>가 나란히 와요.",
+ no2:["<b>of가 빠졌어요.</b> take care of는 한 덩어리라서 수동태에서도 of를 남겨야 해요.","<b>능동태</b> 동사 takes를 그대로 썼어요. 개는 돌봄을 받는 대상이므로 <b>is taken</b>이 필요해요.","","<b>단어 순서</b>가 틀렸어요. take care of의 순서대로 taken <b>care of</b>가 되어야 해요."],
+ fix:["The dog is taken care <b>of</b> by my neighbor.","The dog <s>takes</s> → <b>is taken</b> care of by my neighbor.","","The dog is taken <s>of care</s> → <b>care of</b> by my neighbor."],
+ rule:["구동사 수동태 = <b>be + p.p. + 나머지 단어 그대로 + by</b>","<b>be taken care of by</b> ~에게 돌봐지다","<b>be looked after by / be laughed at by</b>"],
+ ex:[["The baby <b>was looked after by</b> her aunt.","그 아기는 이모에 의해 돌보아졌다."],["He <b>was laughed at by</b> the boys.","그는 남자아이들에게 비웃음을 당했다."]]},
+
+{id:"c1",inst:BEST,q:"If I ____ a superhero, I would help people in danger.",opts:["am","were","will be","have been"],ans:1,concept:"가정법 과거",
+ ko:"만약 내가 슈퍼히어로<b>라면</b>, 나는 위험에 처한 사람들을 도울 텐데.",
+ idea:PASTI,why:"나는 실제로 슈퍼히어로가 아니므로 <b>현재 사실의 반대</b>예요. 주절에 <b>would help</b>가 있으니 가정법 과거이고, If절의 be동사는 주어가 I여도 <b>were</b>를 써요.",
+ no2:["<b>현재형 am</b>은 실제로 일어날 수 있는 조건문에 써요. 주절의 would와 짝이 맞지 않아요.","","<b>If절에는 will을 쓰지 않아요.</b> 조건을 나타내는 If절에서는 미래의 일도 현재형으로 쓰고, 가정법 과거라면 과거형을 써야 해요.","<b>현재완료</b>는 가정법에 쓰지 않아요. 주절이 would + 동사원형이면 If절은 <b>과거형</b>이에요."],
+ fix:["If I <s>am</s> → <b>were</b> a superhero, I would help people in danger.","","If I <s>will be</s> → <b>were</b> a superhero, I would help people in danger.","If I <s>have been</s> → <b>were</b> a superhero, I would help people in danger."],
+ rule:PAST,ex:[["If I <b>were</b> you, I <b>would say</b> sorry.","내가 너라면 미안하다고 말할 텐데."],["If it <b>were</b> sunny, we <b>could go</b> outside.","날씨가 맑다면 우리는 밖에 나갈 수 있을 텐데."]]},
+{id:"c2",inst:BEST,q:"If she lived near the school, she ____ to school every day.",opts:["walks","will walk","would walk","would walks"],ans:2,concept:"가정법 과거",
+ ko:"만약 그녀가 학교 근처에 산다면, 매일 학교에 <b>걸어갈 텐데</b>.",
+ idea:PASTI,why:"If절의 동사가 과거형 <b>lived</b>이고 <b>every day</b>로 현재의 습관을 말하므로 가정법 과거예요. 주절은 <b>would + 동사원형</b>, 즉 <b>would walk</b>가 맞아요. 실제로는 학교에서 멀리 산다는 뜻이에요.",
+ no2:["주절에 <b>조동사가 없어요.</b> 가정법 과거의 주절에는 would / could / might가 꼭 필요해요.","<b>will</b>은 현재형 조동사예요. If절이 과거형이면 주절도 과거형 조동사 <b>would</b>를 써야 해요.","","조동사 would 뒤에는 항상 <b>동사원형</b>이 와야 해요. 주어가 she여도 walks가 아니라 <b>walk</b>예요."],
+ fix:["If she lived near the school, she <s>walks</s> → <b>would walk</b> to school every day.","If she lived near the school, she <s>will</s> → <b>would</b> walk to school every day.","","If she lived near the school, she would <s>walks</s> → <b>walk</b> to school every day."],
+ rule:PAST,ex:[["If he <b>had</b> a dog, he <b>would walk</b> it every day.","그에게 개가 있다면 매일 산책시킬 텐데."],["If we <b>lived</b> by the sea, we <b>could swim</b> often.","우리가 바닷가에 산다면 자주 수영할 수 있을 텐데."]]},
+{id:"c3",inst:BEST,q:"As I don't know his address, I can't send him a card.<br>= If I ____ his address, I could send him a card.",opts:["knew","know","didn't know","had known"],ans:0,concept:"가정법 과거",
+ ko:"나는 그의 주소를 모르기 때문에 그에게 카드를 보낼 수 없다.<br>= 만약 내가 그의 주소를 <b>안다면</b>, 그에게 카드를 보낼 수 있을 텐데.",
+ idea:PASTI,why:"현재 사실이 <b>don't know(부정)</b>이므로 가정법에서는 <b>긍정</b>이 되고, 현재 사실의 반대이므로 <b>과거형 knew</b>를 써요.",
+ no2:["","<b>현재형</b>은 가정법에 쓸 수 없어요. 주절의 could에 맞춰 <b>과거형</b>이 필요해요.","시제는 맞지만 <b>의미가 반대로 되지 않았어요.</b> 현재 사실이 부정이므로 가정법은 <b>긍정</b>이어야 해요.","had known은 <b>과거 사실의 반대</b>(가정법 과거완료)예요. 원래 문장이 현재(don't know)이므로 맞지 않아요."],
+ fix:["","If I <s>know</s> → <b>knew</b> his address, I could send him a card.","If I <s>didn't know</s> → <b>knew</b> his address, I could send him a card.","If I <s>had known</s> → <b>knew</b> his address, I could send him a card."],
+ rule:PAST,ex:[["As I am tired, I can't run. → If I <b>weren't</b> tired, I <b>could run</b>.","피곤해서 달릴 수 없다. → 피곤하지 않다면 달릴 수 있을 텐데."],["If I <b>had</b> enough time, I <b>could help</b> you.","시간이 충분하다면 너를 도울 수 있을 텐데."]]},
+{id:"c4",inst:BEST,q:"As Minho is sick, he can't play soccer with us.<br>= If Minho ____ sick, he ____ soccer with us.",opts:["isn't – can play","were – couldn't play","hadn't been – could have played","weren't – could play"],ans:3,concept:"가정법 과거",
+ ko:"민호는 아파서 우리와 축구를 할 수 없다.<br>= 만약 민호가 <b>아프지 않다면</b>, 우리와 축구를 <b>할 수 있을 텐데</b>.",
+ idea:PASTI,why:"현재 사실 <b>is sick(긍정) → weren't sick(부정)</b>, <b>can't play(부정) → could play(긍정)</b>으로 양쪽을 모두 반대로 바꿔요. be동사는 were를 쓰므로 <b>weren't – could play</b>가 맞아요.",
+ no2:["긍정과 부정은 반대로 바꿨지만 <b>시제가 현재형 그대로</b>예요. 가정법 과거는 <b>weren't, could</b>처럼 과거형을 써야 해요.","시제는 맞지만 <b>긍정과 부정을 바꾸지 않았어요.</b> 가정법은 현재 사실과 반대가 되어야 해요.","<b>가정법 과거완료</b> 형태예요. 원래 문장이 현재(is, can't)이므로 가정법 과거를 써야 해요.",""],
+ fix:["If Minho <s>isn't</s> → <b>weren't</b> sick, he <s>can</s> → <b>could</b> play soccer with us.","If Minho <s>were</s> → <b>weren't</b> sick, he <s>couldn't</s> → <b>could</b> play soccer with us.","If Minho <s>hadn't been</s> → <b>weren't</b> sick, he <s>could have played</s> → <b>could play</b> soccer with us.",""],
+ rule:PAST,ex:[["As it is cold, we can't swim. → If it <b>weren't</b> cold, we <b>could swim</b>.","추워서 수영할 수 없다. → 춥지 않다면 수영할 수 있을 텐데."],["If she <b>weren't</b> shy, she <b>would sing</b>.","그녀가 수줍음을 타지 않는다면 노래할 텐데."]]},
+{id:"c5",inst:BAD,q:"",opts:["If I <u>had</u> wings, I could fly to you.","If he <u>were</u> kinder, he would have more friends.","If we had a map, we <u>will find</u> the way.","If she <u>weren't</u> busy, she could join us."],ans:2,concept:"가정법 과거",
+ ko:"A) 내게 날개가 있다면 너에게 날아갈 수 있을 텐데.<br>B) 그가 더 친절하다면 친구가 더 많을 텐데.<br>C) 우리에게 지도가 있다면 길을 <b>찾을 텐데</b>. (would find로 고쳤을 때의 해석)<br>D) 그녀가 바쁘지 않다면 우리와 함께할 수 있을 텐데.",
+ idea:PASTI,why:"<b>틀린 문장</b>을 고르는 문제예요. C는 If절이 과거형 <b>had</b>인 가정법 과거인데 주절에 <b>will</b>을 썼어요. <b>would find</b>로 고쳐야 해요.",
+ no2:["<b>올바른 문장</b>이에요. If절 과거형 had + 주절 could fly로 짝이 맞아요.","<b>올바른 문장</b>이에요. 주어가 he여도 가정법에서는 <b>were</b>를 써요.","","<b>올바른 문장</b>이에요. weren't(과거형) + could join으로 짝이 맞아요."],
+ fix:["","","If we had a map, we <s>will find</s> → <b>would find</b> the way.",""],
+ rule:PAST,ex:[["If I <b>had</b> a key, I <b>would open</b> the door.","내게 열쇠가 있다면 문을 열 텐데."],["비교(실제 조건): If we <b>have</b> a map, we <b>will find</b> the way.","우리에게 지도가 있으면 길을 찾을 것이다."]]},
+{id:"c6",inst:BEST,q:"If we had left earlier, we ____ the train yesterday.",opts:["would catch","would have caught","will catch","caught"],ans:1,concept:"가정법 과거완료",
+ ko:"만약 우리가 더 일찍 떠났더라면, 어제 그 기차를 <b>탔을 텐데</b>.",
+ idea:PERFI,why:"If절이 <b>had left(had p.p.)</b>이고 주절에 <b>yesterday</b>가 있으므로 과거 사실의 반대예요. 주절은 <b>would + have + p.p.</b>인 <b>would have caught</b>가 맞아요. 실제로는 기차를 놓쳤다는 뜻이에요.",
+ no2:["would + 동사원형은 <b>가정법 과거</b>(현재 상황)의 주절이에요. yesterday라는 과거의 일에는 <b>would have p.p.</b>가 필요해요.","","<b>will</b>은 미래를 나타내므로 yesterday와 함께 쓸 수 없고, 가정법에는 <b>would</b>를 써요.","주절에 <b>조동사가 없어요.</b> 단순 과거형은 실제로 기차를 탔다는 뜻이 되어 버려요."],
+ fix:["If we had left earlier, we <s>would catch</s> → <b>would have caught</b> the train yesterday.","","If we had left earlier, we <s>will catch</s> → <b>would have caught</b> the train yesterday.","If we had left earlier, we <s>caught</s> → <b>would have caught</b> the train yesterday."],
+ rule:PERF,ex:[["If I <b>had seen</b> you, I <b>would have said</b> hello.","너를 봤더라면 인사했을 텐데."],["If he <b>had run</b> faster, he <b>could have won</b>.","그가 더 빨리 달렸더라면 이길 수 있었을 텐데."]]},
+{id:"c7",inst:BEST,q:"If Jane ____ the alarm, she would not have been late this morning.",opts:["hears","has heard","heard","had heard"],ans:3,concept:"가정법 과거완료",
+ ko:"만약 Jane이 알람 소리를 <b>들었더라면</b>, 오늘 아침에 늦지 않았을 텐데.",
+ idea:PERFI,why:"주절이 <b>would not have been(would have p.p.)</b>이므로 가정법 과거완료예요. If절에는 <b>had + p.p.</b>인 <b>had heard</b>가 와야 해요. 실제로는 알람을 못 들어서 늦었어요.",
+ no2:["<b>현재형</b>은 실제로 일어날 수 있는 조건에 써요. 이미 지나간 일의 반대를 말할 수 없어요.","<b>has p.p.(현재완료)</b>는 가정법에 쓰지 않아요. has가 아니라 <b>had</b>가 필요해요.","단순 과거형은 <b>가정법 과거</b>의 If절이에요. 주절이 would have p.p.이면 If절은 <b>had p.p.</b>여야 해요.",""],
+ fix:["If Jane <s>hears</s> → <b>had heard</b> the alarm, she would not have been late this morning.","If Jane <s>has</s> → <b>had</b> heard the alarm, she would not have been late this morning.","If Jane <s>heard</s> → <b>had heard</b> the alarm, she would not have been late this morning.",""],
+ rule:PERF,ex:[["If you <b>had called</b> me, I <b>would have helped</b> you.","네가 나에게 전화했더라면 너를 도와줬을 텐데."],["If it <b>hadn't rained</b>, we <b>would have had</b> a picnic.","비가 오지 않았더라면 우리는 소풍을 갔을 텐데."]]},
+{id:"c8",inst:BEST,q:"As I didn't bring my umbrella, I got wet.<br>= If I ____ my umbrella, I wouldn't have gotten wet.",opts:["had brought","brought","hadn't brought","have brought"],ans:0,concept:"가정법 과거완료",
+ ko:"나는 우산을 가져오지 않아서 젖었다.<br>= 만약 내가 우산을 <b>가져왔더라면</b>, 젖지 않았을 텐데.",
+ idea:PERFI,why:"과거 사실 <b>didn't bring(부정)</b>의 반대이므로 <b>긍정</b>이고, 과거 사실의 반대는 had p.p.로 쓰므로 <b>had brought</b>가 맞아요.",
+ no2:["","단순 과거형은 <b>현재 사실의 반대</b>에 써요. 주절이 wouldn't have gotten이므로 <b>had p.p.</b>가 필요해요.","형태는 맞지만 <b>의미가 반대로 되지 않았어요.</b> 과거 사실이 부정이므로 가정법은 <b>긍정</b>이어야 해요.","<b>have p.p.(현재완료)</b>는 가정법에 쓰지 않아요. have가 아니라 <b>had</b>예요."],
+ fix:["","If I <s>brought</s> → <b>had brought</b> my umbrella, I wouldn't have gotten wet.","If I <s>hadn't brought</s> → <b>had brought</b> my umbrella, I wouldn't have gotten wet.","If I <s>have</s> → <b>had</b> brought my umbrella, I wouldn't have gotten wet."],
+ rule:[...PERF,"<b>bring – brought – brought</b>"],ex:[["As I didn't eat lunch, I was hungry. → If I <b>had eaten</b> lunch, I <b>wouldn't have been</b> hungry.","점심을 먹지 않아서 배가 고팠다. → 점심을 먹었더라면 배고프지 않았을 텐데."],["If she <b>had worn</b> a coat, she <b>wouldn't have caught</b> a cold.","그녀가 코트를 입었더라면 감기에 걸리지 않았을 텐데."]]},
+{id:"c9",inst:BEST,q:"Because he didn't study hard, he failed the test.<br>= If he ____ hard, he ____ the test.",opts:["studied – wouldn't fail","had studied – wouldn't have failed","hadn't studied – would have failed","has studied – won't have failed"],ans:1,concept:"가정법 과거완료",
+ ko:"그는 열심히 공부하지 않아서 시험에 떨어졌다.<br>= 만약 그가 열심히 <b>공부했더라면</b>, 시험에 <b>떨어지지 않았을 텐데</b>.",
+ idea:PERFI,why:"원래 문장이 과거(didn't, failed)이므로 가정법 과거완료를 써요. <b>didn't study(부정) → had studied(긍정)</b>, <b>failed(긍정) → wouldn't have failed(부정)</b>으로 양쪽 모두 반대로 바꿔요.",
+ no2:["<b>가정법 과거</b> 형태예요. 원래 문장이 과거의 일이므로 한 단계 더 과거인 <b>had p.p. – would have p.p.</b>를 써야 해요.","","형태는 맞지만 <b>긍정과 부정을 바꾸지 않았어요.</b> 가정법은 과거 사실과 반대가 되어야 해요.","<b>has p.p.와 will</b>은 가정법에 쓰지 않아요. <b>had</b>와 <b>would</b>로 바꿔야 해요."],
+ fix:["If he <s>studied</s> → <b>had studied</b> hard, he <s>wouldn't fail</s> → <b>wouldn't have failed</b> the test.","","If he <s>hadn't studied</s> → <b>had studied</b> hard, he <s>would have failed</s> → <b>wouldn't have failed</b> the test.","If he <s>has</s> → <b>had</b> studied hard, he <s>won't</s> → <b>wouldn't</b> have failed the test."],
+ rule:PERF,ex:[["Because I was sick, I missed the party. → If I <b>hadn't been</b> sick, I <b>wouldn't have missed</b> the party.","아파서 파티에 못 갔다. → 아프지 않았더라면 파티를 놓치지 않았을 텐데."],["If they <b>had practiced</b> more, they <b>would have won</b>.","그들이 더 연습했더라면 이겼을 텐데."]]},
+{id:"c10",inst:BEST,q:"내가 너의 전화번호를 알았더라면, 너에게 전화했을 텐데.<br>= If I ____ your phone number, I ____ you.",opts:["knew – would call","had known – would call","had known – would have called","knew – would have called"],ans:2,concept:"가정법 과거완료",
+ ko:"내가 너의 전화번호를 <b>알았더라면</b>, 너에게 <b>전화했을 텐데</b>.",
+ idea:PERFI,why:"'알았더라면, 전화했을 텐데'는 <b>과거 사실의 반대</b>예요. If절은 <b>had known</b>, 주절은 <b>would have called</b>로 짝을 맞춰요. 실제로는 번호를 몰라서 전화하지 못했어요.",
+ no2:["<b>가정법 과거</b>라서 '(지금) 안다면, 전화할 텐데'라는 뜻이 돼요. 우리말 문장의 시점과 달라요.","If절은 맞지만 <b>주절</b>이 틀렸어요. '전화했을 텐데'는 과거의 일이므로 <b>would have called</b>예요.","","주절은 맞지만 <b>If절</b>이 틀렸어요. '알았더라면'은 <b>had known</b>이에요."],
+ fix:["If I <s>knew</s> → <b>had known</b> your phone number, I <s>would call</s> → <b>would have called</b> you.","If I had known your phone number, I <s>would call</s> → <b>would have called</b> you.","","If I <s>knew</s> → <b>had known</b> your phone number, I would have called you."],
+ rule:[...PERF,"해석 비교: <b>~라면 …할 텐데</b>(가정법 과거) / <b>~했더라면 …했을 텐데</b>(가정법 과거완료)"],ex:[["If I <b>had known</b> the answer, I <b>would have told</b> you.","답을 알았더라면 너에게 말해 줬을 텐데."],["If we <b>had taken</b> a taxi, we <b>would have arrived</b> on time.","택시를 탔더라면 제시간에 도착했을 텐데."]]}
+);
+
+</script>
+<script>
+{
+const $ = s => document.querySelector(s), app = $('#app');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuf = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const pick = a => a[Math.random() * a.length | 0], pct = (a, b) => b ? Math.round(a / b * 100) : 0;
+const BYW = Object.fromEntries(WORDS.map(w => [w.w, w])), QS = { v: VQ, g: GQ }, BYQ = Object.fromEntries([...VQ, ...GQ].map(q => [q.id, q]));
+const DIM = { m: '뜻', s: '스펠링', c: '문맥' }, DAY = 864e5, GAPS = [1, 3, 7, 14];
+const POS = { n: '명사', v: '동사', adj: '형용사', adv: '부사', '표현': '표현' };
+
+/* ---------- 저장 (이 브라우저, 이름별) ---------- */
+const KEY = 'mt1hub:', mem = {};
+const get = k => { try { return localStorage.getItem(KEY + k); } catch { return mem[k] ?? null; } };
+const put = (k, v) => { mem[k] = v; try { localStorage.setItem(KEY + k, v); } catch {} };
+let who = get('who') || '', st;
+const load = () => { let d = null; try { d = JSON.parse(get('data:' + who)); } catch {} st = Object.assign({ q: {}, qx: {}, ord: {}, qi: {}, rv: {}, sub: {}, w: {}, sess: {}, tests: [], days: {} }, d || {}); if (!st.qw) { st.qw = {}; for (const i in st.q) if (!st.q[i].ok) st.qw[i] = st.q[i].a; } }; // qw: 아직 다시 맞히지 못한 문제와 그때 고른 답
+const save = () => put('data:' + who, JSON.stringify(st));
+load();
+
+/* ---------- 단어 상태 ---------- */
+const rec = w => st.w[w] || (st.w[w] = { m: 0, s: 0, c: 0, x: { m: 0, s: 0, c: 0 }, n: 0, t: 0, lv: 0, due: 0, card: '', note: {} });
+const see = w => st.w[w] || { m: 0, s: 0, c: 0, x: { m: 0, s: 0, c: 0 }, n: 0, t: 0, lv: 0, due: 0, card: '', note: {} };
+const done = r => r.m >= 2 && r.s >= 2 && r.c >= 2;
+const status = w => { const r = see(w); return done(r) ? 'd' : r.n || r.card ? 'g' : 'n'; };
+const STN = { d: '암기 완료', g: '학습 중', n: '미학습' };
+const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, 0)}-${String(d.getDate()).padStart(2, 0)}`; };
+const tally = ok => { const d = st.days[today()] || (st.days[today()] = { n: 0, ok: 0 }); d.n++; if (ok) d.ok++; };
+function record(w, dim, ok, quiet) {
+  const r = rec(w), was = done(r); r.n++;
+  if (ok) { r[dim] = Math.min(3, r[dim] + 1); r.x[dim] = Math.max(0, r.x[dim] - 1); if (r[dim] >= 2) delete r.note[dim]; }
+  else { r[dim] = 0; r.x[dim]++; r.t++; r.note[dim] = 1; r.lv = 0; }
+  if (done(r) && (!was || r.due <= Date.now())) { r.due = Date.now() + GAPS[Math.min(r.lv, 3)] * DAY; r.lv++; }
+  if (!quiet) tally(ok);
+}
+const inWeek = wk => WORDS.filter(w => !wk || w.wk == wk).map(w => w.w);
+const noted = () => WORDS.map(w => w.w).filter(w => Object.keys(see(w).note).length);
+const repeat = () => WORDS.map(w => w.w).filter(w => see(w).t >= 2 && !done(see(w)));
+
+/* ---------- 단어 형태와 보기 ---------- */
+const gloss = w => BYW[w].ko.replace(/\([^)]*\)/g, '').split(/[,;]/).map(s => s.trim());
+const pair = (a, b) => { const A = BYW[a], B = BYW[b]; return A.kind == 's' && A.of == b || B.kind == 's' && B.of == a; };
+const clash = (a, b) => a == b || pair(a, b) || gloss(a).some(g => gloss(b).includes(g));
+const twin = w => WORDS.some(o => o.w != w && gloss(w).some(g => gloss(o.w).includes(g)));
+const IRR = { rise: ['rose', 'risen'], teach: ['taught'], 'stay up': ['stayed up', 'stays up'], 'come up with': ['came up with'], 'stand up to': ['stood up to'], nod: ['nodded'], commit: ['committed'], bully: ['bullies'] };
+const FORM = {};
+for (const { w, pos } of WORDS) {
+  const f = [w, ...(IRR[w] || [])];
+  if (pos == 'n') f.push(w + 's'); if (pos == 'v') f.push(w + 's', w + (w.endsWith('e') ? 'd' : 'ed'));
+  f.forEach(x => FORM[x] = FORM[x] || w);
+}
+const baseOf = x => FORM[x] || FORM[x.replace(/ (me|him|her|them)$/, '')] || (/^leave .+ alone$/.test(x) ? 'leave someone alone' : null);
+const ansOf = it => { const w = BYW[it.w]; return it.e == null ? w.w : w.ex[it.e][0].match(/\{(.+?)\}/)[1]; };
+const maskW = (s, first) => [...s].map((c, i) => c == ' ' ? '\u2003' : i == 0 && first ? c : '_').join(' ');
+const dimOf = t => ({ en2ko: 'm', ko2en: 'm', spell: 's', blank: 'c', blankT: 'c' }[t]);
+function item(w, t) {
+  const it = { w, t, a: null };
+  if (t == 'blank' || t == 'blankT') { const r = see(w); it.e = st.lastEx?.[w] == 0 ? 1 : st.lastEx?.[w] == 1 ? 0 : (Math.random() * 2 | 0); (st.lastEx ||= {})[w] = it.e; }
+  if (t == 'blank') it.o = shuf([ansOf(it), ...BYW[w].ex[it.e][4].split('|')]);
+  if (t == 'en2ko' || t == 'ko2en') {
+    const o = [w], pool = shuf(WORDS.map(x => x.w)).sort((a, b) => (BYW[b].pos == BYW[w].pos) - (BYW[a].pos == BYW[w].pos));
+    for (const x of pool) if (o.length < 4 && !o.some(y => clash(x, y))) o.push(x);
+    it.o = shuf(o);
+  }
+  return it;
+}
+const norm = s => s.trim().toLowerCase().replace(/\s+/g, ' ').replace(/[.,!?]+$/, '');
+const right = it => it.t == 'spell' || it.t == 'blankT' ? norm(it.a || '') == ansOf(it).toLowerCase() : it.t == 'blank' ? it.a == ansOf(it) : it.a == it.w;
+function diff(a, b) { // a 입력, b 정답
+  const m = a.length, n = b.length, L = Array.from({ length: m + 1 }, () => Array(n + 1).fill(0));
+  for (let i = m - 1; i >= 0; i--) for (let j = n - 1; j >= 0; j--) L[i][j] = a[i] == b[j] ? 1 + L[i + 1][j + 1] : Math.max(L[i + 1][j], L[i][j + 1]);
+  let i = 0, j = 0, x = '', y = ''; const sp = c => c == ' ' ? '&nbsp;' : esc(c);
+  while (i < m || j < n) {
+    if (i < m && j < n && a[i] == b[j]) { x += sp(a[i++]); y += sp(b[j++]); }
+    else if (j >= n || i < m && L[i + 1][j] >= L[i][j + 1]) x += `<i>${sp(a[i++])}</i>`;
+    else y += `<mark>${sp(b[j++])}</mark>`;
+  }
+  return `<div><span class="sub">내가 쓴 답</span><div class="diff">${x || '(빈칸)'}</div><span class="sub">올바른 스펠링</span><div class="diff">${y}</div></div>`;
+}
+
+/* ---------- 공통 조각 ---------- */
+let tt; const toast = s => { const t = $('#toast'); t.textContent = s; t.className = 'on'; clearTimeout(tt); tt = setTimeout(() => t.className = '', 2200); };
+const YAY = ['정답입니다.', '정확합니다.', '잘했습니다.', '맞았습니다.', '좋습니다.'];
+const HUG = ['해설에서 이유를 확인해 보세요.', '헷갈리기 쉬운 문제예요. 해설을 읽어 보세요.', '어느 부분에서 헷갈렸는지 확인해 보세요.', '한 번 정리해 두면 다음엔 맞힐 수 있어요.'];
+const verdict = (ok, k) => `<p class="verdict ${ok ? 'ok' : 'no'}" role="status">${ok ? '○ ' + YAY[k % 5] : '✕ 오답입니다.<small>' + HUG[k % 4] + '</small>'}</p>`;
+const SND = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zM16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg>';
+const snd = w => `<button class="snd" data-a="say" data-v="${esc(w)}" aria-label="${esc(w)} 발음 듣기">${SND}</button>`;
+function say(t) {
+  const s = window.speechSynthesis; if (!s) return toast('이 브라우저는 발음 듣기를 지원하지 않아요.');
+  try { s.cancel(); const u = new SpeechSynthesisUtterance(t), v = s.getVoices(); u.lang = 'en-US'; u.rate = .9; u.voice = v.find(x => x.lang == 'en-US' && x.localService) || v.find(x => /^en/.test(x.lang)) || null; s.speak(u); } catch { toast('발음을 재생할 수 없어요.'); }
+}
+const top_ = (h, p = '') => `<div class="top"><h2>${h}</h2>${p && `<p>${p}</p>`}</div>`;
+const exHtml = (e, tag = 'b') => esc(e[0]).replace(/\{(.+?)\}/, `<${tag}>$1</${tag}>`);
+const wlist = ws => `<ul class="wl">${ws.map(w => { const r = see(w), s = status(w), n = Object.keys(r.note).map(d => DIM[d]).join('·'); return `<li>${snd(w)}<div><b>${esc(w)}</b> <span class="tag">${BYW[w].pos}</span><p>${esc(BYW[w].ko)}</p>${n ? `<p style="color:var(--no)">약점: ${n} · 틀린 횟수 ${r.t}</p>` : ''}</div><span class="st ${s}">${STN[s]}</span></li>`; }).join('')}</ul>`;
+const counts = () => { const c = { d: 0, g: 0, n: 0 }; WORDS.forEach(w => c[status(w.w)]++); return c; };
+const progBar = () => { const c = counts(), N = WORDS.length; return `<div class="bar" role="img" aria-label="암기 완료 ${c.d}, 학습 중 ${c.g}, 미학습 ${c.n}"><i style="width:${c.d / N * 100}%"></i><i class="l" style="width:${c.g / N * 100}%"></i></div>`; };
+
+/* ---------- 메인 ---------- */
+const HERO = `<svg viewBox="0 0 1200 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="왼쪽은 해 뜨는 아침의 새, 오른쪽은 달밤의 부엉이">
+<defs><linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd76a"/><stop offset="1" stop-color="#ffb08a"/></linearGradient><linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a2c3f"/><stop offset="1" stop-color="#12616a"/></linearGradient></defs>
+<path fill="url(#d)" d="M0 0H640L560 300H0z"/><path fill="url(#n)" d="M640 0H1200V300H560z"/>
+<circle cx="400" cy="205" r="78" fill="#fff3b8"/><path d="M905 38a44 44 0 1 0 41 60 38 38 0 0 1-41-60z" fill="#fdf6d2"/>
+<g fill="#fdf6d2"><circle cx="700" cy="60" r="3"/><circle cx="770" cy="110" r="2.5"/><circle cx="830" cy="40" r="3"/><circle cx="1010" cy="60" r="3"/><circle cx="1090" cy="120" r="2.5"/><circle cx="670" cy="130" r="2"/></g>
+<path d="M0 262Q150 205 330 250T585 240L560 300H0z" fill="#e8794f"/><path d="M0 285Q200 240 400 278T572 262L560 300H0z" fill="#b8145f"/>
+<path d="M580 225Q720 180 860 232T1200 200V300H560z" fill="#0b4650"/><path d="M566 270Q760 235 930 272T1200 250V300H560z" fill="#08343c"/>
+<path d="M300 246Q450 232 602 244T900 238" fill="none" stroke="#5a2b1c" stroke-width="13" stroke-linecap="round"/><path d="M360 243q-14-22-34-24M850 239q18-20 34-18" fill="none" stroke="#5a2b1c" stroke-width="7" stroke-linecap="round"/>
+<g><path d="M424 196L370 176l12 34z" fill="#0a464c"/><path d="M412 190c4-44 40-70 78-62 34 7 44 40 34 68-10 30-40 44-68 40-28-3-46-20-44-46z" fill="#0d7f86"/><path d="M452 232c26 8 60-4 70-34 6-20-2-34-14-38-6 34-24 58-56 72z" fill="#fff3b8"/><path d="M424 192c14-22 44-26 58-14-2 26-26 42-56 34z" fill="#0a5a60"/><circle cx="501" cy="152" r="7" fill="#fff"/><circle cx="503" cy="152" r="4" fill="#10292c"/><path d="M522 150l30 9-28 11z" fill="#ffe45c"/><path d="M464 234v10M484 234v10" stroke="#5a2b1c" stroke-width="4"/></g>
+<g><path d="M668 128q-8-26-4-38 20 4 34 18h34q14-14 34-18 4 12-4 38 14 26 12 56c-2 34-26 56-59 56s-57-22-59-56q-2-30 12-56z" fill="#a9785a"/><path d="M715 162c26 0 38 20 36 40-2 22-16 34-36 34s-34-12-36-34c-2-20 10-40 36-40z" fill="#f0d9b8"/><path d="M698 190q6 7 12 0M720 190q6 7 12 0M709 206q6 7 12 0" fill="none" stroke="#a9785a" stroke-width="4" stroke-linecap="round"/><path d="M656 170q-8 40 20 58 4-34-10-62zM774 170q8 40-20 58-4-34 10-62z" fill="#7f5640"/><circle cx="693" cy="138" r="21" fill="#fff"/><circle cx="737" cy="138" r="21" fill="#fff"/><circle cx="695" cy="139" r="11" fill="#10292c"/><circle cx="735" cy="139" r="11" fill="#10292c"/><circle cx="699" cy="135" r="3.5" fill="#fff"/><circle cx="739" cy="135" r="3.5" fill="#fff"/><path d="M708 150h14l-7 14z" fill="#ffe45c"/><path d="M700 238v8M730 238v8" stroke="#ffe45c" stroke-width="6" stroke-linecap="round"/></g></svg>`;
+const MENU = [['Monthly Test 1 Review', 'r', [['vocab-review', 'Vocabulary Review <span class="star">★</span>', '별표 어휘 문제 10개와 선택지 단어 풀이'], ['grammar-review', 'Grammar Review <span class="star">★</span>', '별표 10문제와 수동태·가정법 추가 20문제']]],
+ ['Vocabulary Master', '', [['flashcards', 'Flashcards', '카드를 뒤집으며 외우기'], ['meaning', 'Meaning Quiz', '뜻과 단어를 4지선다로'], ['spelling', 'Spelling Quiz', '뜻을 보고 직접 쓰기'], ['blank', 'Fill in the Blank', '예문 빈칸에 알맞은 단어'], ['matching', 'Matching Game', '단어와 뜻 짝 맞추기'], ['mock', 'Vocabulary Mock Test', '힌트 없는 실전 시험'], ['smart', 'Smart Review', '약한 단어만 골라 주는 맞춤 복습']]],
+ ['My Study', '', [['progress', '학습 진행률', '단어 상태와 문제 풀이 현황'], ['notebook', '나의 오답노트', '틀린 문제와 단어 모음'], ['unlearned', '미암기 단어', '아직 못 외운 단어'], ['weak-grammar', '취약 문법', '자주 틀리는 문법과 공식'], ['results', '학습 결과', '시험 점수와 날짜별 기록']]]];
+function home() {
+  const c = counts();
+  return `<div class="hero">${HERO}<div><h1>Irene’s Class | MT1 Study Hub</h1><div><p>단어 ${WORDS.length}개 중 <b>${c.d}개 암기 완료</b>, ${c.g}개 학습 중</p>${progBar()}</div>
+  <div class="row"><button class="btn" data-a="smartgo">${c.d + c.g ? '맞춤 복습 이어 하기' : '맞춤 복습 시작하기'}</button></div>
+  <form id="whof"><label for="name">학생 이름</label><input id="name" maxlength="12" autocomplete="off" value="${esc(who)}" placeholder="이름"><button>${who ? '바꾸기' : '저장'}</button></form>
+  <p style="font-size:14px">${who ? esc(who) + ' 학생의 기록을 보고 있어요. ' : ''}기록은 이 브라우저에 이름별로 저장돼요.</p></div></div>
+  ${MENU.map(([h, k, a]) => `<nav class="menu ${k}" aria-label="${h}"><h2>${h}</h2><ul>${a.map(([r, b, s]) => `<li><a href="#${r}"><b>${b}</b><span>${s}</span></a></li>`).join('')}</ul></nav>`).join('')}`;
+}
+
+/* ---------- 별표 문제 Review ---------- */
+let sec = 'v';
+const TITLE = { v: 'Vocabulary Review', g: 'Grammar Review' };
+const isC = q => q.concept?.startsWith('가정법'), tagOf = q => q.no ? q.src : '추가 문제', nameOf = q => q.no ? `${q.src} ${q.no}번` : '추가 문제';
+function order(s) {
+  const all = QS[s].map(q => q.id);
+  if (!st.ord[s]?.length) return st.ord[s] = shuf(all);
+  // 예전에 저장된 순서에 새로 추가된 문제를 섞어 넣고, 풀던 기록은 그대로 둔다
+  const add = st.sub[s] ? [] : all.filter(i => !st.ord[s].includes(i));
+  if (add.length) { const o = st.ord[s], did = o.filter(i => st.q[i]), cur = o[st.qi[s] || 0]; st.ord[s] = [...did, ...shuf([...o.filter(i => !st.q[i]), ...add])]; st.qi[s] = Math.max(0, st.ord[s].indexOf(did.length == o.length ? st.ord[s][did.length] : cur)); st.rv[s] = 0; }
+  return st.ord[s];
+}
+const qtext = q => q.q.replace(/____/g, '<span class="gap">&emsp;&emsp;</span>');
+function explain(q, a) {
+  const L = i => 'ABCD'[i], ans = `${L(q.ans)}) ${q.opts[q.ans]}`;
+  const head = `<div><h3>정답: ${ans}</h3></div><div><h3>문장 해석</h3><p>${q.ko}</p></div>`;
+  if (q.tb) return `${head}
+   <div><h3>정답 단어</h3><p><b>${q.opts[q.ans]}</b> · ${q.tb[q.ans][0]} · ${q.tb[q.ans][1]}</p></div>
+   <div><h3>정답인 이유</h3><p>${q.why}</p></div>
+   <div><h3>선택지 단어 한눈에 보기</h3><table><thead><tr><th>단어</th><th>품사</th><th>뜻</th></tr></thead><tbody>${q.opts.map((o, i) => `<tr class="${i == q.ans ? 'a' : ''}"><td>${L(i)}) ${o}</td><td>${q.tb[i][0]}</td><td>${q.tb[i][1]}</td></tr>`).join('')}</tbody></table></div>
+   <div><h3>다른 선택지가 안 되는 이유</h3><ul>${q.opts.map((o, i) => i == q.ans ? '' : `<li><b>${L(i)}) ${o}</b>: ${q.tb[i][2]}</li>`).join('')}</ul></div>
+   <div class="rule"><h3>관련 표현</h3><ul>${q.rel.map(r => `<li><b>${r[0]}</b> ${r[1]}</li>`).join('')}</ul></div>`;
+  return `${head}
+   <div><h3>핵심 문법: ${q.concept}</h3><p>${q.idea}</p></div>
+   <div><h3>정답인 이유</h3><p>${q.why}</p></div>
+   <div><h3>${q.q ? '다른 선택지가 틀린 이유' : '나머지 문장이 맞는 이유'}</h3><ul>${q.opts.map((o, i) => i == q.ans ? '' : `<li><b>${L(i)}) ${o}</b><br>${q.no2[i]}</li>`).join('')}</ul></div>
+   <div><h3>올바르게 고친 문장</h3><ul>${q.fix.map((f, i) => f ? `<li>${L(i)}) ${f}</li>` : '').join('')}</ul></div>
+   <div class="rule"><h3>암기할 공식</h3><ul>${q.rule.map(r => `<li>${r}</li>`).join('')}</ul></div>
+   <div><h3>추가 예문</h3><ul>${q.ex.map(e => `<li>${e[0]}<br><span class="sub">${e[1]}</span></li>`).join('')}</ul></div>`;
+}
+const qstat = s => { const o = order(s), a = o.filter(i => st.q[i]), ok = a.filter(i => st.q[i].ok); return { n: o.length, a: a.length, ok: ok.length, x: a.length - ok.length }; };
+function review(s) {
+  sec = s; const o = order(s), k = Math.min(st.qi[s] || 0, o.length - 1), q = BYQ[o[k]], r = st.q[q.id], c = qstat(s);
+  if (st.rv[s]) return reviewEnd(s);
+  return `${top_(TITLE[s] + ' <span class="star">★</span>', st.sub[s] ? `고른 문제 ${c.n}개만 푸는 중이에요.` : s == 'g' ? `별표 문제 10개와 추가 문제 20개예요. 풀면 바로 해설이 나와요.` : `별표 문제 ${c.n}개를 풀면 바로 해설이 나와요.`)}
+  <div class="bar"><i style="width:${pct(c.a, c.n)}%"></i></div>
+  <div class="stat"><div>진행<b>${c.a}/${c.n}</b></div><div>정답률<b>${c.a ? pct(c.ok, c.a) + '%' : '-'}</b></div><div>정답<b style="color:var(--ok)">${c.ok}</b></div><div>오답<b style="color:var(--no)">${c.x}</b></div></div>
+  <div class="dots">${o.map((id, i) => `<button data-a="qgo" data-v="${i}" class="${st.q[id] ? st.q[id].ok ? 'ok' : 'no' : ''} ${i == k ? 'on' : ''}" aria-label="${i + 1}번째 문제${st.q[id] ? st.q[id].ok ? ', 정답' : ', 오답' : ''}">${i + 1}</button>`).join('')}</div>
+  <p class="sub"><span class="tag">${tagOf(q)}</span> ${q.no ? `<span class="star">★</span> 원본 ${q.no}번 · ` : ''}${q.inst}</p>
+  ${q.no || q.q ? `<div class="qq">${q.no ? q.no + '. ' : ''}${qtext(q)}</div>` : '<div style="height:16px"></div>'}
+  <div class="opts">${q.opts.map((t, i) => `<button data-a="qans" data-v="${i}" ${r ? 'disabled' : ''} class="${r ? i == q.ans ? 'ok' : i == r.a ? 'no' : '' : ''}"><span>${'ABCD'[i]})</span><span>${t}</span>${r ? i == q.ans ? '<em>정답</em>' : i == r.a ? '<em>내 답</em>' : '' : ''}</button>`).join('')}</div>
+  ${r ? `<div class="fb">${verdict(r.ok, k)}${explain(q)}</div>` : ''}
+  <div class="row end"><button class="btn b" data-a="qgo" data-v="${k - 1}" ${k ? '' : 'disabled'}>이전 문제</button>${c.a == c.n ? '<button class="btn" data-a="qend">결과 보기</button>' : ''}<button class="btn" data-a="qgo" data-v="${k + 1}" ${k < o.length - 1 ? '' : 'disabled'}>다음 문제</button></div>
+  <section class="s">${s == 'g' ? `<h3>골라 풀기</h3><div class="chips">${[['p', '수동태만'], ['c', '가정법만'], ['s', '별표만'], ['x', '추가 문제만']].map(([v, t]) => `<button data-a="qsel" data-v="${v}">${t}</button>`).join('')}</div>` : ''}<div class="row">${st.sub[s] ? '<button class="btn" data-a="qback2">전체 문제로 돌아가기</button>' : ''}<button class="btn b" data-a="qmix">문제 순서 섞기</button><button class="btn b" data-a="qsort">원본 순서로</button><button class="btn b" data-a="qwrong">틀린 문제만 다시</button><button class="btn b" data-a="qall">전체 다시 풀기</button></div></section>`;
+}
+function reviewEnd(s) {
+  const c = qstat(s), p = pct(c.ok, c.a), bad = order(s).filter(i => st.q[i] && !st.q[i].ok).map(i => BYQ[i]);
+  return `${top_(TITLE[s] + ' 결과')}<div class="score">${p}%</div><p>${c.n}문제 중 ${c.ok}개 맞혔어요. ${p == 100 ? '모두 정답입니다.' : p >= 70 ? '틀린 문제만 한 번 더 풀어 보세요.' : '해설을 읽고 틀린 문제를 다시 풀어 보세요.'}</p>
+  <section class="s"><h2>${s == 'v' ? '다시 볼 어휘' : '다시 볼 문법 개념'}</h2>${bad.length ? (s == 'v' ? wlist([...new Set(bad.map(q => q.key))]) : `<ul>${[...new Set(bad.map(q => q.concept))].map(x => `<li><b>${x}</b></li>`).join('')}</ul><p style="margin-top:10px"><a href="#weak-grammar" style="color:var(--main)">취약 문법에서 공식 보기</a></p>`) : '<p>취약한 부분이 없어요.</p>'}</section>
+  <div class="row" style="margin-top:20px">${bad.length ? '<button class="btn" data-a="qwrong">틀린 문제만 다시</button>' : ''}<button class="btn b" data-a="qall">전체 다시 풀기</button>${st.sub[s] ? '<button class="btn b" data-a="qback2">전체 문제로 돌아가기</button>' : ''}<button class="btn b" data-a="qback">해설 다시 보기</button></div>`;
+}
+
+/* ---------- 퀴즈 설정 화면 ---------- */
+const cfg = { wk: 0, n: 10, mode: 'mix', only: 0 };
+const chips = (k, a) => `<div class="chips">${a.map(([v, t]) => `<button data-a="cfg" data-k="${k}" data-v="${v}" aria-pressed="${String(cfg[k]) == String(v)}">${t}</button>`).join('')}</div>`;
+const WK = [[0, '전체'], [1, 'Week 1'], [2, 'Week 2'], [3, 'Week 3']], NUM = [[10, '10문제'], [20, '20문제'], [40, '40문제'], [999, '전체 단어']];
+const QUIZ = {
+  meaning: ['Meaning Quiz', '알맞은 뜻이나 단어를 골라 보세요.', [['mix', '섞어서'], ['en2ko', '영어 → 뜻'], ['ko2en', '뜻 → 영어']]],
+  spelling: ['Spelling Quiz', '뜻과 품사를 보고 영어 단어를 정확하게 써 보세요.', null],
+  blank: ['Fill in the Blank', '예문의 단서를 찾아 빈칸을 채워 보세요. 단어마다 예문이 여러 개 있어요.', [['mix', '섞어서'], ['blank', '객관식'], ['blankT', '직접 쓰기']]],
+  mock: ['Vocabulary Mock Test', '실제 시험처럼 해설과 힌트 없이 풀고, 제출한 뒤에 점수와 전체 해설을 봐요.', null],
+  smart: ['Smart Review', '틀렸거나 아직 못 외운 단어가 더 자주 나와요. 뜻은 아는데 스펠링이 약하면 쓰기 문제가 나와요.', null]
+};
+function setup(r) {
+  const [h, p, modes] = QUIZ[r], S = st.sess[r]; if (modes && !modes.some(m => m[0] == cfg.mode)) cfg.mode = 'mix';
+  const old = S && !S.end ? `<div class="empty"><b>풀던 문제가 있어요 (${S.items.filter(x => x.g || x.a != null).length}/${S.items.length})</b><button class="btn" data-a="resume">이어서 풀기</button></div>` : S ? `<div class="empty"><b>지난번 결과가 남아 있어요</b><button class="btn b" data-a="resume">지난 결과와 해설 보기</button></div>` : '';
+  return `${top_(h, p)}${old}${r == 'smart' ? smartInfo() : `<h3>범위</h3>${chips('wk', WK)}`}${modes ? `<h3>문제 유형</h3>${chips('mode', modes)}` : ''}<h3>문제 수</h3>${chips('n', NUM)}<button class="btn" data-a="start" data-v="${r}">${r == 'mock' ? '시험 시작' : '시작하기'}</button>`;
+}
+const smartInfo = () => { const c = counts(), d = WORDS.filter(w => done(see(w.w)) && see(w.w).due <= Date.now()).length; return `${progBar()}<div class="stat"><div>미학습<b>${c.n}</b></div><div>학습 중<b>${c.g}</b></div><div>암기 완료<b>${c.d}</b></div><div>자주 틀림<b>${repeat().length}</b></div></div><p class="sub" style="margin-bottom:16px">뜻·스펠링·문맥을 각각 2번 연속 맞히면 암기 완료예요. 암기 완료한 단어도 1일, 3일, 7일, 14일 간격으로 다시 나와요.${d ? ` 오늘 다시 볼 단어가 ${d}개 있어요.` : ''}</p>`; };
+const need = (r, d) => { if (r.m == 0 && d == 'm') return 5 + Math.random(); if (d == 's' && r.m >= 1 && r.x.s) return 9; return (2 - Math.min(2, r[d])) * 1.5 + r.x[d] * 2 + Math.random(); };
+const wt = w => { const r = see(w); if (done(r)) return r.due <= Date.now() ? 4 : .01; return 2 + (r.x.m + r.x.s + r.x.c) * 4 + (r.t >= 2 ? 4 : 0) + (r.card == 'no' ? 4 : r.card == 'mid' ? 2 : 0) + (r.n ? 2 : 0); };
+function smartItems(n) {
+  return WORDS.map(w => [Math.random() ** (1 / wt(w.w)), w.w]).sort((a, b) => b[0] - a[0]).slice(0, n).map(([, w]) => {
+    const r = see(w), d = ['m', 's', 'c'].sort((a, b) => need(r, b) - need(r, a))[0];
+    return item(w, d == 'm' ? pick(['en2ko', 'ko2en']) : d == 's' ? 'spell' : pick(['blank', 'blankT']));
+  });
+}
+function build(r, words, n) {
+  if (r == 'smart') return words ? shuf(words).slice(0, n).map(w => item(w, pick(['en2ko', 'spell', 'blank']))) : smartItems(n);
+  const ws = shuf(words || inWeek(+cfg.wk)).slice(0, n);
+  if (r == 'mock') { const k = Math.random() * 3 | 0; return shuf(ws.map((w, i) => item(w, [pick(['en2ko', 'ko2en']), 'spell', 'blank'][(i + k) % 3]))); }
+  return ws.map((w, i) => item(w, r == 'spelling' ? 'spell' : cfg.mode != 'mix' ? cfg.mode : r == 'meaning' ? ['en2ko', 'ko2en'][i % 2] : ['blank', 'blankT'][i % 2]));
+}
+let live = null; // 지금 풀고 있는 화면
+function start(r, words) { st.sess[r] = { items: build(r, words, words ? 999 : +cfg.n), i: 0, t: Date.now() }; live = r; save(); go(r); }
+
+/* ---------- 퀴즈 화면 ---------- */
+const exOf = it => BYW[it.w].ex[it.e];
+function ask(it, mock) {
+  const w = BYW[it.w], tag = `<span class="tag">${POS[w.pos]}</span>`, A = ansOf(it);
+  if (it.t == 'en2ko') return `<p class="sub">알맞은 뜻을 고르세요.</p><div class="row"><div class="qq big">${esc(w.w)}</div>${mock ? '' : snd(w.w)}</div>${tag}`;
+  if (it.t == 'ko2en') return `<p class="sub">알맞은 영어 단어를 고르세요.</p><div class="qq big">${esc(w.ko)}</div>${tag}`;
+  if (it.t == 'spell') return `<p class="sub">영어 단어를 직접 쓰세요.${w.w == 'leave someone alone' ? ' (~ 자리는 someone으로 써요)' : ''}</p><div class="qq big">${esc(w.ko)}</div>${tag}${twin(it.w) ? ` <span class="tag">${esc(w.w[0])}로 시작하는 단어</span>` : ''}`;
+  const g = it.t == 'blankT' ? maskW(A, 1) : '&emsp;&emsp;';
+  return `<p class="sub">빈칸에 알맞은 ${it.t == 'blankT' ? '단어를 쓰세요. 필요하면 형태도 바꿔야 해요.' : '단어를 고르세요.'}</p><div class="qq">${esc(exOf(it)[0]).replace(/\{.+?\}/, `<span class="gap">${g}</span>`)}</div>`;
+}
+const optTxt = (it, o) => esc(it.t == 'en2ko' ? BYW[o].ko : o);
+function options(it, open, mock) {
+  const A = it.t == 'blank' ? ansOf(it) : it.w;
+  return `<div class="opts" style="margin-top:16px">${it.o.map((o, i) => `<button data-a="pick" data-v="${i}" ${open ? '' : 'disabled'} ${mock ? `aria-pressed="${it.a == o}"` : ''} class="${open ? it.a == o ? 'sel' : '' : o == A ? 'ok' : o == it.a ? 'no' : ''}"><span>${optTxt(it, o)}</span>${open ? '' : o == A ? '<em>정답</em>' : o == it.a ? '<em>내 답</em>' : ''}</button>`).join('')}</div>`;
+}
+const field = (id, v, b) => `<form class="inp" data-f="${id}"><input id="${id}" aria-label="영어 단어 입력" value="${esc(v || '')}" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" lang="en" placeholder="영어로 입력">${b ? `<button class="btn">${b}</button>` : ''}</form>`;
+const josa = s => { const c = s.charCodeAt(s.length - 1) - 44032; return c >= 0 && c % 28 ? '이라는' : '라는'; };
+function teach(it) { // 답을 낸 뒤 설명
+  const w = BYW[it.w], A = ansOf(it), typed = it.t == 'spell' || it.t == 'blankT';
+  const word = `<div><h3>정답 단어</h3><p><b>${esc(w.w)}</b> · ${POS[w.pos]} · ${esc(w.ko)}</p>${w.of ? `<p class="sub">${esc(w.of)}의 ${w.kind == 'd' ? '파생어' : '유의어'}</p>` : ''}</div>`;
+  const cmp = !it.ok && typed ? diff(norm(it.a || ''), A) : '';
+  if (it.e == null) {
+    const o = it.a && it.a != it.w && BYW[it.a];
+    return `${cmp}${word}${!typed && !it.ok && o ? `<div><h3>두 단어 비교</h3><table><tbody><tr class="a"><td>${esc(w.w)}</td><td>${POS[w.pos]}</td><td>${esc(w.ko)}</td></tr><tr><td>${esc(o.w)}</td><td>${POS[o.pos]}</td><td>${esc(o.ko)}</td></tr></tbody></table><p style="margin-top:8px">${it.t == 'en2ko' ? `고른 뜻 '${esc(o.ko)}'은(는) <b>${esc(o.w)}</b>의 뜻이에요. <b>${esc(w.w)}</b>은(는) '${esc(w.ko)}'${josa(w.ko)} 뜻이에요.` : `고른 단어 <b>${esc(o.w)}</b>은(는) '${esc(o.ko)}'${josa(o.ko)} 뜻이에요. '${esc(w.ko)}'은(는) <b>${esc(w.w)}</b>예요.`}</p></div>` : ''}
+    <div><h3>교재 표현과 예문</h3><p><b>${esc(w.ph)}</b> ${esc(w.phKo)}</p><p>${exHtml(w.ex[0])}<br><span class="sub">${esc(w.ex[0][1])}</span></p></div>`;
+  }
+  const e = exOf(it), why = `<div><h3>정답인 이유</h3><p>단서: <b>${esc(e[2])}</b><br>${esc(e[3])}</p></div>`;
+  return `${cmp}<div><h3>예문 해석</h3><p>${exHtml(e)}<br><span class="sub">${esc(e[1])}</span></p></div>${word}${why}
+   ${e[5] ? `<div class="rule"><h3>단어 형태</h3><p>${esc(e[5])}</p></div>` : ''}
+   ${it.o ? `<div><h3>다른 선택지가 안 되는 이유</h3><ul>${it.o.filter(o => o != A).map(o => { const b = BYW[baseOf(o)]; return `<li><b>${esc(o)}</b>: ${b.w == o || b.w == 'leave someone alone' ? '' : esc(b.w) + '에서 온 말로, '}'${esc(b.ko)}'${josa(b.ko)} 뜻이라 '${esc(e[2])}'${'의 내용과 이어지지 않아요.'}${b.pos != w.pos && w.pos != '표현' && b.pos != '표현' ? ` ${POS[w.pos]} 자리에 ${POS[b.pos]}가 온 것도 맞지 않아요.` : ''}</li>`; }).join('')}</ul></div>` : ''}`;
+}
+function hints(it) {
+  if (it.t != 'spell') return it.h ? `<p class="sub" style="margin-top:12px">해석: ${esc(exOf(it)[1])}</p>` : `<div class="row" style="margin-top:12px"><button class="btn b" data-a="hint" data-v="1">해석 힌트</button></div>`;
+  const h = it.h | 0; return `<div class="row" style="margin-top:12px"><button class="btn b" data-a="hint" data-v="1" ${h & 1 ? 'disabled' : ''}>첫 글자 힌트</button><button class="btn b" data-a="hint" data-v="2" ${h & 2 ? 'disabled' : ''}>글자 수 힌트</button></div>${h ? `<p class="qq">${h & 2 ? maskW(it.w, h & 1) + ` <span class="tag">${it.w.replace(/ /g, '').length}글자</span>` : esc(it.w[0]) + '…'}</p>` : ''}`;
+}
+function quiz(r) {
+  const S = st.sess[r]; if (S.end) return r == 'mock' ? mockEnd(S) : quizEnd(r, S);
+  const it = S.items[S.i], mock = r == 'mock', typed = !it.o, N = S.items.length, last = S.i == N - 1, dn = S.items.filter(x => x.g).length, ok = S.items.filter(x => x.g && x.ok).length;
+  const head = `${top_(QUIZ[r][0])}<div class="bar"><i style="width:${pct(mock ? S.i + 1 : dn, N)}%"></i></div><p class="sub" style="margin:8px 0 14px">${S.i + 1} / ${N}${mock ? '' : ` · 정답 ${ok} · 오답 ${dn - ok}`}</p>${ask(it, mock)}`;
+  if (mock) {
+    const left = S.items.filter(x => x.a == null || x.a === '').length;
+    return `${head}${typed ? field('ans', it.a, '') : options(it, true, true)}<div class="row end"><button class="btn b" data-a="mgo" data-v="${S.i - 1}" ${S.i ? '' : 'disabled'}>이전</button>${last ? `<button class="btn" data-a="submit">${S.sure ? `빈 문제 ${left}개 그대로 제출` : '제출하기'}</button>` : `<button class="btn" data-a="mgo" data-v="${S.i + 1}">다음</button>`}</div>${S.sure && last ? `<p class="sub" style="margin-top:10px">아직 답하지 않은 문제: ${S.items.map((x, i) => x.a == null || x.a === '' ? `<button class="tag" style="border:0" data-a="mgo" data-v="${i}">${i + 1}번</button>` : '').join(' ')}</p>` : ''}<p style="margin-top:26px"><button class="btn b" data-a="quit">시험 그만두기</button></p>`;
+  }
+  return `${head}${!it.g ? (typed ? field('ans', it.draft, '확인') + hints(it) : options(it, true)) : `${typed ? '' : options(it, false)}<div class="fb">${verdict(it.ok, S.i)}${typed && !it.ok ? `<div><h3>${it.redo ? '정확하게 썼어요' : '다시 써 보기'}</h3>${it.redo ? '' : field('again', it.draft2, '다시 확인')}${it.try2 ? `<p style="color:var(--no);margin-top:6px">아직 조금 달라요. 아래 올바른 스펠링을 보고 다시 써 보세요.</p>` : ''}</div>` : ''}${teach(it)}</div>`}
+  <div class="row end">${it.g ? `<span class="row">${snd(it.w)}</span><button class="btn" id="next" data-a="next">${last ? '결과 보기' : '다음 문제'}</button>` : `<button class="btn b" data-a="quit">그만하기</button>`}</div>`;
+}
+function answer(S, r, it, a) {
+  it.a = a; it.ok = right(it); it.g = 1; record(it.w, dimOf(it.t), it.ok);
+  if (r == 'smart' && !it.ok && !it.re) { const n = item(it.w, it.t); n.re = 1; S.items.splice(Math.min(S.items.length, S.i + 4), 0, n); }
+}
+const wrongs = S => [...new Set(S.items.filter(x => !x.ok).map(x => x.w))];
+function quizEnd(r, S) {
+  const n = S.items.length, k = S.items.filter(x => x.ok).length, b = wrongs(S);
+  return `${top_(QUIZ[r][0] + ' 결과')}<div class="score">${pct(k, n)}%</div><p>${n}문제 중 ${k}개 맞혔어요. ${b.length ? '틀린 단어는 오답노트에 저장했어요.' : '모두 정답입니다.'}</p>
+  ${b.length ? `<section class="s"><h2>다시 볼 단어</h2>${wlist(b)}</section>` : ''}<div class="row" style="margin-top:20px">${b.length ? '<button class="btn" data-a="again">틀린 단어만 다시</button>' : ''}<button class="btn b" data-a="new">새로 시작</button><a href="#home" class="btn b" style="text-decoration:none">메인으로</a></div>`;
+}
+function mockEnd(S) {
+  const n = S.items.length, k = S.items.filter(x => x.ok).length, b = wrongs(S);
+  const part = d => { const a = S.items.filter(x => dimOf(x.t) == d); return `<div>${DIM[d]}<b>${a.filter(x => x.ok).length}/${a.length}</b></div>`; };
+  return `${top_('시험 결과')}<div class="score">${pct(k, n)}점</div><p>${n}문제 중 ${k}개 정답 · 정답률 ${pct(k, n)}%</p><div class="stat" style="grid-template-columns:repeat(3,1fr)">${part('m')}${part('s')}${part('c')}</div>
+  <div class="row" style="margin:16px 0">${b.length ? `<button class="btn" data-a="again">틀린 단어 ${b.length}개 재시험</button>` : ''}<button class="btn b" data-a="new">새 시험 보기</button></div>
+  <section class="s"><h2>전체 문제 해설</h2>${S.items.map((it, i) => `<details ${it.ok ? '' : 'open'}><summary>${i + 1}. <span class="${it.ok ? 'ok' : 'no'}">${it.ok ? '○' : '✕'}</span> ${esc(it.w)}</summary><div style="padding:0 0 18px">${ask(it, true)}<p style="margin-top:10px">내 답: <b style="color:var(--${it.ok ? 'ok' : 'no'})">${it.a ? optTxt(it, it.a) : '(답하지 않음)'}</b> · 정답: <b>${it.t == 'en2ko' ? esc(BYW[it.w].ko) : esc(ansOf(it))}</b></p><div class="fb">${teach(it)}</div></div></details>`).join('')}</section>`;
+}
+
+/* ---------- 플래시카드 ---------- */
+const unlearned = () => WORDS.map(w => w.w).filter(w => see(w).card ? see(w).card != 'yes' : !done(see(w)));
+function flash() {
+  const S = st.sess.flashcards;
+  if (live != 'flashcards' || !S) return `${top_('Flashcards', '카드를 눌러 뒤집고, 얼마나 외웠는지 골라 보세요.')}${S && !S.end ? `<div class="empty"><b>보던 카드가 있어요 (${S.i + 1}/${S.d.length})</b><button class="btn" data-a="resume">이어서 보기</button></div>` : ''}<h3>범위</h3>${chips('wk', WK)}<h3>카드</h3>${chips('only', [[0, '모든 단어'], [1, '못 외운 단어만']])}<button class="btn" data-a="fstart">시작하기</button><p class="sub" style="margin-top:14px">카드에서 '암기 완료'를 눌러도, 전체 진행률에서는 퀴즈까지 통과해야 암기 완료가 돼요.</p>`;
+  if (S.end) { const b = S.d.filter(w => see(w).card != 'yes'); return `${top_('카드를 모두 봤어요')}<div class="score">${S.d.length - b.length}/${S.d.length}</div><p>${b.length ? `아직 못 외운 단어가 ${b.length}개 있어요. 모아서 다시 볼 수 있어요.` : '모든 단어를 외웠어요. 퀴즈로 확인해 보세요.'}</p>${b.length ? wlist(b) : ''}<div class="row" style="margin-top:16px">${b.length ? '<button class="btn" data-a="fagain">못 외운 단어만 반복</button>' : '<a class="btn" style="text-decoration:none" href="#meaning">Meaning Quiz 풀기</a>'}<button class="btn b" data-a="fnew">새로 고르기</button></div>`; }
+  const w = BYW[S.d[S.i]], c = see(w.w).card;
+  return `${top_('Flashcards')}<div class="bar"><i style="width:${pct(S.i + 1, S.d.length)}%"></i></div><p class="sub" style="margin-top:8px">${S.i + 1} / ${S.d.length} · Week ${w.wk}</p>
+  <button class="card ${S.f ? 'f' : ''}" data-a="flip"><span>${S.f ? `<span class="tag" style="background:var(--bg)">${POS[w.pos]}</span><span class="big" style="font-size:30px">${esc(w.ko)}</span><span class="ex"><b>${esc(w.ph)}</b> ${esc(w.phKo)}</span>${w.ex.map(e => `<span class="ex">${exHtml(e)}<br><small>${esc(e[1])}</small></span>`).join('')}` : `<span class="big">${esc(w.w)}</span><small>눌러서 뜻 보기</small>`}</span></button>
+  <div class="row" style="justify-content:space-between;margin-bottom:12px"><button class="btn b" data-a="fgo" data-v="-1" ${S.i ? '' : 'disabled'}>이전</button>${snd(w.w)}<button class="btn b" data-a="fgo" data-v="1">다음</button></div>
+  <div class="three"><button class="x" data-a="mark" data-v="no" aria-pressed="${c == 'no'}">모르겠어요</button><button class="h" data-a="mark" data-v="mid" aria-pressed="${c == 'mid'}">아직 헷갈려요</button><button class="k" data-a="mark" data-v="yes" aria-pressed="${c == 'yes'}">암기 완료</button></div>`;
+}
+const fstart = d => { st.sess.flashcards = { d: shuf(d), i: 0, f: 0 }; live = 'flashcards'; };
+
+/* ---------- 짝 맞추기 ---------- */
+function rounds(ws) { const R = []; for (const w of shuf(ws)) { let g = R.find(x => x.length < 6 && !x.some(y => clash(w, y))); g ? g.push(w) : R.push([w]); } return R; }
+const deal = S => { S.L = shuf(S.R[S.r]); S.K = shuf(S.R[S.r]); S.gone = []; S.sel = null; };
+function match() {
+  const S = st.sess.matching;
+  if (live != 'matching' || !S) return `${top_('Matching Game', '영어 단어와 뜻을 차례로 눌러 짝을 맞추면 사라져요.')}${S && !S.end ? `<div class="empty"><b>하던 게임이 있어요 (${S.r + 1}/${S.R.length} 라운드)</b><button class="btn" data-a="resume">이어서 하기</button></div>` : ''}<h3>범위</h3>${chips('wk', WK)}<button class="btn" data-a="mstart">시작하기</button>`;
+  const all = S.R.flat(), miss = Object.keys(S.miss);
+  if (S.end) return `${top_('모든 단어를 연결했어요')}<div class="score">${pct(all.length - miss.length, all.length)}%</div><p>단어 ${all.length}개 중 ${all.length - miss.length}개를 한 번에 맞혔어요. 걸린 시간은 ${S.sec / 60 | 0}분 ${S.sec % 60}초예요.</p>${miss.length ? `<section class="s"><h2>헷갈린 단어</h2>${wlist(miss)}</section>` : ''}<div class="row" style="margin-top:18px">${miss.length ? '<button class="btn" data-a="magain">헷갈린 단어만 다시</button>' : ''}<button class="btn b" data-a="mnew">새 게임</button></div>`;
+  const b = (w, s) => `<button data-a="tap" data-v="${esc(w)}" data-s="${s}" class="${S.gone.includes(w) ? 'gone' : S.sel && S.sel[0] == s && S.sel[1] == w ? 'sel' : ''}">${esc(s == 'L' ? w : BYW[w].ko)}</button>`;
+  return `${top_('Matching Game')}<p class="sub">${S.r + 1} / ${S.R.length} 라운드 · 남은 짝 ${S.L.length - S.gone.length}개 · 실수 ${S.x}번</p><div class="match"><div>${S.L.map(w => b(w, 'L')).join('')}</div><div>${S.K.map(w => b(w, 'K')).join('')}</div></div><p style="margin-top:22px"><button class="btn b" data-a="quit">그만하기</button></p>`;
+}
+const mstart = ws => { const S = st.sess.matching = { R: rounds(ws), r: 0, x: 0, miss: {}, t: Date.now() }; deal(S); live = 'matching'; };
+function tap(el) {
+  const S = st.sess.matching, w = el.dataset.v, s = el.dataset.s;
+  if (!S.sel || S.sel[0] == s) { S.sel = S.sel && S.sel[1] == w ? null : [s, w]; return draw(); }
+  const en = s == 'L' ? w : S.sel[1], ko = s == 'L' ? S.sel[1] : w;
+  if (en == ko) {
+    S.gone.push(w); S.sel = null; if (!S.miss[w]) record(w, 'm', true);
+    if (S.gone.length == S.L.length) { if (S.r < S.R.length - 1) { S.r++; deal(S); toast('다음 라운드입니다.'); } else { S.end = 1; S.sec = Math.round((Date.now() - S.t) / 1000); } }
+  } else {
+    S.x++; if (!S.miss[en]) { S.miss[en] = 1; record(en, 'm', false); } S.sel = null; save(); draw();
+    app.querySelectorAll('.match button').forEach(b => { if (b.dataset.s == 'L' && b.dataset.v == en || b.dataset.s == 'K' && b.dataset.v == ko) { b.classList.add('bad'); setTimeout(() => b.classList.remove('bad'), 700); } });
+    return toast(`'${BYW[ko].ko}'은(는) ${ko}의 뜻이에요.`);
+  }
+  save(); draw();
+}
+
+/* ---------- My Study ---------- */
+let filt = 'all', sure = 0;
+function progress() {
+  const c = counts(), N = WORDS.length, f = filt == 'all' ? WORDS.map(w => w.w) : filt == 'r' ? repeat() : WORDS.map(w => w.w).filter(w => status(w) == filt);
+  const sum = WORDS.reduce((a, w) => { const r = see(w.w); return a + Math.min(2, r.m) + Math.min(2, r.s) + Math.min(2, r.c); }, 0), dimP = d => WORDS.filter(w => see(w.w)[d] >= 2).length;
+  const bar = (t, a, b) => `<div style="margin:10px 0"><div class="row" style="justify-content:space-between"><span>${t}</span><b>${a}/${b}</b></div><div class="bar"><i style="width:${pct(a, b)}%"></i></div></div>`;
+  return `${top_('학습 진행률', who ? esc(who) + ' 학생' : '')}<div class="score">${pct(c.d, N)}%</div><p>단어 암기율 · ${N}개 중 ${c.d}개 암기 완료 · 암기 완료 기준의 ${pct(sum, N * 6)}%까지 왔어요</p>
+  <div class="stat"><div>미학습<b>${c.n}</b></div><div>학습 중<b>${c.g}</b></div><div>암기 완료<b>${c.d}</b></div><div>자주 틀림<b>${repeat().length}</b></div></div>
+  ${bar('뜻', dimP('m'), N)}${bar('스펠링', dimP('s'), N)}${bar('문맥 활용', dimP('c'), N)}
+  <section class="s"><h2>Monthly Test 1 Review</h2>${['v', 'g'].map(s => bar(TITLE[s] + ' 정답', QS[s].filter(q => st.q[q.id]?.ok).length, QS[s].length)).join('')}</section>
+  <section class="s"><h2>단어별 상태</h2><div class="chips">${[['all', '전체'], ['n', '미학습'], ['g', '학습 중'], ['d', '암기 완료'], ['r', '자주 틀림']].map(([v, t]) => `<button data-a="filt" data-v="${v}" aria-pressed="${filt == v}">${t}</button>`).join('')}</div>${f.length ? wlist(f) : '<p class="empty">여기에 해당하는 단어가 없어요.</p>'}</section>
+  <section class="s"><button class="btn b" data-a="wipe">${sure ? '정말 지울까요? 한 번 더 누르면 지워져요' : '학습 기록 모두 지우기'}</button></section>`;
+}
+const drill = k => `<div class="row"><button class="btn" data-a="drill" data-k="${k}" data-v="meaning">뜻 퀴즈</button><button class="btn" data-a="drill" data-k="${k}" data-v="spelling">스펠링</button><button class="btn" data-a="drill" data-k="${k}" data-v="blank">빈칸</button><button class="btn b" data-a="drill" data-k="${k}" data-v="flashcards">카드</button></div>`;
+const LIST = { note: noted, rep: repeat, un: unlearned };
+function notebook() {
+  const w = noted(), rp = repeat(), q = Object.keys(BYQ).filter(i => i in st.qw).map(i => BYQ[i]);
+  return `${top_('나의 오답노트', '틀린 단어는 같은 유형을 2번 연속 맞히면, 틀린 Review 문제는 다시 맞히면 빠져요.')}
+  ${rp.length ? `<section class="s"><h2>자주 틀리는 단어 ${rp.length}개</h2>${drill('rep')}${wlist(rp)}</section>` : ''}
+  <section class="s"><h2>틀린 단어 ${w.length}개</h2>${w.length ? drill('note') + wlist(w) : '<p class="empty">틀린 단어가 없어요. 퀴즈를 풀면 여기에 모여요.</p>'}</section>
+  <section class="s"><h2>틀린 Review 문제 ${q.length}개</h2>${q.length ? q.map(x => `<details><summary>${nameOf(x)} · ${x.concept || x.opts[x.ans]}</summary><div class="qq">${x.q ? qtext(x) : x.inst}</div><ul>${x.opts.map((o, i) => `<li style="list-style:none">${'ABCD'[i]}) ${o}${i == st.qw[x.id] ? ' <b style="color:var(--no)">내 답</b>' : ''}</li>`).join('')}</ul><div class="fb">${explain(x)}</div></details>`).join('') + '<div class="row" style="margin-top:14px"><button class="btn" data-a="redo" data-v="v">어휘 오답 다시</button><button class="btn" data-a="redo" data-v="g">문법 오답 다시</button></div>' : '<p class="empty">틀린 문제가 없어요.</p>'}</section>`;
+}
+const unl = () => { const u = unlearned(); return `${top_('미암기 단어', '카드에서 못 외웠다고 표시했거나 아직 암기 완료가 아닌 단어예요.')}${u.length ? `<p style="margin-bottom:12px">${u.length}개 남았어요.</p>${drill('un')}${wlist(u)}` : '<p class="empty">모든 단어를 외웠어요.</p>'}`; };
+function weak() {
+  const C = [...new Set(GQ.map(q => q.concept))].map(c => { const q = GQ.filter(x => x.concept == c), n = q.reduce((a, x) => a + (st.qx[x.id]?.n || 0), 0), x = q.reduce((a, y) => a + (st.qx[y.id]?.x || 0), 0); return { c, q, n, x }; }).sort((a, b) => pct(b.x, b.n) - pct(a.x, a.n) || b.x - a.x);
+  return `${top_('취약 문법', '오답률이 높은 개념부터 보여 줘요.')}${C.map(o => `<details ${o.x ? 'open' : ''}><summary>${o.c} · ${o.n ? `<span class="${o.x ? 'no' : 'ok'}">${o.n}번 중 ${o.x}번 틀림</span>` : '아직 안 풀었어요'}</summary><div class="fb" style="margin-top:4px;border:0;padding:0 0 16px"><p>${o.q[0].idea}</p><div class="rule"><h3>암기할 공식</h3><ul>${[...new Set(o.q.flatMap(x => x.rule))].map(r => `<li>${r}</li>`).join('')}</ul></div><button class="btn b" style="justify-self:start" data-a="gdrill" data-v="${esc(o.c)}">이 개념 문제 풀기</button></div></details>`).join('')}`;
+}
+function results() {
+  const D = Object.entries(st.days).sort((a, b) => b[0] < a[0] ? -1 : 1), T = [...st.tests].reverse(), n = D.reduce((a, d) => a + d[1].n, 0), k = D.reduce((a, d) => a + d[1].ok, 0);
+  return `${top_('학습 결과')}<div class="stat"><div>푼 문제<b>${n}</b></div><div>정답률<b>${n ? pct(k, n) + '%' : '-'}</b></div><div>학습일<b>${D.length}</b></div><div>최고 점수<b>${T.length ? Math.max(...T.map(t => pct(t.k, t.n))) : '-'}</b></div></div>
+  <section class="s"><h2>모의시험 기록</h2>${T.length ? `<table><thead><tr><th>날짜</th><th>맞힌 수</th><th>점수</th></tr></thead><tbody>${T.map(t => `<tr><td>${esc(t.d)}</td><td>${t.k}/${t.n}</td><td><b>${pct(t.k, t.n)}점</b></td></tr>`).join('')}</tbody></table>` : '<p class="empty">아직 본 시험이 없어요. <a class="btn" style="text-decoration:none" href="#mock">모의시험 보러 가기</a></p>'}</section>
+  <section class="s"><h2>날짜별 학습</h2>${D.length ? `<table><thead><tr><th>날짜</th><th>푼 문제</th><th>정답률</th></tr></thead><tbody>${D.map(([d, o]) => `<tr><td>${esc(d)}</td><td>${o.n}</td><td>${pct(o.ok, o.n)}%</td></tr>`).join('')}</tbody></table>` : '<p class="empty">문제를 풀면 날짜별로 기록돼요.</p>'}</section>`;
+}
+
+/* ---------- 화면 전환 ---------- */
+const VIEW = { home, 'vocab-review': () => review('v'), 'grammar-review': () => review('g'), flashcards: flash, matching: match, progress, notebook, unlearned: unl, 'weak-grammar': weak, results };
+for (const r in QUIZ) VIEW[r] = () => live == r && st.sess[r] ? quiz(r) : setup(r);
+const route = () => { const h = location.hash.slice(1); return VIEW[h] ? h : 'home'; };
+function draw(up) { const r = route(); app.className = ['home', 'progress'].includes(r) ? '' : 'q'; app.innerHTML = VIEW[r](); $('#who').textContent = r == 'home' ? '' : '메인으로'; if (up) scrollTo(0, 0); }
+const go = r => { if (route() == r) draw(1); else location.hash = r; };
+addEventListener('hashchange', () => { if (live != route()) live = null; sure = 0; draw(1); });
+
+const qset = ids => { ids.forEach(i => delete st.q[i]); st.ord[sec] = shuf(ids); st.qi[sec] = 0; st.rv[sec] = 0; st.sub[sec] = ids.length < QS[sec].length; };
+const ACT = {
+  say: v => say(v), smartgo() { cfg.n = 10; const S = st.sess.smart; if (S && !S.end) { live = 'smart'; go('smart'); } else start('smart'); },
+  qgo: v => { st.qi[sec] = +v; return 1; },
+  qans(v) { const id = order(sec)[st.qi[sec] || 0], q = BYQ[id], ok = +v == q.ans; if (st.q[id]) return; st.q[id] = { a: +v, ok }; const x = st.qx[id] || (st.qx[id] = { n: 0, x: 0 }); x.n++; if (ok) delete st.qw[id]; else { x.x++; st.qw[id] = +v; } tally(ok); if (q.key) record(q.key, 'c', ok, true); },
+  qend() { st.rv[sec] = 1; return 1; }, qback() { st.rv[sec] = 0; st.qi[sec] = 0; return 1; },
+  qmix() { st.ord[sec] = shuf(order(sec)); st.qi[sec] = 0; toast('문제 순서를 섞었어요.'); return 1; },
+  qsort() { const o = order(sec); st.ord[sec] = QS[sec].map(q => q.id).filter(i => o.includes(i)); st.qi[sec] = 0; toast('원본 순서로 바꿨어요.'); return 1; },
+  qwrong() { const b = QS[sec].map(q => q.id).filter(i => st.q[i] && !st.q[i].ok); if (!b.length) return void toast('틀린 문제가 없어요.'); qset(b); return 1; },
+  qall() { qset(QS[sec].map(q => q.id)); return 1; },
+  qsel(v) { qset(GQ.filter(q => v == 'p' ? !isC(q) : v == 'c' ? isC(q) : v == 's' ? q.no : !q.no).map(q => q.id)); return 1; },
+  qback2() { st.sub[sec] = 0; st.rv[sec] = 0; order(sec); const o = st.ord[sec]; st.qi[sec] = Math.max(0, o.findIndex(i => !st.q[i])); return 1; },
+  redo(v) { sec = v; const b = QS[v].map(q => q.id).filter(i => i in st.qw); if (!b.length) return void toast('이 영역은 틀린 문제가 없어요.'); qset(b); save(); go(v == 'v' ? 'vocab-review' : 'grammar-review'); return 'stop'; },
+  gdrill(v) { sec = 'g'; qset(GQ.filter(q => q.concept == v).map(q => q.id)); save(); go('grammar-review'); return 'stop'; },
+  cfg: (v, el) => { cfg[el.dataset.k] = isNaN(v) ? v : +v; },
+  start: v => { start(v); return 'stop'; }, resume() { live = route(); return 1; },
+  quit() { live = null; return 1; }, new() { live = null; delete st.sess[route()]; return 1; },
+  again() { const r = route(); start(r, wrongs(st.sess[r])); return 'stop'; },
+  pick(v) { const r = route(), S = st.sess[r], it = S.items[S.i]; if (it.g) return; if (r == 'mock') it.a = it.o[v]; else answer(S, r, it, it.o[v]); },
+  hint(v) { const S = st.sess[route()], it = S.items[S.i]; it.draft = $('#ans')?.value || ''; it.h = (it.h | 0) | +v; },
+  next() { const S = st.sess[route()]; if (S.i < S.items.length - 1) S.i++; else S.end = 1; return 1; },
+  mgo(v) { const S = st.sess.mock; S.i = +v; return 1; },
+  submit() { const S = st.sess.mock; if (!S.sure && S.items.some(x => !x.a)) { S.sure = 1; return; } S.items.forEach(it => { it.ok = right(it); it.g = 1; record(it.w, dimOf(it.t), it.ok); }); S.end = 1; st.tests.push({ d: today(), n: S.items.length, k: S.items.filter(x => x.ok).length }); return 1; },
+  fstart() { let d = inWeek(+cfg.wk); if (+cfg.only) d = d.filter(w => unlearned().includes(w)); if (!d.length) return void toast('못 외운 단어가 없어요.'); fstart(d); return 1; },
+  fagain() { fstart(st.sess.flashcards.d.filter(w => see(w).card != 'yes')); return 1; }, fnew() { live = null; delete st.sess.flashcards; return 1; },
+  flip() { const S = st.sess.flashcards; S.f = !S.f; }, fgo(v) { const S = st.sess.flashcards; S.f = 0; S.i += +v; if (S.i >= S.d.length) { S.i = S.d.length - 1; S.end = 1; } },
+  mark(v) { const S = st.sess.flashcards; rec(S.d[S.i]).card = v; ACT.fgo(1); },
+  mstart() { mstart(inWeek(+cfg.wk)); return 1; }, magain() { mstart(Object.keys(st.sess.matching.miss)); return 1; }, mnew() { live = null; delete st.sess.matching; return 1; },
+  filt(v) { filt = v; }, wipe() { if (!sure) { sure = 1; return; } sure = 0; put('data:' + who, '{}'); load(); toast('기록을 지웠어요.'); return 1; },
+  drill(v, el) { const ws = LIST[el.dataset.k](); cfg.mode = 'mix'; if (v == 'flashcards') { fstart(ws); save(); go(v); } else start(v, ws); return 'stop'; }
+};
+app.addEventListener('click', e => {
+  const b = e.target.closest('[data-a]'); if (!b || b.disabled) return; const a = b.dataset.a;
+  if (a == 'say') return say(b.dataset.v); if (a == 'tap') return tap(b); if (a == 'smartgo') return ACT.smartgo();
+  const r = ACT[a](b.dataset.v, b); if (r == 'stop') return; save(); draw(r === 1);
+  if (r !== 1) { const sel = `[data-a="${a}"]` + (b.dataset.v != null ? `[data-v="${CSS.escape(b.dataset.v)}"]` : '') + (b.dataset.k ? `[data-k="${b.dataset.k}"]` : ''); const n = $(sel); if (n && !n.disabled) n.focus({ preventScroll: true }); else if (a == 'pick') $('#next')?.focus({ preventScroll: true }); }
+});
+app.addEventListener('input', e => { const S = st.sess[route()]; if (!S?.items) return; const it = S.items[S.i], v = e.target.value; if (e.target.id == 'ans') route() == 'mock' ? it.a = v : it.draft = v; if (e.target.id == 'again') it.draft2 = v; save(); });
+app.addEventListener('submit', e => {
+  e.preventDefault(); const r = route();
+  if (e.target.id == 'whof') { const n = $('#name').value.trim(), old = who; if (n == who) return; who = n; put('who', n); if (!old && n && !get('data:' + n)) put('data:' + n, JSON.stringify(st)), put('data:', '{}'); load(); draw(); return toast(n ? `${n} 학생 기록으로 바꿨어요.` : '이름 없이 기록할게요.'); }
+  const S = st.sess[r], it = S.items[S.i];
+  if (r == 'mock') { if (S.i < S.items.length - 1) { S.i++; save(); draw(1); } return; }
+  if (e.target.dataset.f == 'again') { const ok = norm($('#again').value) == ansOf(it).toLowerCase(); it.draft2 = $('#again').value; if (ok) it.redo = 1; else it.try2 = 1; save(); draw(); return toast(ok ? '정확합니다.' : '스펠링을 다시 확인해 보세요.'); }
+  const v = $('#ans').value; if (!v.trim()) return toast('단어를 먼저 써 주세요.');
+  const b = baseOf(norm(v)); if (b && b != it.w && clash(b, it.w) && norm(v) != ansOf(it)) { it.draft = v; return toast(`뜻이 비슷한 단어예요. ${ansOf(it)[0]}로 시작하는 단어를 써 보세요.`); }
+  answer(S, r, it, v); save(); draw(); $('#next')?.focus({ preventScroll: true });
+});
+// 새 버전이 올라와 다시 열려도 풀던 화면으로 돌아오기
+const boot = d => { if (d && d.live && st.sess[d.live] && route() == d.live) live = d.live; draw(); };
+window.claude?.hot?.snapshot(() => ({ live }));
+window.claude?.hot?.ready ? window.claude.hot.ready(boot) : boot(window.claude?.hot?.data);
+}
+
+</script>
+</body>
+</html>
